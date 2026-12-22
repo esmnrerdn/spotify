@@ -10,7 +10,7 @@ npm run dev:all     # API http://localhost:3001 + site http://localhost:3000
 Deneme hesabı (demo modu): `test@ornek.com` / `deneme12345!`. Hesapta bir örnek sipariş hazır gelir.
 Deneme kartı: `4242 4242 4242 4242`, son kullanma `12/29`, CVV `123`. Gerçek kart bilgisi yazma.
 
-## Demo videosu akışı (3–5 dakika)
+## Demo videosu akışı (yaklaşık 7,5 dakika)
 
 Videoyu çekmeden önce iki pencereyi yan yana aç: spotify.com ve `http://localhost:3000`.
 
