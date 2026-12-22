@@ -111,6 +111,14 @@ Her kayıtta: kullanılan araç, istem (özet), üretilen çıktının değerlen
 - **Testin bulduğu hata:** `findCoupon(' muzik10 ')` boş dönüyordu; `toLocaleUpperCase('tr')` “i” harfini “İ” yaptığı için `MUZİK10` oluşuyor ve `MUZIK10` ile eşleşmiyordu. `utils/commerce.ts` içinde İ → I çevrilerek düzeltildi.
 - **Doğrulama:** 38 testin tamamı geçti; tür denetimi ve katman denetimi temiz.
 
+### 24. Lighthouse ölçümü ve erişilebilirlik iyileştirmeleri (bonus)
+- **Araç / model:** Claude (Lighthouse 13.9, Playwright).
+- **İstek:** Öğrenci kalan bonuslardan Lighthouse performans ≥ 80 ve erişilebilirlik maddelerinin yapılmasını istedi.
+- **İlk ölçüm (mobil):** Mağaza 68, Web Player 74, Sepet 79; erişilebilirlikte başlık sırası, renk kontrastı ve dokunma alanı uyarıları.
+- **Bulunan nedenler ve düzeltmeler:** Nuxt, demo modunda hiç kullanılmayan Firebase SDK’sını (~700 KB) önceden indiriyordu; Google yazı tipleri her sayfada açılışı bekletiyordu; Web Player’daki ilk kapaklar `loading="lazy"` idi; Mağaza sayfası açılışta tüm rafları birden etkinleştiriyordu. Bunlar düzeltildi; ardından erişilebilirlik uyarıları tek tek giderildi (görünüm değişmedi, yalnızca başlık etiketleri, birkaç renk tonu ve tıklama alanları).
+- **Son ölçüm:** Mobil performans 82–98, masaüstü 98–100; erişilebilirlik tüm ölçülen sayfalarda 100. Tablo README’de.
+- **Doğrulama:** Tür denetimi, katman denetimi, 38 birim testi, `build`; sepet, ödeme, adres, favori ve profil akışları otomatik tarayıcıyla yeniden denendi.
+
 ---
 
 ## Yapay zekânın yetersiz kaldığı noktalar (kısa rapor için)

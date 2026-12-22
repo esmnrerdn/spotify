@@ -217,6 +217,28 @@ Tüm yanıtlar `{ success: true, data }` ya da `{ success: false, error: { code,
 - Destek sayfasındaki “Soru sor veya istek yap” kutusu yapay zekâ değildir; makale başlıklarında kelime araması yapar (yazısı orijinal siteyle aynı kalsın diye “Yapay zeka destekli” notu korundu).
 - Çoklu dil (i18n) ve canlı yayın (deploy) eklenmedi (bonus maddeler). ESLint projeye bağımlılık olarak eklenmedi.
 
+## Bonus: Lighthouse ve erişilebilirlik
+
+Ölçüm: Lighthouse 13.9, `npm run build` sonrası üretim sunucusu (`node .output/server/index.mjs`), demo modu. Mobil ölçüm Lighthouse’un varsayılan yavaş ağ ve işlemci simülasyonuyla yapılır; puanlar her çalıştırmada birkaç puan oynayabilir.
+
+| Sayfa | Performans (mobil / masaüstü) | Erişilebilirlik | En iyi uygulamalar | SEO |
+|---|---|---|---|---|
+| `/` (Premium Duo) | 94 / 98 | 100 | 100 | 100 |
+| `/premium/bireysel` | 93 / 100 | 100 | 100 | 100 |
+| `/destek` | 96 / 100 | 100 | 100 | 100 |
+| `/web-player` | 90 / 100 | 100 | 100 | 100 |
+| `/magaza` | 82 / 99 | 100 | 100 | 100 |
+| `/magaza/kategori/plak` | 96 / 100 | 100 | 100 | 100 |
+| `/magaza/urun/p012` | 96 / 100 | 100 | 100 | 100 |
+| `/sepet` | 87 / 100 | 100 | 100 | 54* |
+| `/giris` | 98 / 100 | 100 | 100 | 100 |
+
+\* Sepet kullanıcıya özel bir sayfa olduğu için bilerek arama motorlarına kapatıldı (`noindex`); SEO puanı bu yüzden düşüktür.
+
+**Performans için yapılanlar:** Firebase SDK’sı (~700 KB) demo modunda artık önceden indirilmiyor (`nuxt.config.ts` → `build:manifest`); Google yazı tipleri yalnızca onları kullanan Spotify düzenlerinde yükleniyor (`composables/useSiteFonts.ts`); Mağaza ana sayfasında ekranın altındaki raflar görünür olunca etkinleşiyor (`hydrate-on-visible`); Web Player’da ilk sıradaki kapaklar öncelikli yükleniyor.
+
+**Erişilebilirlik:** Ekran okuyucular için 230’dan fazla `aria-` etiketi; klavyeyle gezinme ve görünür odak çerçevesi (`:focus-visible`); Mağaza’da “İçeriğe geç” bağlantısı; menü, pencere ve çekmeceler Esc ile kapanır. Lighthouse’un bulduğu eksikler düzeltildi: başlık sırası (alt bilgi `h4` → `h3`, Duo sayfasındaki ikinci `h1` → `h2`), yetersiz renk kontrastı (soluk metin rengi, mavi etiket, iki kategori rengi) ve küçük dokunma alanları (slayt noktaları, kitaplık alt bağlantıları en az 24 px).
+
 ## Bonus: birim testleri (Vitest)
 
 ```bash
