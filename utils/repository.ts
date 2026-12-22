@@ -62,7 +62,11 @@ const newId = () => (globalThis.crypto?.randomUUID?.() ?? `${Date.now()}${Math.r
 // Gerçek bir ağ isteği gibi davranması için küçük gecikme
 const delay = <T>(value: T, ms = 150) => new Promise<T>((r) => setTimeout(() => r(value), ms))
 
-export function createLocalRepository(): UserDataRepository {
+export function createLocalRepository(apiBase: string): UserDataRepository {
+  // Test hesabının örnek siparişi (yoksa bir kez eklenir)
+  update((db) => {
+    if (!db.orders.some((o) => o.uid === DEMO_ACCOUNT.uid)) db.orders.push(createSampleOrder(apiBase))
+  })
   return {
     mode: 'demo',
     getProfile: async (uid) => delay(readDb().users[uid] ?? null),

@@ -15,7 +15,7 @@ export default defineNuxtPlugin(async () => {
 
   if (!configured) {
     auth = createLocalAuthService()
-    repo = createLocalRepository()
+    repo = createLocalRepository(useRuntimeConfig().public.apiBase)
     dataMode = 'demo'
   } else {
     const [{ getApp, getApps, initializeApp }, { getAuth }, { getFirestore }, { createFirebaseAuthService }, { createFirestoreRepository }] =

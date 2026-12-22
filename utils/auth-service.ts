@@ -55,6 +55,15 @@ function readUsers(): Record<string, DemoUser> {
   }
 }
 
+// Test hesabı bu tarayıcıda yoksa oluşturur
+async function ensureDemoAccount() {
+  const users = readUsers()
+  if (users[DEMO_ACCOUNT.email]) return
+  const { uid, email, displayName, password } = DEMO_ACCOUNT
+  users[email] = { uid, email, displayName, passwordHash: await sha256(`${email}:${password}`) }
+  localStorage.setItem(USERS_KEY, JSON.stringify(users))
+}
+
 export function createLocalAuthService(): AuthService {
   const listeners = new Set<(u: AppUser | null) => void>()
   const current = (): AppUser | null => {
@@ -74,6 +83,7 @@ export function createLocalAuthService(): AuthService {
       return () => listeners.delete(cb)
     },
     async signIn(email, password) {
+      await ensureDemoAccount()
       const u = readUsers()[email.trim().toLowerCase()]
       if (!u || u.passwordHash !== (await sha256(`${email.trim().toLowerCase()}:${password}`))) throw new DemoAuthError('auth/invalid-credential')
       localStorage.setItem(SESSION_KEY, u.uid)
@@ -81,6 +91,7 @@ export function createLocalAuthService(): AuthService {
       return { uid: u.uid, email: u.email, displayName: u.displayName }
     },
     async signUp(displayName, email, password) {
+      await ensureDemoAccount()
       const key = email.trim().toLowerCase()
       const users = readUsers()
       if (users[key]) throw new DemoAuthError('auth/email-already-in-use')
@@ -96,6 +107,7 @@ export function createLocalAuthService(): AuthService {
       emit()
     },
     async resetPassword(email) {
+      await ensureDemoAccount()
       if (!readUsers()[email.trim().toLowerCase()]) throw new DemoAuthError('auth/user-not-found')
       // Demo modunda e-posta gönderilmez; arayüz başarı mesajı gösterir.
     },
