@@ -6,9 +6,11 @@ Web Programlama dersi dönem projesi. **Nuxt 3 · Vue 3 · TypeScript (strict) �
 
 ## Hedef site ve seçim gerekçesi
 
-Hedef site **Spotify**’dır (spotify.com ve web oynatıcı open.spotify.com); öğretim üyesi tarafından onaylanmıştır.
+Hedef site **Spotify**’dır (spotify.com, support.spotify.com ve web oynatıcı open.spotify.com). Öğretim üyesi 21 Aralık’ta Spotify ile devam edilmesini onayladı ve e-ticaret kısmı için yapay (örnek) ürünler eklenmesini istedi.
 
-Spotify bir müzik platformu olduğu için e-ticaret gereksinimleri **“Spotify Mağaza”** adlı bir uyarlamayla karşılanmıştır. Spotify gerçekte de sanatçı merch’i, plak ve sesli kitap satışı yapar; bu proje o fikri tam bir mağazaya dönüştürür:
+**Neden Spotify:** Herkesin her gün kullandığı, tasarım dili güçlü ve tutarlı bir site. Tanıtım sayfaları (Premium planları, indirme, destek merkezi) SSR/SSG için, web oynatıcı ve hesap sayfaları CSR için doğal örnekler sunuyor. Premium planları gerçek sitede de satın alınabildiği için e-ticaret akışına bağlanabiliyor.
+
+Spotify bir müzik platformu olduğu için 100 ürün / 10 kategori / sepet / ödeme gereksinimleri **“Spotify Mağaza”** adlı bir bölümle karşılanmıştır (üst menüdeki **Mağaza** bağlantısı; gerçek sitede bulunmayan tek bölüm budur). Spotify gerçekte de sanatçı merch’i, plak ve sesli kitap satışı yapar; bu proje o fikri tam bir mağazaya dönüştürür:
 
 | E-ticaret kavramı | Projedeki karşılığı |
 |---|---|
@@ -17,7 +19,13 @@ Spotify bir müzik platformu olduğu için e-ticaret gereksinimleri **“Spotify
 | Kampanya sayfası | Yılbaşı İndirimi, Plak Günleri, Sesli Kitap Haftası, Konser Sezonu |
 | Görsel dil | Mağaza sayfaları web oynatıcı düzeninde, hesap/ödeme sayfaları Spotify’ın hesap ve satın alma sayfalarına benzer |
 
-**Görseller ve telif:** Gereksinim raporu hedef sitenin görsellerinin doğrudan alınmasını yasaklıyordu. Ders hocası 21 Aralık’ta grupta bunu netleştirdi: web sitesindeki resimler veya benzerleri kullanılmalı (tıpkısı şart değil). Bu yüzden tanıtım görselleri (fotoğraflar, mağaza rozetleri, Spotify simgesi; `public/site/`) ilk projeden alındı ve ana sayfa, Premium plan sayfaları, indirme ve hakkımızda sayfalarında kullanıldı. Ürün, sanatçı ve kampanya görselleri hâlâ Express sunucusunda kodla üretilen özgün SVG’lerdir (`server-api/lib/art.ts`). Sanatçılar, ürünler, fiyatlar ve tüm metinler kurgusaldır; gerçek sanatçı fotoğrafları ve albüm kapakları kullanılmadı. Site hiçbir yere yayımlanmaz.
+**Görseller, metinler ve telif:** Gereksinim raporu hedef sitenin görsellerinin ve metinlerinin doğrudan alınmasını yasaklıyordu. Ders hocası 21 Aralık’ta grupta görseller için bunu netleştirdi: web sitesindeki resimler veya benzerleri kullanılabilir.
+
+- **Spotify sayfaları** (ana sayfa/Duo, Bireysel, Aile, Öğrenci, Ücretsiz, İndir, Güvenlik ve Gizlilik Merkezi, Destek ve 181 destek makalesi, Web Player, giriş/kayıt): Öğrencinin daha önce hazırladığı birebir Spotify kopyasından (spotify-vue) aktarıldı. Görseller (`public/site/`, Web Player’daki sanatçı/albüm fotoğrafları `public/site/wp/`) ve **metinler** orijinal siteyle aynıdır. Metinlerin aynen alınması öğrencinin kararıdır; hocanın netleştirmesi yalnızca görseller içindi (bkz. AI-LOG 16–19).
+- **Fiyatlar** spotify.com/tr/premium ile aynıdır (Bireysel ₺115, Duo ₺159, Aile ₺199, Öğrenci ₺60) ve sayfalara Express API’den (`/api/plans`) gelir.
+- **Mağaza** (ürünler, sanatçılar, kampanyalar, ürün yorumları) tamamen kurgusaldır; ürün görselleri Express sunucusunda kodla üretilen özgün SVG’lerdir (`server-api/lib/art.ts`).
+
+Site hiçbir yere yayımlanmaz.
 
 ## Kurulum ve çalıştırma
 
@@ -43,7 +51,7 @@ Tek komutla ikisini birlikte başlatmak için: `npm run dev:all`
 4. **Proje ayarları › Uygulamaların › Web uygulaması ekle**; çıkan yapılandırma değerlerini `.env.example`’ı `.env` olarak kopyalayıp doldur.
 5. `npm run dev`’i yeniden başlat. Hesabım menüsündeki “Demo modu” uyarısı kaybolur.
 
-**Test kullanıcısı ve örnek sipariş:** `/kayit` sayfasından bir test kullanıcısı oluştur (ör. `test@ornek.com` / `test1234`), ardından herhangi bir ürünü sepete ekleyip ödemeyi `4242 4242 4242 4242` test kartı ve ileri bir son kullanma tarihiyle tamamla. Sipariş `orders` koleksiyonuna yazılır.
+**Test kullanıcısı ve örnek sipariş:** Demo modunda (`.env` boşken) `test@ornek.com` / `deneme12345!` hesabı ve bir örnek siparişi hazır gelir; `/giris` sayfasından bu hesapla girip `/hesabim/siparisler` sayfasında görebilirsin. Firebase modunda aynı hesabı `/kayit` sayfasından kendin oluşturman gerekir. Yeni sipariş için ürünü sepete ekleyip ödemeyi `4242 4242 4242 4242` test kartı ve ileri bir son kullanma tarihiyle tamamla.
 
 > API anahtarları repoya konmaz (`.gitignore`), yapay zekâ ajanının bağlamına da verilmez.
 
@@ -66,20 +74,22 @@ Tek komutla ikisini birlikte başlatmak için: `npm run dev:all`
 ```
 .
 ├── components/
-│   ├── atoms/        19 atom    (Button, Icon, Input, Price, Rating, Tag, Spinner…)
-│   ├── molecules/    28 molecule (SearchBar, ProductCard, CartItem, FormField, Modal, Drawer…)
-│   └── organisms/    26 organism (SiteHeader, ProductGrid, FilterSidebar, MiniCart, QuickView…)
+│   ├── atoms/        22 atom    (Button, Icon, Input, Price, Rating, Tag, Spinner, WaveBackdrop…)
+│   ├── molecules/    37 molecule (SearchBar, ProductCard, CartItem, FormField, Modal, Drawer, SupportAskBox…)
+│   └── organisms/    46 organism (SiteHeader, SiteFooter, DuoLanding, BiPlans, ProductGrid, MiniCart, MusicPlayerBar…)
 ├── layouts/          6 template: default, player, musicapp, auth, checkout, account
 ├── pages/            42 sayfa (dinamik ve iç içe rotalar dahil)
-├── stores/           6 Pinia store: auth, cart, favorites, catalog, ui, checkout
+├── stores/           7 Pinia store: auth, cart, favorites, catalog, ui, checkout, player
 ├── composables/      17 composable
 ├── middleware/       4 route middleware: auth, guest, cart-not-empty, checkout-step
 ├── plugins/          firebase.client.ts, session.client.ts
 ├── services/         Firebase uygulamaları (yalnızca Firebase modunda dinamik yüklenir)
 ├── types/            Merkezî TypeScript tipleri (ön yüz ve API ortak kullanır)
-├── utils/            Biçimlendirme, doğrulama kuralları, demo deposu, listeleme yardımcıları
-├── server-api/       Express uygulaması + data/*.json + SVG görsel üretici
+├── utils/            Biçimlendirme, doğrulama kuralları, demo deposu, destek makalesi biçimlendirme
+├── public/site/      İlk projeden alınan tanıtım görselleri (wp/: Web Player fotoğrafları)
+├── server-api/       Express uygulaması + data/*.json (ürünler, planlar, 181 destek makalesi, müzik) + SVG görsel üretici
 ├── scripts/          generate-data, check-layers, with-api
+├── docs/             Kurulum/demo açıklaması ve kısa proje raporu
 ├── firestore.rules   Firestore güvenlik kuralları
 ├── nuxt.config.ts    routeRules (render modları), runtimeConfig
 ├── AGENTS.md         Yapay zekâ ajanı kural dosyası
@@ -96,27 +106,32 @@ Tek komutla ikisini birlikte başlatmak için: `npm run dev:all`
 | **SSG** (9) | `/guvenlik-ve-gizlilik`, `/hakkimizda`, `/sss`, `/iletisim`, `/gizlilik`, `/iade-kosullari`, `/kullanim-kosullari`, `/indir`, `/ucretsiz` | İçerik nadiren değişir; `prerender: true` ile build sırasında statik HTML üretilir. |
 | **CSR** (22) | `/web-player`, `/app`, `/search`, `/library`, `/playlist/[id]`, `/sepet`, `/odeme/**`, `/siparis-onay/[id]`, `/hesabim/**`, `/giris`, `/kayit`, `/sifre-sifirla` | Kullanıcıya özel ve çoğu giriş gerektiren içerik; SEO gerekmez, veri tarayıcıda Firebase’den gelir. |
 
+**Görünüm:** Spotify sayfaları ilk projedeki temel stillerle (`* { margin: 0 }`, `line-height: normal`) çizilir; bunlar `assets/css/main.css` içinde yalnızca `.legacy` sınıfı taşıyan bölümlere uygulanır, mağaza sayfaları etkilenmez.
+
 **Hidrasyon uyumu:** Oturum kontrolü (`plugins/session.client.ts`) `onNuxtReady` ile hidrasyon bittikten sonra başlar. Böylece sunucu ve tarayıcının ilk çizimi aynı olur. Kampanya geri sayımı gibi saate bağlı değerler yalnızca `onMounted` sonrası hesaplanır.
 
 ## Sayfalar ve pencereler
 
 | Grup | Sayfa / pencere | Rota |
 |---|---|---|
-| Alışveriş | Ana sayfa (Premium Duo tanıtımı) | `/` |
-| | Mağaza ana sayfası | `/magaza` |
+| Spotify | Ana sayfa (Premium Duo tanıtımı) | `/` |
+| | Premium Bireysel · Duo · Aile · Öğrenci (plan kartlarından sepete ekleme) | `/premium/bireysel`, `/premium/duo`, `/premium/aile`, `/premium/ogrenci` |
+| | Ücretsiz mobil uygulama · İndir · Güvenlik ve Gizlilik Merkezi | `/ucretsiz`, `/indir`, `/guvenlik-ve-gizlilik` |
+| | Web Player (giriş yapılmamış ana ekran) | `/web-player` |
+| | Web çalar: ana ekran · arama · kitaplık · çalma listesi | `/app`, `/search`, `/library`, `/playlist/[id]` |
+| Alışveriş | Mağaza ana sayfası | `/magaza` |
 | | Kategori listeleme (filtre, sıralama, sayfalama) | `/magaza/kategori/[slug]` |
 | | Arama sonuçları / Göz at | `/ara?q=` |
 | | Ürün detay (galeri, varyant, yorumlar, benzer ürünler) | `/magaza/urun/[id]` |
 | | Marka / sanatçı mağazası | `/magaza/sanatci/[slug]` |
 | | Kampanya / indirim | `/magaza/kampanya/[slug]` |
-| | Premium plan detayı | `/premium/[slug]` |
 | Satın alma | Sepet | `/sepet` |
 | | Ödeme: adres → kargo → ödeme | `/odeme/adres`, `/odeme/kargo`, `/odeme/odeme` |
 | | Sipariş onayı | `/siparis-onay/[id]` |
 | Kimlik | Giriş · Kayıt · Şifre sıfırlama | `/giris`, `/kayit`, `/sifre-sifirla` |
 | Hesap (iç içe) | Profilim · Siparişlerim (liste + detay) · Adreslerim · Favorilerim · Yorumlarım | `/hesabim`, `/hesabim/siparisler`, `/hesabim/siparisler/[id]`, `/hesabim/adresler`, `/hesabim/favoriler`, `/hesabim/yorumlar` |
-| Bilgilendirme | Hakkımızda · SSS · İletişim · Gizlilik · İade koşulları · Kullanım koşulları · İndir · Ücretsiz | `/hakkimizda` … `/indir` |
-| Destek | Yardım merkezi · Yardım makalesi | `/destek`, `/destek/[slug]`, `/destek/makale/[slug]` |
+| Bilgilendirme (mağaza) | Hakkımızda · SSS · İletişim · Gizlilik · İade koşulları · Kullanım koşulları | `/hakkimizda`, `/sss`, `/iletisim`, `/gizlilik`, `/iade-kosullari`, `/kullanim-kosullari` |
+| Destek | Spotify Destek (181 makale) · Mağaza yardım makalesi | `/destek`, `/destek/makale/[slug]`, `/destek/[slug]` |
 | Sistem | 404 ve genel hata sayfası | `error.vue` |
 | Modal / çekmece | Mini sepet · Mobil menü · Filtre paneli (mobil) · Adres ekle/düzenle · Giriş modalı · Hızlı ürün önizleme · Bildirim (toast) · Kullanıcı menüsü · Arama önerileri | `components/organisms` |
 
@@ -163,10 +178,14 @@ Tüm yanıtlar `{ success: true, data }` ya da `{ success: false, error: { code,
 | 15 | `GET /api/plans` | Premium planları |
 | 16 | `GET /api/plans/:slug` | Plan detayı |
 | 17 | `GET /api/help?category=` | Yardım merkezi dizini |
-| 18 | `GET /api/help/:slug` | Yardım makalesi |
+| 18 | `GET /api/help/:slug` | Mağaza yardım makalesi |
+| 19 | `GET /api/support` | Spotify destek merkezi: kategoriler, hızlı yardım, makale dizini |
+| 20 | `GET /api/support/:slug` | Destek makalesi (içerik blokları + ilgili makaleler) |
+| 21 | `GET /api/music` | Web çalar kataloğu (örnek şarkılar, çalma listeleri) |
+| 22 | `GET /api/music/playlists/:id` | Tek çalma listesi ve şarkıları |
 | – | `GET /img/:kind/:file.svg` | Özgün yer tutucu görseller (JSON ucu değildir) |
 
-Örnek veri: 108 ürün, 11 kategori, 11 marka, 4 kampanya, 15 yardım makalesi (`npm run data` ile yeniden üretilebilir).
+Örnek veri: 108 ürün, 11 kategori, 11 marka, 4 kampanya, 4 Premium planı, 15 mağaza yardım makalesi (`npm run data` ile yeniden üretilebilir); ayrıca 181 Spotify destek makalesi (`support.json`) ve web çalar verisi (`music.json`).
 
 ### Firebase
 
@@ -181,11 +200,23 @@ Tüm yanıtlar `{ success: true, data }` ya da `{ success: false, error: { code,
 
 **Pinia ile ilişkisi:** Firebase ve Express verinin *kaynağıdır*; Pinia store’ları bu verinin uygulama içindeki *anlık kopyasını* tutar. Bileşenler Firebase’e doğrudan erişmez. Akış: bileşen → store/composable → `$repo` (Firestore ya da demo deposu) / `useApi` (Express). Misafir sepeti `localStorage`’da tutulur ve giriş yapılınca hesabın sepetiyle birleştirilir.
 
+## Teslim dosyaları
+
+- [AGENTS.md](AGENTS.md) — yapay zekâ ajanı kuralları
+- [AI-LOG.md](AI-LOG.md) — yapay zekâ kullanım günlüğü
+- [docs/DEMO.md](docs/DEMO.md) — kurulum ve demo videosu akışı
+- [docs/KISA-RAPOR.md](docs/KISA-RAPOR.md) — kısa proje raporu
+
 ## Bilinen eksikler
 
 - Ödeme, kargo ve stok düşümü simülasyondur. Sipariş durumu “Sipariş alındı” olarak kalır (gerçek bir sipariş yönetim paneli yok).
-- E-posta değiştirme, hesap silme ve Google ile giriş eklenmedi.
+- E-posta değiştirme ve hesap silme eklenmedi. Giriş/kayıttaki Google, Facebook ve Apple düğmeleri ilk projedeki gibi benzetimdir (gerçek sağlayıcıya bağlı değildir; e-posta sorup şifre adımına geçer).
 - Ürün kartlarındaki puan/yorum sayısı katalogdaki örnek değerdir. Kullanıcı yorumları ayrıca Firestore’dan gelir ve ürün sayfasında listelenir.
-- Spotify’ın müzik çalma özellikleri (oynatıcı, çalma listeleri) bu projenin e-ticaret kapsamı dışındadır.
-- Birim testleri (Vitest) ve i18n eklenmedi (bonus maddeler).
+- Web çalar (`/app`, `/playlist/[id]`) gerçek ses çalmaz; çalma süresi zamanlayıcıyla benzetilir, beğenilen şarkılar `localStorage`’da tutulur.
+- Web çalar sayfalarının telefon görünümü ilk projeden farklıdır: ilk projede dar ekranda içerik sıkıştığı için kenar çubuğu mobilde gizlendi.
+- Destek sayfasındaki “Soru sor veya istek yap” kutusu yapay zekâ değildir; makale başlıklarında kelime araması yapar (yazısı orijinal siteyle aynı kalsın diye “Yapay zeka destekli” notu korundu).
+- Birim testleri (Vitest) ve i18n eklenmedi (bonus maddeler). ESLint projeye bağımlılık olarak eklenmedi.
+- **Firebase gerçek projeyle denenmedi.** Authentication (kayıt, giriş, yanlış şifre) yalnızca yerel Firebase emülatöründe sınandı; Firestore okuma/yazma ve `firestore.rules` henüz hiç çalıştırılmadı.
+- `npm audit` bağımlılıklarda (çoğu Nuxt ve Firebase’in alt paketleri) açık bildiriyor; sürümler teslim öncesi bilerek değiştirilmedi.
+- **Commit geçmişi:** Kod geliştirilirken Git kullanılmadı. Depo 22 Aralık 2026’da oluşturuldu ve mevcut kod konu konu commit’lere ayrıldı; bu yüzden commit tarihleri geliştirme sürecini yansıtmaz. Geliştirme sırası `AI-LOG.md` dosyasındadır.
 - Firestore sorgularında bileşik indeks gerekmesin diye sıralama istemcide yapılır.
