@@ -32,7 +32,7 @@ withDefaults(defineProps<{ tone?: 'green' | 'red' | 'neutral' | 'yellow' | 'blue
   color: #000;
 }
 .tag--blue {
-  background: #3d91f4;
+  background: #2b70c8;
   color: #fff;
 }
 .tag--neutral {

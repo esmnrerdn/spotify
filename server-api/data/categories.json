@@ -31,7 +31,7 @@
     "slug": "tisort",
     "name": "Tişört",
     "description": "Sanatçılara özel tasarım tişörtler.",
-    "color": "#148a08",
+    "color": "#118207",
     "icon": "shirt",
     "productCount": 16
   },
@@ -40,7 +40,7 @@
     "slug": "kapusonlu",
     "name": "Kapüşonlu",
     "description": "Turne ve albüm temalı kapüşonlu sweatshirtler.",
-    "color": "#509bf5",
+    "color": "#2b70c8",
     "icon": "hoodie",
     "productCount": 8
   },

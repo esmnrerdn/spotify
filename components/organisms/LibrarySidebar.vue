@@ -195,9 +195,15 @@ const legal = [
 .lib__legal nav {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px 16px;
+  gap: 0 16px;
   font-size: 11px;
   color: var(--text-sub);
+}
+/* Dokunma alanı en az 24 px yükseklikte (erişilebilirlik); görünüm aynı kalır */
+.lib__legal nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
 }
 .lib__legal a:hover {
   color: var(--text);

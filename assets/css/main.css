@@ -16,7 +16,7 @@
 
   --text: #fff;
   --text-sub: #b3b3b3;
-  --text-muted: #7c7c7c;
+  --text-muted: #818181; /* #121212 üzerinde 4.5:1 kontrast (erişilebilirlik) */
   --text-on-light: #000;
   --landing-orange: #ffa07a;
   --landing-light: #f4f4f4;

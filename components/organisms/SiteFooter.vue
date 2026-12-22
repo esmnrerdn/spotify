@@ -14,7 +14,7 @@ withDefaults(defineProps<{ variant?: 'landing' | 'support' }>(), { variant: 'lan
       </div>
 
       <div class="col">
-        <h4>Şirket</h4>
+        <h3>Şirket</h3>
         <ul>
           <li><a href="https://www.spotify.com/tr/about-us/contact/" target="_blank" rel="noopener">Hakkında</a></li>
           <li><a href="https://www.lifeatspotify.com/" target="_blank" rel="noopener">Kariyer</a></li>
@@ -23,7 +23,7 @@ withDefaults(defineProps<{ variant?: 'landing' | 'support' }>(), { variant: 'lan
       </div>
 
       <div class="col">
-        <h4>Topluluklar</h4>
+        <h3>Topluluklar</h3>
         <ul>
           <li><a href="https://artists.spotify.com/" target="_blank" rel="noopener">Sanatçılar İçin</a></li>
           <li><a href="https://creators.spotify.com/" target="_blank" rel="noopener">İçerik Üreticiler<br />İçin</a></li>
@@ -36,7 +36,7 @@ withDefaults(defineProps<{ variant?: 'landing' | 'support' }>(), { variant: 'lan
       </div>
 
       <div class="col">
-        <h4>Yararlı<br />bağlantılar</h4>
+        <h3>Yararlı<br />bağlantılar</h3>
         <ul>
           <li><NuxtLink to="/destek">Destek</NuxtLink></li>
           <li><NuxtLink to="/web-player">Web Çalar</NuxtLink></li>
@@ -46,7 +46,7 @@ withDefaults(defineProps<{ variant?: 'landing' | 'support' }>(), { variant: 'lan
       </div>
 
       <div class="col">
-        <h4>Spotify planları</h4>
+        <h3>Spotify planları</h3>
         <ul>
           <li><NuxtLink to="/premium/bireysel">Premium Bireysel</NuxtLink></li>
           <li><NuxtLink to="/">Premium Duo</NuxtLink></li>
@@ -96,10 +96,10 @@ withDefaults(defineProps<{ variant?: 'landing' | 'support' }>(), { variant: 'lan
   <footer v-else class="legacy sfoot">
     <div class="fgrid">
       <NuxtLink to="/" class="logo" style="font-size: 30px"><img class="dot" src="/site/spotify-icon.png" alt="" /><span class="word">Spotify</span></NuxtLink>
-      <div><h4>Şirket</h4><a href="https://www.spotify.com/tr/about-us/contact/" target="_blank" rel="noopener">Hakkında</a><a href="https://www.lifeatspotify.com/" target="_blank" rel="noopener">Kariyer</a><a href="https://newsroom.spotify.com/" target="_blank" rel="noopener">For the Record</a></div>
-      <div><h4>Topluluklar</h4><a href="https://artists.spotify.com/" target="_blank" rel="noopener">Sanatçılar İçin</a><a href="https://creators.spotify.com/" target="_blank" rel="noopener">İçerik Üreticiler İçin</a><a href="https://authors.spotify.com/" target="_blank" rel="noopener">Yazarlar İçin</a><a href="https://developer.spotify.com/" target="_blank" rel="noopener">Geliştiriciler</a><a href="https://ads.spotify.com/" target="_blank" rel="noopener">Reklam</a><a href="https://investors.spotify.com/" target="_blank" rel="noopener">Yatırımcılar</a><a href="https://spotifyforvendors.com/" target="_blank" rel="noopener">Satıcılar</a></div>
-      <div><h4>Kullanışlı bağlantılar</h4><NuxtLink to="/destek">Destek</NuxtLink><NuxtLink to="/web-player">Web Player</NuxtLink><NuxtLink to="/ucretsiz">Ücretsiz Mobil Uygulama</NuxtLink></div>
-      <div><h4>Spotify Planları</h4><NuxtLink to="/premium/bireysel">Premium Bireysel</NuxtLink><NuxtLink to="/">Premium Duo</NuxtLink><NuxtLink to="/premium/aile">Premium Aile</NuxtLink><NuxtLink to="/premium/ogrenci">Premium Öğrenci</NuxtLink><NuxtLink to="/ucretsiz">Spotify Free</NuxtLink></div>
+      <div><h3>Şirket</h3><a href="https://www.spotify.com/tr/about-us/contact/" target="_blank" rel="noopener">Hakkında</a><a href="https://www.lifeatspotify.com/" target="_blank" rel="noopener">Kariyer</a><a href="https://newsroom.spotify.com/" target="_blank" rel="noopener">For the Record</a></div>
+      <div><h3>Topluluklar</h3><a href="https://artists.spotify.com/" target="_blank" rel="noopener">Sanatçılar İçin</a><a href="https://creators.spotify.com/" target="_blank" rel="noopener">İçerik Üreticiler İçin</a><a href="https://authors.spotify.com/" target="_blank" rel="noopener">Yazarlar İçin</a><a href="https://developer.spotify.com/" target="_blank" rel="noopener">Geliştiriciler</a><a href="https://ads.spotify.com/" target="_blank" rel="noopener">Reklam</a><a href="https://investors.spotify.com/" target="_blank" rel="noopener">Yatırımcılar</a><a href="https://spotifyforvendors.com/" target="_blank" rel="noopener">Satıcılar</a></div>
+      <div><h3>Kullanışlı bağlantılar</h3><NuxtLink to="/destek">Destek</NuxtLink><NuxtLink to="/web-player">Web Player</NuxtLink><NuxtLink to="/ucretsiz">Ücretsiz Mobil Uygulama</NuxtLink></div>
+      <div><h3>Spotify Planları</h3><NuxtLink to="/premium/bireysel">Premium Bireysel</NuxtLink><NuxtLink to="/">Premium Duo</NuxtLink><NuxtLink to="/premium/aile">Premium Aile</NuxtLink><NuxtLink to="/premium/ogrenci">Premium Öğrenci</NuxtLink><NuxtLink to="/ucretsiz">Spotify Free</NuxtLink></div>
       <div class="social">
         <a href="https://www.instagram.com/spotify/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.3" cy="6.7" r="1" fill="#fff" stroke="none" /></svg></a>
         <a href="https://x.com/spotify" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" width="20" height="20"><path d="M4 4l16 16M20 4L4 20" stroke="#fff" stroke-width="1.6" /></svg></a>
@@ -119,7 +119,7 @@ withDefaults(defineProps<{ variant?: 'landing' | 'support' }>(), { variant: 'lan
 <style scoped>
 /* ortak: ilk projedeki global sıfırlama ve logo */
 .footer, .sfoot { line-height: normal; }
-.footer ul, .sfoot ul, .footer h4, .sfoot h4 { margin: 0; padding: 0; }
+.footer ul, .sfoot ul, .footer h3, .sfoot h3 { margin: 0; padding: 0; }
 .footer svg, .sfoot svg { display: inline; }
 .logo { display: inline-flex; align-items: center; gap: 0.3em; color: #fff; font-weight: 800; letter-spacing: -0.04em; }
 .dot { width: 1.2em; height: 1.2em; border-radius: 50%; display: inline-block; }
@@ -134,7 +134,7 @@ withDefaults(defineProps<{ variant?: 'landing' | 'support' }>(), { variant: 'lan
   align-items: start;
 }
 .footer .logo-col { padding-top: 0; }
-.footer h4 { color: #b3b3b3; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 700; line-height: 15px; margin-bottom: 17px; }
+.footer h3 { color: #b3b3b3; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 700; line-height: 15px; margin-bottom: 17px; }
 .footer ul { list-style: none; }
 .footer li { margin-bottom: 16px; line-height: 24px; white-space: nowrap; }
 .footer li a { color: #fff; font-weight: 600; font-size: 16.5px; }
@@ -167,7 +167,7 @@ withDefaults(defineProps<{ variant?: 'landing' | 'support' }>(), { variant: 'lan
 /* ---------- Destek altbilgisi ---------- */
 .sfoot { background: #000; color: #fff; padding: clamp(36px, 5vw, 56px) clamp(16px, 3.4vw, 50px) clamp(28px, 4vw, 48px); font-family: 'Figtree', 'Helvetica Neue', Arial, sans-serif; }
 .sfoot .fgrid { display: grid; grid-template-columns: minmax(0, 1.2fr) repeat(4, minmax(0, 1fr)) auto; gap: clamp(8px, 2vw, 24px); align-items: start; }
-.sfoot .fgrid h4 { color: #a7a7a7; font-size: 12px; font-weight: 700; margin: 0 0 22px; }
+.sfoot .fgrid h3 { color: #a7a7a7; font-size: 12px; font-weight: 700; margin: 0 0 22px; }
 .sfoot .fgrid > div > a { display: block; color: #fff; font-size: clamp(12px, 1.1vw, 16px); margin-bottom: 26px; }
 .sfoot .fgrid > div > a:hover { text-decoration: underline; }
 .sfoot .social { display: flex; gap: 14px; }

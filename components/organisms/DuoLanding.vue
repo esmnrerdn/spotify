@@ -120,7 +120,7 @@ const steps = [
 
     <!-- 9. Son çağrı -->
     <section class="orange hero final">
-      <h1>Premium Duo. İki kişilik müzik.</h1>
+      <h2>Premium Duo. İki kişilik müzik.</h2>
       <p class="lead">
         Aynı çatı altında yaşayan çiftler için iki Premium hesabı.<br />
         <strong>Ayda {{ props.price }}. İstediğin zaman iptal et.</strong>

@@ -126,9 +126,17 @@ onBeforeUnmount(() => clearInterval(timer))
   right: 20px;
   bottom: 16px;
   display: flex;
-  gap: 6px;
+  align-items: center;
+  gap: 16px;
+}
+/* Dokunma alanı en az 24×24 px olsun (erişilebilirlik); görünen nokta küçük kalır */
+.hero__dots button::before {
+  content: '';
+  position: absolute;
+  inset: -8px;
 }
 .hero__dots button {
+  position: relative;
   width: 8px;
   height: 8px;
   border-radius: 4px;
