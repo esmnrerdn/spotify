@@ -30,6 +30,7 @@ export const COUPONS: Coupon[] = [
 ]
 
 export function findCoupon(code: string): Coupon | null {
-  const c = code.trim().toLocaleUpperCase('tr')
+  // Türkçe büyük harfte i → İ olur; kupon kodları noktasız I ile yazıldığı için İ → I çevrilir (muzik10 → MUZIK10)
+  const c = code.trim().toLocaleUpperCase('tr').replace(/İ/g, 'I')
   return COUPONS.find((k) => k.code === c) ?? null
 }
