@@ -1,6 +1,6 @@
 # Spotify Mağaza — Kısa proje raporu
 
-Web Programlama dönem projesi · Esmanur Erden · 230101047 ·
+Web Programlama dönem projesi · Esmanur Erden 230101047 
 
 ## Proje özeti
 
