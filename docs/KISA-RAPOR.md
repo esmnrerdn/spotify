@@ -18,7 +18,7 @@ Bu yüzden Spotify sayfalarının (Premium planları, Destek, Web Player, giriş
 
 ## Yapay zekânın katkısı
 
-Kodun büyük bölümünü Anthropic’in Claude modeliyle yazdım; kullanımın tamamı AI-LOG.md’de 20 kayıt olarak duruyor.
+Kodun büyük bölümünü Anthropic’in Claude modeliyle yazdım; kullanımın tamamı AI-LOG.md’de 21 kayıt olarak duruyor.
 
 - Mimariyi kurdu: klasör yapısı, tipler, Atomic Design katmanları ve bu kuralları denetleyen `check:layers` betiği.
 - Express API’yi (22 uç), örnek veri üreticisini ve Firebase / demo veri katmanını yazdı.

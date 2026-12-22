@@ -174,3 +174,12 @@ Her kayıtta: kullanılan araç, istem (özet), üretilen çıktının değerlen
 - **Doğrulanamayan:** Gerçek Firebase projesi, Firestore ve güvenlik kuralları (emülatör dosyası ağ kısıtı yüzünden indirilemedi).
 - **Git:** Geliştirme sırasında Git kullanılmadığı için mevcut kod sonradan konu konu commit’lere ayrıldı; tarihler değiştirilmedi.
 - **Öğrenci notu:** (buraya kendi yorumunu yaz)
+
+### 21. Firebase projesinin kurulumu ve gerçek mod denemesi
+- **Araç / model:** Claude (adım adım yönlendirme; kod değişikliği yok).
+- **İstek:** Öğrenci, Firebase’in gerçek projeyle çalıştırılmasını istedi.
+- **Yapılan:** Öğrenci Firebase konsolunda `spotify-magaza` projesini açtı, E-posta/Şifre girişini etkinleştirdi, Firestore veritabanını (Frankfurt) kurdu ve `firestore.rules` içeriğini yayımladı. Ajan, ekran görüntüleri üzerinden hangi düğmeye basılacağını söyledi ve proje klasöründe `.env.example`’dan boş bir `.env` oluşturdu.
+- **Gizlilik:** Öğrencinin gönderdiği bir ekran görüntüsünde Firebase web yapılandırması (API anahtarı dahil) ajana göründü. Ajan, `apiKey` dışındaki değerleri içeren bir `.env` taslağı verdi; API anahtarını öğrenci kendisi yapıştırdı. Firebase web anahtarı tarayıcıya zaten gönderildiği için gizli değildir; veriyi `firestore.rules` korur. Yine de kurala tam uyulamadığı burada açıkça belirtildi.
+- **Doğrulama:** Gerçek modda demo hesabıyla giriş “hatalı” verdi (beklenen: Firebase’de hesap henüz yoktu). Öğrenci `/kayit` ile hesap açtı, adres ekledi ve test kartıyla sipariş verdi; Firestore’da `users`, `addresses`, `carts`, `orders` koleksiyonları görüldü.
+- **Sınanmayan:** Favori ve yorum yazma; başka kullanıcının verisine erişimin kurallarca engellendiği.
+- **Öğrenci notu:** (buraya kendi yorumunu yaz)
