@@ -1,0 +1,79 @@
+[
+  {
+    "id": "plan-bireysel",
+    "slug": "bireysel",
+    "name": "Premium Bireysel",
+    "productId": "p105",
+    "price": 115,
+    "accounts": 1,
+    "color": "#1ED760",
+    "trial": "İlk 3 ay boyunca ücretsiz",
+    "tagline": "Kendin için reklamsız müzik.",
+    "features": [
+      "1 Premium hesap",
+      "Reklamsız müzik dinleme",
+      "Şarkıları indirip çevrimdışı dinle",
+      "Şarkıları istediğin sırayla çal",
+      "Yüksek ses kalitesi",
+      "İstediğin zaman iptal et"
+    ],
+    "terms": "Deneme süresi yalnızca daha önce Premium denemeyen hesaplar içindir. Deneme bittiğinde aylık ücret alınır; istediğin zaman iptal edebilirsin. Bu bir ders projesidir, gerçek ödeme alınmaz."
+  },
+  {
+    "id": "plan-duo",
+    "slug": "duo",
+    "name": "Premium Duo",
+    "productId": "p106",
+    "price": 159,
+    "accounts": 2,
+    "color": "#FF946B",
+    "trial": "",
+    "tagline": "Aynı evde yaşayan iki kişi için.",
+    "features": [
+      "2 Premium hesap",
+      "Reklamsız müzik dinleme",
+      "Şarkıları indirip çevrimdışı dinle",
+      "İkinize özel ortak çalma listesi",
+      "İstediğin zaman iptal et"
+    ],
+    "terms": "Deneme süresi yalnızca daha önce Premium denemeyen hesaplar içindir. Deneme bittiğinde aylık ücret alınır; istediğin zaman iptal edebilirsin. Bu bir ders projesidir, gerçek ödeme alınmaz."
+  },
+  {
+    "id": "plan-aile",
+    "slug": "aile",
+    "name": "Premium Aile",
+    "productId": "p107",
+    "price": 199,
+    "accounts": 6,
+    "color": "#D39BFA",
+    "trial": "",
+    "tagline": "Aynı evde yaşayan en fazla 6 kişi için.",
+    "features": [
+      "En fazla 6 Premium hesap",
+      "Müstehcen içerikleri engelleme",
+      "Aile üyelerine özel ortak çalma listesi",
+      "Çocuklar için ayrı uygulama",
+      "İstediğin zaman iptal et"
+    ],
+    "terms": "Deneme süresi yalnızca daha önce Premium denemeyen hesaplar içindir. Deneme bittiğinde aylık ücret alınır; istediğin zaman iptal edebilirsin. Bu bir ders projesidir, gerçek ödeme alınmaz."
+  },
+  {
+    "id": "plan-ogrenci",
+    "slug": "ogrenci",
+    "name": "Premium Öğrenci",
+    "productId": "p108",
+    "price": 60,
+    "accounts": 1,
+    "color": "#84EBD3",
+    "trial": "İlk 1 ay boyunca ücretsiz",
+    "tagline": "Üniversite öğrencilerine özel indirim.",
+    "features": [
+      "1 doğrulanmış Premium hesap",
+      "Akredite üniversite öğrencilerine özel fiyat",
+      "Reklamsız müzik dinleme",
+      "Şarkıları indirip çevrimdışı dinle",
+      "İstediğin zaman iptal et"
+    ],
+    "terms": "Deneme süresi yalnızca daha önce Premium denemeyen hesaplar içindir. Deneme bittiğinde aylık ücret alınır; istediğin zaman iptal edebilirsin. Bu bir ders projesidir, gerçek ödeme alınmaz."
+  }
+]

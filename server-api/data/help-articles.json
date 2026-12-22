@@ -1,0 +1,344 @@
+[
+  {
+    "slug": "sifremi-unuttum",
+    "title": "Şifremi unuttum",
+    "category": "hesap",
+    "summary": "Şifreni birkaç adımda sıfırlayabilirsin.",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Şifreni hatırlamıyorsan giriş sayfasındaki “Şifreni mi unuttun?” bağlantısını kullan."
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Giriş sayfasında “Şifreni mi unuttun?” bağlantısına tıkla.",
+          "Hesabına kayıtlı e-posta adresini yaz.",
+          "Gelen e-postadaki bağlantıyla yeni şifreni belirle."
+        ]
+      },
+      {
+        "type": "tip",
+        "text": "E-posta birkaç dakika içinde gelmezse gereksiz (spam) klasörünü kontrol et."
+      }
+    ],
+    "related": [
+      "hesap-guvenligi",
+      "e-posta-degistirme"
+    ]
+  },
+  {
+    "slug": "e-posta-degistirme",
+    "title": "E-posta adresimi değiştirme",
+    "category": "hesap",
+    "summary": "Hesabına bağlı e-posta adresini profil sayfandan güncelleyebilirsin.",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "E-posta adresin hem giriş bilgin hem de sipariş bildirimlerinin gönderildiği adrestir."
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Hesabım > Profilim sayfasını aç.",
+          "Değişiklik için destek ekibimize yeni adresinle birlikte yaz.",
+          "Doğrulama e-postasındaki bağlantıya tıkla."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Bu ders projesinde e-posta değişikliği yalnızca bilgilendirme amaçlı anlatılmıştır."
+      }
+    ],
+    "related": [
+      "sifremi-unuttum"
+    ]
+  },
+  {
+    "slug": "premium-plan-degistirme",
+    "title": "Premium planımı değiştirme",
+    "category": "odeme",
+    "summary": "Bireysel, Duo, Aile ve Öğrenci planları arasında geçiş yapabilirsin.",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Plan değişikliği bir sonraki fatura döneminde geçerli olur. Kalan süren boşa gitmez."
+      },
+      {
+        "type": "ul",
+        "items": [
+          "Bireysel → Duo/Aile: Davet ettiğin kişiler hemen Premium’a geçer.",
+          "Aile → Bireysel: Diğer üyeler dönem sonunda ücretsiz hesaba döner.",
+          "Öğrenci planı için öğrenci doğrulaması gerekir."
+        ]
+      }
+    ],
+    "related": [
+      "premium-iptal",
+      "odeme-yontemleri"
+    ]
+  },
+  {
+    "slug": "premium-iptal",
+    "title": "Premium aboneliğimi iptal etme",
+    "category": "odeme",
+    "summary": "Aboneliğini istediğin zaman iptal edebilirsin.",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "İptal ettiğinde Premium özellikleri fatura döneminin sonuna kadar kullanmaya devam edersin."
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Hesabım sayfasına git.",
+          "Premium planın altında “Planı iptal et” seçeneğine tıkla.",
+          "İptali onayla."
+        ]
+      },
+      {
+        "type": "tip",
+        "text": "İndirdiğin şarkılar Premium bittiğinde çevrimdışı dinlenemez."
+      }
+    ],
+    "related": [
+      "premium-plan-degistirme"
+    ]
+  },
+  {
+    "slug": "odeme-yontemleri",
+    "title": "Hangi ödeme yöntemlerini kabul ediyorsunuz?",
+    "category": "odeme",
+    "summary": "Kredi kartı, banka kartı ve hediye kartı ile ödeme yapabilirsin.",
+    "blocks": [
+      {
+        "type": "ul",
+        "items": [
+          "Visa, Mastercard ve Troy logolu kredi/banka kartları",
+          "Spotify hediye kartları",
+          "Taksit seçenekleri (anlaşmalı kartlarda 3 ve 6 taksit)"
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Kart bilgilerin saklanmaz. Bu ders projesinde ödeme adımı tamamen simüle edilir; gerçek tahsilat yapılmaz."
+      }
+    ],
+    "related": [
+      "fatura-ve-makbuz"
+    ]
+  },
+  {
+    "slug": "fatura-ve-makbuz",
+    "title": "Faturamı nereden görürüm?",
+    "category": "odeme",
+    "summary": "Sipariş faturaların Hesabım > Siparişlerim sayfasında.",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Her siparişin detay sayfasında ödeme özeti ve fatura bilgileri bulunur."
+      },
+      {
+        "type": "p",
+        "text": "Kurumsal fatura için sipariş sırasında adres başlığına şirket adını yazabilirsin."
+      }
+    ],
+    "related": [
+      "siparis-takibi"
+    ]
+  },
+  {
+    "slug": "siparis-takibi",
+    "title": "Siparişimi nasıl takip ederim?",
+    "category": "siparis",
+    "summary": "Siparişlerinin durumunu Hesabım > Siparişlerim sayfasından izleyebilirsin.",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Siparişin şu aşamalardan geçer:"
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Sipariş alındı",
+          "Hazırlanıyor",
+          "Kargoya verildi",
+          "Teslim edildi"
+        ]
+      },
+      {
+        "type": "tip",
+        "text": "Dijital ürünler (sesli kitap, e-bilet, hediye kartı) ödeme sonrası hemen e-posta ile gönderilir."
+      }
+    ],
+    "related": [
+      "kargo-sureleri",
+      "dijital-teslimat"
+    ]
+  },
+  {
+    "slug": "kargo-sureleri",
+    "title": "Kargo süreleri ve ücretleri",
+    "category": "siparis",
+    "summary": "Standart ve hızlı teslimat seçenekleri sunuyoruz.",
+    "blocks": [
+      {
+        "type": "ul",
+        "items": [
+          "Standart teslimat: 2–4 iş günü, 750 ₺ ve üzeri siparişlerde ücretsiz (altında 49,90 ₺).",
+          "Hızlı teslimat: 1–2 iş günü, 89,90 ₺.",
+          "Ön sipariş ürünleri çıkış tarihinde kargolanır."
+        ]
+      }
+    ],
+    "related": [
+      "siparis-takibi",
+      "iade-kosullari"
+    ]
+  },
+  {
+    "slug": "iade-kosullari",
+    "title": "İade nasıl yapılır?",
+    "category": "iade",
+    "summary": "Fiziksel ürünleri teslimattan itibaren 14 gün içinde iade edebilirsin.",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "İade edilecek ürün kullanılmamış ve orijinal ambalajında olmalıdır."
+      },
+      {
+        "type": "ol",
+        "items": [
+          "Hesabım > Siparişlerim sayfasından siparişini seç.",
+          "“İade talebi oluştur” bağlantısına tıkla.",
+          "Ürünü sana gönderilen iade koduyla kargoya ver."
+        ]
+      },
+      {
+        "type": "tip",
+        "text": "Açılmış plak, CD ve kasetlerde iade yalnızca üretim hatası durumunda kabul edilir."
+      }
+    ],
+    "related": [
+      "beden-degisimi",
+      "kargo-sureleri"
+    ]
+  },
+  {
+    "slug": "beden-degisimi",
+    "title": "Beden değişimi yapabilir miyim?",
+    "category": "iade",
+    "summary": "Tişört ve kapüşonlularda bir kez ücretsiz beden değişimi yapabilirsin.",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Değişim talebini teslimattan sonraki 14 gün içinde oluşturmalısın. Yeni beden stokta yoksa ücret iadesi yapılır."
+      }
+    ],
+    "related": [
+      "iade-kosullari"
+    ]
+  },
+  {
+    "slug": "dijital-teslimat",
+    "title": "Dijital ürünler nasıl teslim edilir?",
+    "category": "dijital",
+    "summary": "Sesli kitap, e-bilet ve hediye kartları kargo gerektirmez.",
+    "blocks": [
+      {
+        "type": "ul",
+        "items": [
+          "Sesli kitaplar ödemeden hemen sonra kitaplığına eklenir.",
+          "E-biletler QR kodlu PDF olarak e-posta ile gönderilir.",
+          "Hediye kartı kodları e-posta ile gelir."
+        ]
+      },
+      {
+        "type": "p",
+        "text": "Sepetinde yalnızca dijital ürünler varsa ödeme sırasında kargo adımı “Dijital teslimat” olarak seçilir."
+      }
+    ],
+    "related": [
+      "hediye-karti-kullanma",
+      "konser-bileti"
+    ]
+  },
+  {
+    "slug": "hediye-karti-kullanma",
+    "title": "Hediye kartımı nasıl kullanırım?",
+    "category": "dijital",
+    "summary": "Hediye kartı kodunu Premium ödemesinde ya da Mağaza alışverişinde kullanabilirsin.",
+    "blocks": [
+      {
+        "type": "ol",
+        "items": [
+          "Ödeme adımında “Hediye kartı kullan” seçeneğine tıkla.",
+          "Kartın üzerindeki 16 haneli kodu yaz.",
+          "Bakiyen sipariş tutarından düşülür."
+        ]
+      },
+      {
+        "type": "tip",
+        "text": "Hediye kartları 12 ay boyunca geçerlidir ve nakde çevrilemez."
+      }
+    ],
+    "related": [
+      "dijital-teslimat"
+    ]
+  },
+  {
+    "slug": "konser-bileti",
+    "title": "Konser biletimi başkasına devredebilir miyim?",
+    "category": "dijital",
+    "summary": "E-biletler konserden 48 saat öncesine kadar devredilebilir.",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Bilet devri için Siparişlerim sayfasındaki bilet satırında “Bileti devret” seçeneğini kullan. Devredilen bilet yeni sahibinin e-posta adresine gönderilir."
+      }
+    ],
+    "related": [
+      "dijital-teslimat"
+    ]
+  },
+  {
+    "slug": "hesap-guvenligi",
+    "title": "Hesabımı nasıl güvende tutarım?",
+    "category": "guvenlik",
+    "summary": "Güçlü bir şifre ve dikkatli kullanım hesabını korur.",
+    "blocks": [
+      {
+        "type": "ul",
+        "items": [
+          "En az 8 karakterli, harf ve rakam içeren bir şifre kullan.",
+          "Aynı şifreyi başka sitelerde kullanma.",
+          "Ortak bilgisayarlarda işin bitince oturumu kapat.",
+          "Senden şifre isteyen e-postalara yanıt verme."
+        ]
+      }
+    ],
+    "related": [
+      "sifremi-unuttum",
+      "veri-gizliligi"
+    ]
+  },
+  {
+    "slug": "veri-gizliligi",
+    "title": "Verilerim nasıl kullanılıyor?",
+    "category": "guvenlik",
+    "summary": "Kişisel verilerin yalnızca hizmeti sunmak için işlenir.",
+    "blocks": [
+      {
+        "type": "p",
+        "text": "Sepet, favori, adres ve sipariş bilgilerin hesabına bağlı olarak saklanır ve yalnızca sen erişebilirsin."
+      },
+      {
+        "type": "p",
+        "text": "Ayrıntılar için Gizlilik Politikası sayfasını inceleyebilirsin."
+      }
+    ],
+    "related": [
+      "hesap-guvenligi"
+    ]
+  }
+]

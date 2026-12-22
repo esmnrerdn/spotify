@@ -1,0 +1,38 @@
+[
+  {
+    "id": "hesap",
+    "name": "Hesap yardımı",
+    "description": "Giriş, şifre ve profil ayarları",
+    "icon": "user"
+  },
+  {
+    "id": "odeme",
+    "name": "Ödeme ve Premium",
+    "description": "Planlar, faturalar ve ödeme yöntemleri",
+    "icon": "card"
+  },
+  {
+    "id": "siparis",
+    "name": "Siparişler ve kargo",
+    "description": "Sipariş takibi, teslimat ve kargo ücretleri",
+    "icon": "box"
+  },
+  {
+    "id": "iade",
+    "name": "İade ve değişim",
+    "description": "İade koşulları ve beden değişimi",
+    "icon": "return"
+  },
+  {
+    "id": "dijital",
+    "name": "Dijital ürünler",
+    "description": "Sesli kitap, e-bilet ve hediye kartları",
+    "icon": "download"
+  },
+  {
+    "id": "guvenlik",
+    "name": "Güvenlik ve gizlilik",
+    "description": "Hesap güvenliği ve verilerin",
+    "icon": "shield"
+  }
+]
