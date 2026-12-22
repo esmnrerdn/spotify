@@ -1,0 +1,52 @@
+[
+  {
+    "id": "bn-1",
+    "title": "Işıklar Sönmeden plakta",
+    "subtitle": "Gece Yolcuları yeni albümüyle geliyor. Sınırlı renkli baskıyı kaçırma.",
+    "cta": "Ön sipariş ver",
+    "link": "/magaza/urun/p002",
+    "color": "#3d1f5c",
+    "image": "/img/banner/bn-1.svg?c=8f5cf0&c2=1b0c2a",
+    "placement": "store"
+  },
+  {
+    "id": "bn-2",
+    "title": "Yılbaşı İndirimi başladı",
+    "subtitle": "Tişört, kapüşonlu ve aksesuarlarda %20 indirim.",
+    "cta": "İndirimleri gör",
+    "link": "/magaza/kampanya/yilbasi-indirimi",
+    "color": "#5c0f24",
+    "image": "/img/banner/bn-2.svg?c=c81d4f&c2=2a0610",
+    "placement": "store"
+  },
+  {
+    "id": "bn-3",
+    "title": "Sesli Kitap Haftası",
+    "subtitle": "Seçili sesli kitaplarda %25 indirim. Dinlemeye hemen başla.",
+    "cta": "Sesli kitaplara göz at",
+    "link": "/magaza/kampanya/sesli-kitap-haftasi",
+    "color": "#16323d",
+    "image": "/img/banner/bn-3.svg?c=477d95&c2=0b1a20",
+    "placement": "store"
+  },
+  {
+    "id": "bn-4",
+    "title": "Konser biletleri satışta",
+    "subtitle": "2027 konserlerinde erken bilet avantajı.",
+    "cta": "Biletleri incele",
+    "link": "/magaza/kategori/konser-bileti",
+    "color": "#4a1a00",
+    "image": "/img/banner/bn-4.svg?c=d84000&c2=1f0a00",
+    "placement": "store"
+  },
+  {
+    "id": "bn-5",
+    "title": "Spotify Mağaza",
+    "subtitle": "Plaklar, merch, sesli kitaplar ve konser biletleri tek yerde.",
+    "cta": "Mağazayı keşfet",
+    "link": "/magaza",
+    "color": "#0d3b22",
+    "image": "/img/banner/bn-5.svg?c=1ed760&c2=0a2414",
+    "placement": "home"
+  }
+]

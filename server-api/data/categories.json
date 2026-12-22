@@ -1,0 +1,101 @@
+[
+  {
+    "id": "c-plak",
+    "slug": "plak",
+    "name": "Plak",
+    "description": "Sevdiğin albümler 180 gram plak baskısıyla.",
+    "color": "#e8115b",
+    "icon": "vinyl",
+    "productCount": 16
+  },
+  {
+    "id": "c-cd",
+    "slug": "cd",
+    "name": "CD",
+    "description": "Kitapçıklı, koleksiyonluk CD baskıları.",
+    "color": "#1e3264",
+    "icon": "cd",
+    "productCount": 8
+  },
+  {
+    "id": "c-kaset",
+    "slug": "kaset",
+    "name": "Kaset",
+    "description": "Sınırlı sayıda üretilen renkli kasetler.",
+    "color": "#8d67ab",
+    "icon": "cassette",
+    "productCount": 8
+  },
+  {
+    "id": "c-tisort",
+    "slug": "tisort",
+    "name": "Tişört",
+    "description": "Sanatçılara özel tasarım tişörtler.",
+    "color": "#148a08",
+    "icon": "shirt",
+    "productCount": 16
+  },
+  {
+    "id": "c-kapusonlu",
+    "slug": "kapusonlu",
+    "name": "Kapüşonlu",
+    "description": "Turne ve albüm temalı kapüşonlu sweatshirtler.",
+    "color": "#509bf5",
+    "icon": "hoodie",
+    "productCount": 8
+  },
+  {
+    "id": "c-aksesuar",
+    "slug": "aksesuar",
+    "name": "Aksesuar",
+    "description": "Şapka, bez çanta, rozet ve daha fazlası.",
+    "color": "#e1118c",
+    "icon": "cap",
+    "productCount": 8
+  },
+  {
+    "id": "c-poster",
+    "slug": "poster",
+    "name": "Poster",
+    "description": "Duvarına müzik kat: albüm posterleri.",
+    "color": "#ba5d07",
+    "icon": "poster",
+    "productCount": 8
+  },
+  {
+    "id": "c-sesli-kitap",
+    "slug": "sesli-kitap",
+    "name": "Sesli Kitap",
+    "description": "Romanlardan kişisel gelişime binlerce saatlik dinleme.",
+    "color": "#477d95",
+    "icon": "book",
+    "productCount": 20
+  },
+  {
+    "id": "c-konser-bileti",
+    "slug": "konser-bileti",
+    "name": "Konser Bileti",
+    "description": "Sevdiğin sanatçıları sahnede izle.",
+    "color": "#d84000",
+    "icon": "ticket",
+    "productCount": 8
+  },
+  {
+    "id": "c-hediye-karti",
+    "slug": "hediye-karti",
+    "name": "Hediye Kartı",
+    "description": "Müzik hediye etmenin en kolay yolu.",
+    "color": "#27856a",
+    "icon": "gift",
+    "productCount": 4
+  },
+  {
+    "id": "c-premium",
+    "slug": "premium",
+    "name": "Premium Planları",
+    "description": "Reklamsız, çevrimdışı ve sınırsız dinleme.",
+    "color": "#7358ff",
+    "icon": "premium",
+    "productCount": 4
+  }
+]

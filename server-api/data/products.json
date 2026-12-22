@@ -1,0 +1,5585 @@
+[
+  {
+    "id": "p001",
+    "slug": "son-vapur-plak",
+    "title": "Son Vapur (Plak)",
+    "brandId": "b-gece-yolculari",
+    "brandSlug": "gece-yolculari",
+    "brandName": "Gece Yolcuları",
+    "categoryId": "c-plak",
+    "categorySlug": "plak",
+    "categoryName": "Plak",
+    "price": 1139.9,
+    "oldPrice": 1339.9,
+    "images": [
+      "/img/cover/p001-1.svg?c=e2364a&l=Son%20Vapur",
+      "/img/vinyl/p001-2.svg?c=e2364a&l=Son%20Vapur",
+      "/img/back/p001-3.svg?c=e2364a&l=Son%20Vapur"
+    ],
+    "description": "Gece Yolcuları grubunun 2024 yılında yayımlanan “Son Vapur” albümü, 180 gram plak baskısıyla. Kapak içinde şarkı sözleri kitapçığı ve dijital indirme kodu yer alır.",
+    "features": [
+      "180 gram vinil",
+      "33⅓ devir",
+      "Şarkı sözü kitapçığı",
+      "Dijital indirme kodu"
+    ],
+    "variants": [
+      {
+        "id": "renk",
+        "name": "Plak rengi",
+        "options": [
+          {
+            "id": "siyah",
+            "label": "Siyah",
+            "priceDiff": 0,
+            "stock": 18
+          },
+          {
+            "id": "renkli",
+            "label": "Renkli (sınırlı)",
+            "priceDiff": 200,
+            "stock": 5
+          }
+        ]
+      }
+    ],
+    "rating": 4.8,
+    "reviewCount": 431,
+    "stock": 36,
+    "tags": [
+      "indirim"
+    ],
+    "isDigital": false,
+    "popularity": 719,
+    "createdAt": "2026-05-07T09:00:00.000Z",
+    "campaignIds": [
+      "k-plak-gunleri"
+    ]
+  },
+  {
+    "id": "p002",
+    "slug": "isiklar-sonmeden-plak",
+    "title": "Işıklar Sönmeden (Plak)",
+    "brandId": "b-gece-yolculari",
+    "brandSlug": "gece-yolculari",
+    "brandName": "Gece Yolcuları",
+    "categoryId": "c-plak",
+    "categorySlug": "plak",
+    "categoryName": "Plak",
+    "price": 1279.9,
+    "oldPrice": 1509.9,
+    "images": [
+      "/img/cover/p002-1.svg?c=e2364a&l=I%C5%9F%C4%B1klar%20S%C3%B6nmeden",
+      "/img/vinyl/p002-2.svg?c=e2364a&l=I%C5%9F%C4%B1klar%20S%C3%B6nmeden",
+      "/img/back/p002-3.svg?c=e2364a&l=I%C5%9F%C4%B1klar%20S%C3%B6nmeden"
+    ],
+    "description": "“Işıklar Sönmeden”, Gece Yolcuları grubunun 2026 tarihli yeni albümü. Çift kapaklı (gatefold) özel baskı; içinden poster çıkar.",
+    "features": [
+      "180 gram vinil",
+      "Gatefold kapak",
+      "Albüm posteri hediye",
+      "Dijital indirme kodu"
+    ],
+    "variants": [
+      {
+        "id": "renk",
+        "name": "Plak rengi",
+        "options": [
+          {
+            "id": "siyah",
+            "label": "Siyah",
+            "priceDiff": 0,
+            "stock": 35
+          },
+          {
+            "id": "renkli",
+            "label": "Renkli (sınırlı)",
+            "priceDiff": 250,
+            "stock": 6
+          }
+        ]
+      }
+    ],
+    "rating": 4.3,
+    "reviewCount": 461,
+    "stock": 6,
+    "tags": [
+      "on-siparis",
+      "sinirli",
+      "yeni",
+      "indirim"
+    ],
+    "isDigital": false,
+    "popularity": 558,
+    "createdAt": "2026-12-13T09:00:00.000Z",
+    "campaignIds": [
+      "k-plak-gunleri"
+    ]
+  },
+  {
+    "id": "p003",
+    "slug": "isiklar-sonmeden-cd",
+    "title": "Işıklar Sönmeden (CD)",
+    "brandId": "b-gece-yolculari",
+    "brandSlug": "gece-yolculari",
+    "brandName": "Gece Yolcuları",
+    "categoryId": "c-cd",
+    "categorySlug": "cd",
+    "categoryName": "CD",
+    "price": 489.9,
+    "oldPrice": null,
+    "images": [
+      "/img/cover/p003-1.svg?c=e2364a&l=I%C5%9F%C4%B1klar%20S%C3%B6nmeden",
+      "/img/cd/p003-2.svg?c=e2364a&l=I%C5%9F%C4%B1klar%20S%C3%B6nmeden",
+      "/img/back/p003-3.svg?c=e2364a&l=I%C5%9F%C4%B1klar%20S%C3%B6nmeden"
+    ],
+    "description": "“Işıklar Sönmeden” albümünün CD baskısı. 12 sayfalık kitapçıkta şarkı sözleri ve kayıt fotoğrafları bulunur.",
+    "features": [
+      "Standart jewel kutu",
+      "12 sayfa kitapçık",
+      "9 şarkı"
+    ],
+    "variants": [],
+    "rating": 4.8,
+    "reviewCount": 413,
+    "stock": 119,
+    "tags": [],
+    "isDigital": false,
+    "popularity": 235,
+    "createdAt": "2026-11-01T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p004",
+    "slug": "son-vapur-kaset",
+    "title": "Son Vapur (Kaset)",
+    "brandId": "b-gece-yolculari",
+    "brandSlug": "gece-yolculari",
+    "brandName": "Gece Yolcuları",
+    "categoryId": "c-kaset",
+    "categorySlug": "kaset",
+    "categoryName": "Kaset",
+    "price": 399.9,
+    "oldPrice": null,
+    "images": [
+      "/img/cassette/p004-1.svg?c=e2364a&l=Son%20Vapur",
+      "/img/cover/p004-2.svg?c=e2364a&l=Son%20Vapur",
+      "/img/back/p004-3.svg?c=e2364a&l=Son%20Vapur"
+    ],
+    "description": "Nostaljiyi sevenler için “Son Vapur” albümünün sınırlı sayıda üretilen kaset baskısı.",
+    "features": [
+      "Sınırlı üretim",
+      "Renkli kaset gövdesi",
+      "Katlanır kapak"
+    ],
+    "variants": [],
+    "rating": 4.4,
+    "reviewCount": 419,
+    "stock": 85,
+    "tags": [
+      "sinirli"
+    ],
+    "isDigital": false,
+    "popularity": 285,
+    "createdAt": "2026-06-15T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p005",
+    "slug": "gece-yolculari-logo-tisort",
+    "title": "Gece Yolcuları Logo Tişört",
+    "brandId": "b-gece-yolculari",
+    "brandSlug": "gece-yolculari",
+    "brandName": "Gece Yolcuları",
+    "categoryId": "c-tisort",
+    "categorySlug": "tisort",
+    "categoryName": "Tişört",
+    "price": 869.9,
+    "oldPrice": null,
+    "images": [
+      "/img/shirt/p005-1.svg?c=e2364a&l=Gece%20Yolcular%C4%B1",
+      "/img/shirt/p005-2.svg?c=e2364a&l=Gece%20Yolcular%C4%B1",
+      "/img/shirt/p005-3.svg?c=e2364a&l=Gece%20Yolcular%C4%B1"
+    ],
+    "description": "Gece Yolcuları logosunun ön yüze baskılı olduğu klasik kesim tişört. Arka yüzde albüm adları yer alır.",
+    "features": [
+      "%100 pamuk",
+      "Unisex kesim",
+      "Serigrafi baskı",
+      "30°C’de ters çevirerek yıkayın"
+    ],
+    "variants": [
+      {
+        "id": "beden",
+        "name": "Beden",
+        "options": [
+          {
+            "id": "s",
+            "label": "S",
+            "priceDiff": 0,
+            "stock": 21
+          },
+          {
+            "id": "m",
+            "label": "M",
+            "priceDiff": 0,
+            "stock": 26
+          },
+          {
+            "id": "l",
+            "label": "L",
+            "priceDiff": 0,
+            "stock": 19
+          },
+          {
+            "id": "xl",
+            "label": "XL",
+            "priceDiff": 0,
+            "stock": 10
+          }
+        ]
+      },
+      {
+        "id": "renk",
+        "name": "Renk",
+        "options": [
+          {
+            "id": "siyah",
+            "label": "Siyah",
+            "priceDiff": 0,
+            "stock": 6
+          },
+          {
+            "id": "beyaz",
+            "label": "Beyaz",
+            "priceDiff": 0,
+            "stock": 3
+          }
+        ]
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 136,
+    "stock": 97,
+    "tags": [],
+    "isDigital": false,
+    "popularity": 321,
+    "createdAt": "2026-01-15T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p006",
+    "slug": "isiklar-sonmeden-turne-tisortu",
+    "title": "Işıklar Sönmeden Turne Tişörtü",
+    "brandId": "b-gece-yolculari",
+    "brandSlug": "gece-yolculari",
+    "brandName": "Gece Yolcuları",
+    "categoryId": "c-tisort",
+    "categorySlug": "tisort",
+    "categoryName": "Tişört",
+    "price": 729.9,
+    "oldPrice": 909.9,
+    "images": [
+      "/img/shirt/p006-1.svg?c=e2364a&l=I%C5%9F%C4%B1klar%20S%C3%B6nmeden&s=Gece%20Yolcular%C4%B1",
+      "/img/shirt/p006-2.svg?c=e2364a&l=I%C5%9F%C4%B1klar%20S%C3%B6nmeden&s=Gece%20Yolcular%C4%B1",
+      "/img/shirt/p006-3.svg?c=e2364a&l=I%C5%9F%C4%B1klar%20S%C3%B6nmeden&s=Gece%20Yolcular%C4%B1"
+    ],
+    "description": "“Işıklar Sönmeden” turnesine özel tasarım. Arka yüzde turne şehirleri listesi baskılıdır.",
+    "features": [
+      "%100 pamuk",
+      "Oversize kesim",
+      "Ön ve arka baskı"
+    ],
+    "variants": [
+      {
+        "id": "beden",
+        "name": "Beden",
+        "options": [
+          {
+            "id": "s",
+            "label": "S",
+            "priceDiff": 0,
+            "stock": 3
+          },
+          {
+            "id": "m",
+            "label": "M",
+            "priceDiff": 0,
+            "stock": 14
+          },
+          {
+            "id": "l",
+            "label": "L",
+            "priceDiff": 0,
+            "stock": 13
+          },
+          {
+            "id": "xl",
+            "label": "XL",
+            "priceDiff": 0,
+            "stock": 1
+          }
+        ]
+      }
+    ],
+    "rating": 4.1,
+    "reviewCount": 323,
+    "stock": 84,
+    "tags": [
+      "indirim"
+    ],
+    "isDigital": false,
+    "popularity": 269,
+    "createdAt": "2026-09-10T09:00:00.000Z",
+    "campaignIds": [
+      "k-yilbasi-indirimi"
+    ]
+  },
+  {
+    "id": "p007",
+    "slug": "isiklar-sonmeden-kapusonlu-sweatshirt",
+    "title": "Işıklar Sönmeden Kapüşonlu Sweatshirt",
+    "brandId": "b-gece-yolculari",
+    "brandSlug": "gece-yolculari",
+    "brandName": "Gece Yolcuları",
+    "categoryId": "c-kapusonlu",
+    "categorySlug": "kapusonlu",
+    "categoryName": "Kapüşonlu",
+    "price": 1439.9,
+    "oldPrice": null,
+    "images": [
+      "/img/hoodie/p007-1.svg?c=e2364a&l=I%C5%9F%C4%B1klar%20S%C3%B6nmeden&s=Gece%20Yolcular%C4%B1",
+      "/img/hoodie/p007-2.svg?c=e2364a&l=I%C5%9F%C4%B1klar%20S%C3%B6nmeden&s=Gece%20Yolcular%C4%B1",
+      "/img/hoodie/p007-3.svg?c=e2364a&l=I%C5%9F%C4%B1klar%20S%C3%B6nmeden&s=Gece%20Yolcular%C4%B1"
+    ],
+    "description": "Kalın dokulu, içi şardonlu kapüşonlu sweatshirt. Göğüste “Işıklar Sönmeden” işlemesi bulunur.",
+    "features": [
+      "%80 pamuk, %20 polyester",
+      "Kanguru cep",
+      "Ayarlanabilir kapüşon"
+    ],
+    "variants": [
+      {
+        "id": "beden",
+        "name": "Beden",
+        "options": [
+          {
+            "id": "s",
+            "label": "S",
+            "priceDiff": 0,
+            "stock": 2
+          },
+          {
+            "id": "m",
+            "label": "M",
+            "priceDiff": 0,
+            "stock": 13
+          },
+          {
+            "id": "l",
+            "label": "L",
+            "priceDiff": 0,
+            "stock": 26
+          },
+          {
+            "id": "xl",
+            "label": "XL",
+            "priceDiff": 0,
+            "stock": 0
+          }
+        ]
+      },
+      {
+        "id": "renk",
+        "name": "Renk",
+        "options": [
+          {
+            "id": "siyah",
+            "label": "Siyah",
+            "priceDiff": 0,
+            "stock": 38
+          },
+          {
+            "id": "gri",
+            "label": "Gri melanj",
+            "priceDiff": 0,
+            "stock": 35
+          }
+        ]
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 109,
+    "stock": 91,
+    "tags": [],
+    "isDigital": false,
+    "popularity": 231,
+    "createdAt": "2026-05-05T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p008",
+    "slug": "gece-yolculari-sapka",
+    "title": "Gece Yolcuları Şapka",
+    "brandId": "b-gece-yolculari",
+    "brandSlug": "gece-yolculari",
+    "brandName": "Gece Yolcuları",
+    "categoryId": "c-aksesuar",
+    "categorySlug": "aksesuar",
+    "categoryName": "Aksesuar",
+    "price": 509.9,
+    "oldPrice": 639.9,
+    "images": [
+      "/img/acc-cap/p008-1.svg?c=e2364a&l=Gece%20Yolcular%C4%B1",
+      "/img/acc-cap/p008-2.svg?c=e2364a&l=Gece%20Yolcular%C4%B1",
+      "/img/cover/p008-3.svg?c=e2364a&l=Gece%20Yolcular%C4%B1"
+    ],
+    "description": "Gece Yolcuları hayranları için şapka. Günlük kullanıma uygun, dayanıklı malzeme.",
+    "features": [
+      "Ayarlanabilir arka toka",
+      "Nakış işlemeli logo",
+      "Tek beden"
+    ],
+    "variants": [],
+    "rating": 4.6,
+    "reviewCount": 308,
+    "stock": 55,
+    "tags": [
+      "indirim"
+    ],
+    "isDigital": false,
+    "popularity": 38,
+    "createdAt": "2026-03-16T09:00:00.000Z",
+    "campaignIds": [
+      "k-yilbasi-indirimi"
+    ]
+  },
+  {
+    "id": "p009",
+    "slug": "son-vapur-poster",
+    "title": "Son Vapur Poster",
+    "brandId": "b-gece-yolculari",
+    "brandSlug": "gece-yolculari",
+    "brandName": "Gece Yolcuları",
+    "categoryId": "c-poster",
+    "categorySlug": "poster",
+    "categoryName": "Poster",
+    "price": 259.9,
+    "oldPrice": null,
+    "images": [
+      "/img/poster/p009-1.svg?c=e2364a&l=Son%20Vapur",
+      "/img/poster/p009-2.svg?c=e2364a&l=Son%20Vapur",
+      "/img/cover/p009-3.svg?c=e2364a&l=Son%20Vapur"
+    ],
+    "description": "“Son Vapur” albüm kapağından uyarlanan poster. Mat kuşe kâğıda yüksek çözünürlükte basılır.",
+    "features": [
+      "Mat kuşe kâğıt",
+      "Çerçeve dahil değildir",
+      "Rulo halinde gönderilir"
+    ],
+    "variants": [
+      {
+        "id": "boyut",
+        "name": "Boyut",
+        "options": [
+          {
+            "id": "50x70",
+            "label": "50 × 70 cm",
+            "priceDiff": 0,
+            "stock": 17
+          },
+          {
+            "id": "70x100",
+            "label": "70 × 100 cm",
+            "priceDiff": 150,
+            "stock": 17
+          }
+        ]
+      }
+    ],
+    "rating": 3.7,
+    "reviewCount": 22,
+    "stock": 0,
+    "tags": [],
+    "isDigital": false,
+    "popularity": 184,
+    "createdAt": "2026-01-26T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p010",
+    "slug": "gece-yolculari-izmir-konseri",
+    "title": "Gece Yolcuları — İzmir Konseri",
+    "brandId": "b-gece-yolculari",
+    "brandSlug": "gece-yolculari",
+    "brandName": "Gece Yolcuları",
+    "categoryId": "c-konser-bileti",
+    "categorySlug": "konser-bileti",
+    "categoryName": "Konser Bileti",
+    "price": 1179.9,
+    "oldPrice": 1309.9,
+    "images": [
+      "/img/ticket/p010-1.svg?c=e2364a&l=Gece%20Yolcular%C4%B1&s=19%20Ocak%202027%20%C2%B7%20%C4%B0zmir",
+      "/img/stage/p010-2.svg?c=e2364a&l=Gece%20Yolcular%C4%B1&s=19%20Ocak%202027%20%C2%B7%20%C4%B0zmir",
+      "/img/cover/p010-3.svg?c=e2364a&l=Gece%20Yolcular%C4%B1&s=19%20Ocak%202027%20%C2%B7%20%C4%B0zmir"
+    ],
+    "description": "Gece Yolcuları, 19 Ocak 2027 akşamı Liman Sahnesi’nde! Biletler e-bilet olarak e-posta adresine gönderilir.",
+    "features": [
+      "Tarih: 19 Ocak 2027",
+      "Mekân: Liman Sahnesi, İzmir",
+      "Kapı açılış: 19.00 · Konser: 21.00",
+      "E-bilet (e-posta ile gönderilir)"
+    ],
+    "variants": [
+      {
+        "id": "kategori",
+        "name": "Bilet kategorisi",
+        "options": [
+          {
+            "id": "ayakta",
+            "label": "Ayakta",
+            "priceDiff": 0,
+            "stock": 25
+          },
+          {
+            "id": "tribun",
+            "label": "Tribün",
+            "priceDiff": 300,
+            "stock": 19
+          },
+          {
+            "id": "vip",
+            "label": "VIP",
+            "priceDiff": 900,
+            "stock": 0
+          }
+        ]
+      }
+    ],
+    "rating": 3.9,
+    "reviewCount": 254,
+    "stock": 9,
+    "tags": [
+      "cok-satan",
+      "indirim"
+    ],
+    "isDigital": true,
+    "popularity": 856,
+    "createdAt": "2026-05-04T09:00:00.000Z",
+    "campaignIds": [
+      "k-konser-sezonu"
+    ]
+  },
+  {
+    "id": "p011",
+    "slug": "kizilotesi-plak",
+    "title": "Kızılötesi (Plak)",
+    "brandId": "b-mavi-frekans",
+    "brandSlug": "mavi-frekans",
+    "brandName": "Mavi Frekans",
+    "categoryId": "c-plak",
+    "categorySlug": "plak",
+    "categoryName": "Plak",
+    "price": 1279.9,
+    "oldPrice": 1509.9,
+    "images": [
+      "/img/cover/p011-1.svg?c=3d7be0&l=K%C4%B1z%C4%B1l%C3%B6tesi",
+      "/img/vinyl/p011-2.svg?c=3d7be0&l=K%C4%B1z%C4%B1l%C3%B6tesi",
+      "/img/back/p011-3.svg?c=3d7be0&l=K%C4%B1z%C4%B1l%C3%B6tesi"
+    ],
+    "description": "Mavi Frekans grubunun 2023 yılında yayımlanan “Kızılötesi” albümü, 180 gram plak baskısıyla. Kapak içinde şarkı sözleri kitapçığı ve dijital indirme kodu yer alır.",
+    "features": [
+      "180 gram vinil",
+      "33⅓ devir",
+      "Şarkı sözü kitapçığı",
+      "Dijital indirme kodu"
+    ],
+    "variants": [
+      {
+        "id": "renk",
+        "name": "Plak rengi",
+        "options": [
+          {
+            "id": "siyah",
+            "label": "Siyah",
+            "priceDiff": 0,
+            "stock": 12
+          },
+          {
+            "id": "renkli",
+            "label": "Renkli (sınırlı)",
+            "priceDiff": 200,
+            "stock": 3
+          }
+        ]
+      }
+    ],
+    "rating": 3.7,
+    "reviewCount": 85,
+    "stock": 8,
+    "tags": [
+      "imzali",
+      "cok-satan",
+      "indirim"
+    ],
+    "isDigital": false,
+    "popularity": 842,
+    "createdAt": "2026-05-04T09:00:00.000Z",
+    "campaignIds": [
+      "k-plak-gunleri"
+    ]
+  },
+  {
+    "id": "p012",
+    "slug": "sinyal-kaybi-plak",
+    "title": "Sinyal Kaybı (Plak)",
+    "brandId": "b-mavi-frekans",
+    "brandSlug": "mavi-frekans",
+    "brandName": "Mavi Frekans",
+    "categoryId": "c-plak",
+    "categorySlug": "plak",
+    "categoryName": "Plak",
+    "price": 1329.9,
+    "oldPrice": null,
+    "images": [
+      "/img/cover/p012-1.svg?c=3d7be0&l=Sinyal%20Kayb%C4%B1",
+      "/img/vinyl/p012-2.svg?c=3d7be0&l=Sinyal%20Kayb%C4%B1",
+      "/img/back/p012-3.svg?c=3d7be0&l=Sinyal%20Kayb%C4%B1"
+    ],
+    "description": "“Sinyal Kaybı”, Mavi Frekans grubunun 2026 tarihli yeni albümü. Çift kapaklı (gatefold) özel baskı; içinden poster çıkar.",
+    "features": [
+      "180 gram vinil",
+      "Gatefold kapak",
+      "Albüm posteri hediye",
+      "Dijital indirme kodu"
+    ],
+    "variants": [
+      {
+        "id": "renk",
+        "name": "Plak rengi",
+        "options": [
+          {
+            "id": "siyah",
+            "label": "Siyah",
+            "priceDiff": 0,
+            "stock": 36
+          },
+          {
+            "id": "renkli",
+            "label": "Renkli (sınırlı)",
+            "priceDiff": 250,
+            "stock": 3
+          }
+        ]
+      }
+    ],
+    "rating": 3.7,
+    "reviewCount": 147,
+    "stock": 111,
+    "tags": [
+      "sinirli"
+    ],
+    "isDigital": false,
+    "popularity": 497,
+    "createdAt": "2026-10-11T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p013",
+    "slug": "sinyal-kaybi-cd",
+    "title": "Sinyal Kaybı (CD)",
+    "brandId": "b-mavi-frekans",
+    "brandSlug": "mavi-frekans",
+    "brandName": "Mavi Frekans",
+    "categoryId": "c-cd",
+    "categorySlug": "cd",
+    "categoryName": "CD",
+    "price": 479.9,
+    "oldPrice": null,
+    "images": [
+      "/img/cover/p013-1.svg?c=3d7be0&l=Sinyal%20Kayb%C4%B1",
+      "/img/cd/p013-2.svg?c=3d7be0&l=Sinyal%20Kayb%C4%B1",
+      "/img/back/p013-3.svg?c=3d7be0&l=Sinyal%20Kayb%C4%B1"
+    ],
+    "description": "“Sinyal Kaybı” albümünün CD baskısı. 12 sayfalık kitapçıkta şarkı sözleri ve kayıt fotoğrafları bulunur.",
+    "features": [
+      "Standart jewel kutu",
+      "12 sayfa kitapçık",
+      "12 şarkı"
+    ],
+    "variants": [],
+    "rating": 3.9,
+    "reviewCount": 186,
+    "stock": 103,
+    "tags": [],
+    "isDigital": false,
+    "popularity": 563,
+    "createdAt": "2026-08-14T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p014",
+    "slug": "kizilotesi-kaset",
+    "title": "Kızılötesi (Kaset)",
+    "brandId": "b-mavi-frekans",
+    "brandSlug": "mavi-frekans",
+    "brandName": "Mavi Frekans",
+    "categoryId": "c-kaset",
+    "categorySlug": "kaset",
+    "categoryName": "Kaset",
+    "price": 369.9,
+    "oldPrice": null,
+    "images": [
+      "/img/cassette/p014-1.svg?c=3d7be0&l=K%C4%B1z%C4%B1l%C3%B6tesi",
+      "/img/cover/p014-2.svg?c=3d7be0&l=K%C4%B1z%C4%B1l%C3%B6tesi",
+      "/img/back/p014-3.svg?c=3d7be0&l=K%C4%B1z%C4%B1l%C3%B6tesi"
+    ],
+    "description": "Nostaljiyi sevenler için “Kızılötesi” albümünün sınırlı sayıda üretilen kaset baskısı.",
+    "features": [
+      "Sınırlı üretim",
+      "Renkli kaset gövdesi",
+      "Katlanır kapak"
+    ],
+    "variants": [],
+    "rating": 3.9,
+    "reviewCount": 383,
+    "stock": 54,
+    "tags": [
+      "sinirli"
+    ],
+    "isDigital": false,
+    "popularity": 629,
+    "createdAt": "2026-03-24T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p015",
+    "slug": "mavi-frekans-logo-tisort",
+    "title": "Mavi Frekans Logo Tişört",
+    "brandId": "b-mavi-frekans",
+    "brandSlug": "mavi-frekans",
+    "brandName": "Mavi Frekans",
+    "categoryId": "c-tisort",
+    "categorySlug": "tisort",
+    "categoryName": "Tişört",
+    "price": 829.9,
+    "oldPrice": null,
+    "images": [
+      "/img/shirt/p015-1.svg?c=3d7be0&l=Mavi%20Frekans",
+      "/img/shirt/p015-2.svg?c=3d7be0&l=Mavi%20Frekans",
+      "/img/shirt/p015-3.svg?c=3d7be0&l=Mavi%20Frekans"
+    ],
+    "description": "Mavi Frekans logosunun ön yüze baskılı olduğu klasik kesim tişört. Arka yüzde albüm adları yer alır.",
+    "features": [
+      "%100 pamuk",
+      "Unisex kesim",
+      "Serigrafi baskı",
+      "30°C’de ters çevirerek yıkayın"
+    ],
+    "variants": [
+      {
+        "id": "beden",
+        "name": "Beden",
+        "options": [
+          {
+            "id": "s",
+            "label": "S",
+            "priceDiff": 0,
+            "stock": 14
+          },
+          {
+            "id": "m",
+            "label": "M",
+            "priceDiff": 0,
+            "stock": 39
+          },
+          {
+            "id": "l",
+            "label": "L",
+            "priceDiff": 0,
+            "stock": 10
+          },
+          {
+            "id": "xl",
+            "label": "XL",
+            "priceDiff": 0,
+            "stock": 0
+          }
+        ]
+      },
+      {
+        "id": "renk",
+        "name": "Renk",
+        "options": [
+          {
+            "id": "siyah",
+            "label": "Siyah",
+            "priceDiff": 0,
+            "stock": 27
+          },
+          {
+            "id": "beyaz",
+            "label": "Beyaz",
+            "priceDiff": 0,
+            "stock": 6
+          }
+        ]
+      }
+    ],
+    "rating": 4.2,
+    "reviewCount": 414,
+    "stock": 10,
+    "tags": [],
+    "isDigital": false,
+    "popularity": 365,
+    "createdAt": "2026-08-27T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p016",
+    "slug": "sinyal-kaybi-turne-tisortu",
+    "title": "Sinyal Kaybı Turne Tişörtü",
+    "brandId": "b-mavi-frekans",
+    "brandSlug": "mavi-frekans",
+    "brandName": "Mavi Frekans",
+    "categoryId": "c-tisort",
+    "categorySlug": "tisort",
+    "categoryName": "Tişört",
+    "price": 709.9,
+    "oldPrice": 889.9,
+    "images": [
+      "/img/shirt/p016-1.svg?c=3d7be0&l=Sinyal%20Kayb%C4%B1&s=Mavi%20Frekans",
+      "/img/shirt/p016-2.svg?c=3d7be0&l=Sinyal%20Kayb%C4%B1&s=Mavi%20Frekans",
+      "/img/shirt/p016-3.svg?c=3d7be0&l=Sinyal%20Kayb%C4%B1&s=Mavi%20Frekans"
+    ],
+    "description": "“Sinyal Kaybı” turnesine özel tasarım. Arka yüzde turne şehirleri listesi baskılıdır.",
+    "features": [
+      "%100 pamuk",
+      "Oversize kesim",
+      "Ön ve arka baskı"
+    ],
+    "variants": [
+      {
+        "id": "beden",
+        "name": "Beden",
+        "options": [
+          {
+            "id": "s",
+            "label": "S",
+            "priceDiff": 0,
+            "stock": 23
+          },
+          {
+            "id": "m",
+            "label": "M",
+            "priceDiff": 0,
+            "stock": 7
+          },
+          {
+            "id": "l",
+            "label": "L",
+            "priceDiff": 0,
+            "stock": 11
+          },
+          {
+            "id": "xl",
+            "label": "XL",
+            "priceDiff": 0,
+            "stock": 0
+          }
+        ]
+      }
+    ],
+    "rating": 4.6,
+    "reviewCount": 289,
+    "stock": 31,
+    "tags": [
+      "indirim"
+    ],
+    "isDigital": false,
+    "popularity": 160,
+    "createdAt": "2026-07-08T09:00:00.000Z",
+    "campaignIds": [
+      "k-yilbasi-indirimi"
+    ]
+  },
+  {
+    "id": "p017",
+    "slug": "sinyal-kaybi-kapusonlu-sweatshirt",
+    "title": "Sinyal Kaybı Kapüşonlu Sweatshirt",
+    "brandId": "b-mavi-frekans",
+    "brandSlug": "mavi-frekans",
+    "brandName": "Mavi Frekans",
+    "categoryId": "c-kapusonlu",
+    "categorySlug": "kapusonlu",
+    "categoryName": "Kapüşonlu",
+    "price": 1409.9,
+    "oldPrice": null,
+    "images": [
+      "/img/hoodie/p017-1.svg?c=3d7be0&l=Sinyal%20Kayb%C4%B1&s=Mavi%20Frekans",
+      "/img/hoodie/p017-2.svg?c=3d7be0&l=Sinyal%20Kayb%C4%B1&s=Mavi%20Frekans",
+      "/img/hoodie/p017-3.svg?c=3d7be0&l=Sinyal%20Kayb%C4%B1&s=Mavi%20Frekans"
+    ],
+    "description": "Kalın dokulu, içi şardonlu kapüşonlu sweatshirt. Göğüste “Sinyal Kaybı” işlemesi bulunur.",
+    "features": [
+      "%80 pamuk, %20 polyester",
+      "Kanguru cep",
+      "Ayarlanabilir kapüşon"
+    ],
+    "variants": [
+      {
+        "id": "beden",
+        "name": "Beden",
+        "options": [
+          {
+            "id": "s",
+            "label": "S",
+            "priceDiff": 0,
+            "stock": 9
+          },
+          {
+            "id": "m",
+            "label": "M",
+            "priceDiff": 0,
+            "stock": 28
+          },
+          {
+            "id": "l",
+            "label": "L",
+            "priceDiff": 0,
+            "stock": 12
+          },
+          {
+            "id": "xl",
+            "label": "XL",
+            "priceDiff": 0,
+            "stock": 0
+          }
+        ]
+      },
+      {
+        "id": "renk",
+        "name": "Renk",
+        "options": [
+          {
+            "id": "siyah",
+            "label": "Siyah",
+            "priceDiff": 0,
+            "stock": 20
+          },
+          {
+            "id": "gri",
+            "label": "Gri melanj",
+            "priceDiff": 0,
+            "stock": 34
+          }
+        ]
+      }
+    ],
+    "rating": 4.4,
+    "reviewCount": 291,
+    "stock": 98,
+    "tags": [
+      "cok-satan"
+    ],
+    "isDigital": false,
+    "popularity": 869,
+    "createdAt": "2026-08-08T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p018",
+    "slug": "mavi-frekans-bez-canta",
+    "title": "Mavi Frekans Bez Çanta",
+    "brandId": "b-mavi-frekans",
+    "brandSlug": "mavi-frekans",
+    "brandName": "Mavi Frekans",
+    "categoryId": "c-aksesuar",
+    "categorySlug": "aksesuar",
+    "categoryName": "Aksesuar",
+    "price": 469.9,
+    "oldPrice": 589.9,
+    "images": [
+      "/img/acc-tote/p018-1.svg?c=3d7be0&l=Mavi%20Frekans",
+      "/img/acc-tote/p018-2.svg?c=3d7be0&l=Mavi%20Frekans",
+      "/img/cover/p018-3.svg?c=3d7be0&l=Mavi%20Frekans"
+    ],
+    "description": "Mavi Frekans hayranları için bez çanta. Günlük kullanıma uygun, dayanıklı malzeme.",
+    "features": [
+      "%100 organik pamuk",
+      "38 × 42 cm",
+      "Uzun sap"
+    ],
+    "variants": [],
+    "rating": 4.1,
+    "reviewCount": 132,
+    "stock": 104,
+    "tags": [
+      "indirim"
+    ],
+    "isDigital": false,
+    "popularity": 211,
+    "createdAt": "2026-01-22T09:00:00.000Z",
+    "campaignIds": [
+      "k-yilbasi-indirimi"
+    ]
+  },
+  {
+    "id": "p019",
+    "slug": "kizilotesi-poster",
+    "title": "Kızılötesi Poster",
+    "brandId": "b-mavi-frekans",
+    "brandSlug": "mavi-frekans",
+    "brandName": "Mavi Frekans",
+    "categoryId": "c-poster",
+    "categorySlug": "poster",
+    "categoryName": "Poster",
+    "price": 309.9,
+    "oldPrice": null,
+    "images": [
+      "/img/poster/p019-1.svg?c=3d7be0&l=K%C4%B1z%C4%B1l%C3%B6tesi",
+      "/img/poster/p019-2.svg?c=3d7be0&l=K%C4%B1z%C4%B1l%C3%B6tesi",
+      "/img/cover/p019-3.svg?c=3d7be0&l=K%C4%B1z%C4%B1l%C3%B6tesi"
+    ],
+    "description": "“Kızılötesi” albüm kapağından uyarlanan poster. Mat kuşe kâğıda yüksek çözünürlükte basılır.",
+    "features": [
+      "Mat kuşe kâğıt",
+      "Çerçeve dahil değildir",
+      "Rulo halinde gönderilir"
+    ],
+    "variants": [
+      {
+        "id": "boyut",
+        "name": "Boyut",
+        "options": [
+          {
+            "id": "50x70",
+            "label": "50 × 70 cm",
+            "priceDiff": 0,
+            "stock": 24
+          },
+          {
+            "id": "70x100",
+            "label": "70 × 100 cm",
+            "priceDiff": 150,
+            "stock": 36
+          }
+        ]
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 209,
+    "stock": 87,
+    "tags": [
+      "yeni"
+    ],
+    "isDigital": false,
+    "popularity": 751,
+    "createdAt": "2026-12-02T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p020",
+    "slug": "mavi-frekans-istanbul-konseri",
+    "title": "Mavi Frekans — İstanbul Konseri",
+    "brandId": "b-mavi-frekans",
+    "brandSlug": "mavi-frekans",
+    "brandName": "Mavi Frekans",
+    "categoryId": "c-konser-bileti",
+    "categorySlug": "konser-bileti",
+    "categoryName": "Konser Bileti",
+    "price": 1079.9,
+    "oldPrice": 1199.9,
+    "images": [
+      "/img/ticket/p020-1.svg?c=3d7be0&l=Mavi%20Frekans&s=22%20%C5%9Eubat%202027%20%C2%B7%20%C4%B0stanbul",
+      "/img/stage/p020-2.svg?c=3d7be0&l=Mavi%20Frekans&s=22%20%C5%9Eubat%202027%20%C2%B7%20%C4%B0stanbul",
+      "/img/cover/p020-3.svg?c=3d7be0&l=Mavi%20Frekans&s=22%20%C5%9Eubat%202027%20%C2%B7%20%C4%B0stanbul"
+    ],
+    "description": "Mavi Frekans, 22 Şubat 2027 akşamı Fabrika Sahne’nde! Biletler e-bilet olarak e-posta adresine gönderilir.",
+    "features": [
+      "Tarih: 22 Şubat 2027",
+      "Mekân: Fabrika Sahne, İstanbul",
+      "Kapı açılış: 19.00 · Konser: 21.00",
+      "E-bilet (e-posta ile gönderilir)"
+    ],
+    "variants": [
+      {
+        "id": "kategori",
+        "name": "Bilet kategorisi",
+        "options": [
+          {
+            "id": "ayakta",
+            "label": "Ayakta",
+            "priceDiff": 0,
+            "stock": 27
+          },
+          {
+            "id": "tribun",
+            "label": "Tribün",
+            "priceDiff": 300,
+            "stock": 32
+          },
+          {
+            "id": "vip",
+            "label": "VIP",
+            "priceDiff": 900,
+            "stock": 0
+          }
+        ]
+      }
+    ],
+    "rating": 4.3,
+    "reviewCount": 44,
+    "stock": 97,
+    "tags": [
+      "indirim"
+    ],
+    "isDigital": true,
+    "popularity": 240,
+    "createdAt": "2026-04-04T09:00:00.000Z",
+    "campaignIds": [
+      "k-konser-sezonu"
+    ]
+  },
+  {
+    "id": "p021",
+    "slug": "pazartesi-cicekleri-plak",
+    "title": "Pazartesi Çiçekleri (Plak)",
+    "brandId": "b-lale-sari",
+    "brandSlug": "lale-sari",
+    "brandName": "Lale Sarı",
+    "categoryId": "c-plak",
+    "categorySlug": "plak",
+    "categoryName": "Plak",
+    "price": 1469.9,
+    "oldPrice": null,
+    "images": [
+      "/img/cover/p021-1.svg?c=e8b923&l=Pazartesi%20%C3%87i%C3%A7ekleri",
+      "/img/vinyl/p021-2.svg?c=e8b923&l=Pazartesi%20%C3%87i%C3%A7ekleri",
+      "/img/back/p021-3.svg?c=e8b923&l=Pazartesi%20%C3%87i%C3%A7ekleri"
+    ],
+    "description": "Lale Sarı adlı sanatçının 2025 yılında yayımlanan “Pazartesi Çiçekleri” albümü, 180 gram plak baskısıyla. Kapak içinde şarkı sözleri kitapçığı ve dijital indirme kodu yer alır.",
+    "features": [
+      "180 gram vinil",
+      "33⅓ devir",
+      "Şarkı sözü kitapçığı",
+      "Dijital indirme kodu"
+    ],
+    "variants": [
+      {
+        "id": "renk",
+        "name": "Plak rengi",
+        "options": [
+          {
+            "id": "siyah",
+            "label": "Siyah",
+            "priceDiff": 0,
+            "stock": 3
+          },
+          {
+            "id": "renkli",
+            "label": "Renkli (sınırlı)",
+            "priceDiff": 200,
+            "stock": 5
+          }
+        ]
+      }
+    ],
+    "rating": 4.8,
+    "reviewCount": 213,
+    "stock": 38,
+    "tags": [
+      "yeni"
+    ],
+    "isDigital": false,
+    "popularity": 305,
+    "createdAt": "2026-11-30T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p022",
+    "slug": "ayna-ayna-plak",
+    "title": "Ayna Ayna (Plak)",
+    "brandId": "b-lale-sari",
+    "brandSlug": "lale-sari",
+    "brandName": "Lale Sarı",
+    "categoryId": "c-plak",
+    "categorySlug": "plak",
+    "categoryName": "Plak",
+    "price": 1439.9,
+    "oldPrice": 1689.9,
+    "images": [
+      "/img/cover/p022-1.svg?c=e8b923&l=Ayna%20Ayna",
+      "/img/vinyl/p022-2.svg?c=e8b923&l=Ayna%20Ayna",
+      "/img/back/p022-3.svg?c=e8b923&l=Ayna%20Ayna"
+    ],
+    "description": "“Ayna Ayna”, Lale Sarı adlı sanatçının 2026 tarihli yeni albümü. Çift kapaklı (gatefold) özel baskı; içinden poster çıkar.",
+    "features": [
+      "180 gram vinil",
+      "Gatefold kapak",
+      "Albüm posteri hediye",
+      "Dijital indirme kodu"
+    ],
+    "variants": [
+      {
+        "id": "renk",
+        "name": "Plak rengi",
+        "options": [
+          {
+            "id": "siyah",
+            "label": "Siyah",
+            "priceDiff": 0,
+            "stock": 4
+          },
+          {
+            "id": "renkli",
+            "label": "Renkli (sınırlı)",
+            "priceDiff": 250,
+            "stock": 1
+          }
+        ]
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 468,
+    "stock": 37,
+    "tags": [
+      "sinirli",
+      "indirim"
+    ],
+    "isDigital": false,
+    "popularity": 223,
+    "createdAt": "2026-06-19T09:00:00.000Z",
+    "campaignIds": [
+      "k-plak-gunleri"
+    ]
+  },
+  {
+    "id": "p023",
+    "slug": "ayna-ayna-cd",
+    "title": "Ayna Ayna (CD)",
+    "brandId": "b-lale-sari",
+    "brandSlug": "lale-sari",
+    "brandName": "Lale Sarı",
+    "categoryId": "c-cd",
+    "categorySlug": "cd",
+    "categoryName": "CD",
+    "price": 449.9,
+    "oldPrice": null,
+    "images": [
+      "/img/cover/p023-1.svg?c=e8b923&l=Ayna%20Ayna",
+      "/img/cd/p023-2.svg?c=e8b923&l=Ayna%20Ayna",
+      "/img/back/p023-3.svg?c=e8b923&l=Ayna%20Ayna"
+    ],
+    "description": "“Ayna Ayna” albümünün CD baskısı. 12 sayfalık kitapçıkta şarkı sözleri ve kayıt fotoğrafları bulunur.",
+    "features": [
+      "Standart jewel kutu",
+      "12 sayfa kitapçık",
+      "13 şarkı"
+    ],
+    "variants": [],
+    "rating": 4.3,
+    "reviewCount": 162,
+    "stock": 72,
+    "tags": [],
+    "isDigital": false,
+    "popularity": 241,
+    "createdAt": "2026-05-06T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p024",
+    "slug": "pazartesi-cicekleri-kaset",
+    "title": "Pazartesi Çiçekleri (Kaset)",
+    "brandId": "b-lale-sari",
+    "brandSlug": "lale-sari",
+    "brandName": "Lale Sarı",
+    "categoryId": "c-kaset",
+    "categorySlug": "kaset",
+    "categoryName": "Kaset",
+    "price": 369.9,
+    "oldPrice": null,
+    "images": [
+      "/img/cassette/p024-1.svg?c=e8b923&l=Pazartesi%20%C3%87i%C3%A7ekleri",
+      "/img/cover/p024-2.svg?c=e8b923&l=Pazartesi%20%C3%87i%C3%A7ekleri",
+      "/img/back/p024-3.svg?c=e8b923&l=Pazartesi%20%C3%87i%C3%A7ekleri"
+    ],
+    "description": "Nostaljiyi sevenler için “Pazartesi Çiçekleri” albümünün sınırlı sayıda üretilen kaset baskısı.",
+    "features": [
+      "Sınırlı üretim",
+      "Renkli kaset gövdesi",
+      "Katlanır kapak"
+    ],
+    "variants": [],
+    "rating": 4,
+    "reviewCount": 107,
+    "stock": 63,
+    "tags": [
+      "sinirli"
+    ],
+    "isDigital": false,
+    "popularity": 623,
+    "createdAt": "2026-08-26T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p025",
+    "slug": "lale-sari-logo-tisort",
+    "title": "Lale Sarı Logo Tişört",
+    "brandId": "b-lale-sari",
+    "brandSlug": "lale-sari",
+    "brandName": "Lale Sarı",
+    "categoryId": "c-tisort",
+    "categorySlug": "tisort",
+    "categoryName": "Tişört",
+    "price": 819.9,
+    "oldPrice": null,
+    "images": [
+      "/img/shirt/p025-1.svg?c=e8b923&l=Lale%20Sar%C4%B1",
+      "/img/shirt/p025-2.svg?c=e8b923&l=Lale%20Sar%C4%B1",
+      "/img/shirt/p025-3.svg?c=e8b923&l=Lale%20Sar%C4%B1"
+    ],
+    "description": "Lale Sarı logosunun ön yüze baskılı olduğu klasik kesim tişört. Arka yüzde albüm adları yer alır.",
+    "features": [
+      "%100 pamuk",
+      "Unisex kesim",
+      "Serigrafi baskı",
+      "30°C’de ters çevirerek yıkayın"
+    ],
+    "variants": [
+      {
+        "id": "beden",
+        "name": "Beden",
+        "options": [
+          {
+            "id": "s",
+            "label": "S",
+            "priceDiff": 0,
+            "stock": 35
+          },
+          {
+            "id": "m",
+            "label": "M",
+            "priceDiff": 0,
+            "stock": 26
+          },
+          {
+            "id": "l",
+            "label": "L",
+            "priceDiff": 0,
+            "stock": 14
+          },
+          {
+            "id": "xl",
+            "label": "XL",
+            "priceDiff": 0,
+            "stock": 5
+          }
+        ]
+      },
+      {
+        "id": "renk",
+        "name": "Renk",
+        "options": [
+          {
+            "id": "siyah",
+            "label": "Siyah",
+            "priceDiff": 0,
+            "stock": 22
+          },
+          {
+            "id": "beyaz",
+            "label": "Beyaz",
+            "priceDiff": 0,
+            "stock": 27
+          }
+        ]
+      }
+    ],
+    "rating": 4.2,
+    "reviewCount": 60,
+    "stock": 61,
+    "tags": [
+      "cok-satan"
+    ],
+    "isDigital": false,
+    "popularity": 996,
+    "createdAt": "2026-08-03T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p026",
+    "slug": "ayna-ayna-turne-tisortu",
+    "title": "Ayna Ayna Turne Tişörtü",
+    "brandId": "b-lale-sari",
+    "brandSlug": "lale-sari",
+    "brandName": "Lale Sarı",
+    "categoryId": "c-tisort",
+    "categorySlug": "tisort",
+    "categoryName": "Tişört",
+    "price": 679.9,
+    "oldPrice": 849.9,
+    "images": [
+      "/img/shirt/p026-1.svg?c=e8b923&l=Ayna%20Ayna&s=Lale%20Sar%C4%B1",
+      "/img/shirt/p026-2.svg?c=e8b923&l=Ayna%20Ayna&s=Lale%20Sar%C4%B1",
+      "/img/shirt/p026-3.svg?c=e8b923&l=Ayna%20Ayna&s=Lale%20Sar%C4%B1"
+    ],
+    "description": "“Ayna Ayna” turnesine özel tasarım. Arka yüzde turne şehirleri listesi baskılıdır.",
+    "features": [
+      "%100 pamuk",
+      "Oversize kesim",
+      "Ön ve arka baskı"
+    ],
+    "variants": [
+      {
+        "id": "beden",
+        "name": "Beden",
+        "options": [
+          {
+            "id": "s",
+            "label": "S",
+            "priceDiff": 0,
+            "stock": 2
+          },
+          {
+            "id": "m",
+            "label": "M",
+            "priceDiff": 0,
+            "stock": 23
+          },
+          {
+            "id": "l",
+            "label": "L",
+            "priceDiff": 0,
+            "stock": 27
+          },
+          {
+            "id": "xl",
+            "label": "XL",
+            "priceDiff": 0,
+            "stock": 0
+          }
+        ]
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 308,
+    "stock": 19,
+    "tags": [
+      "indirim"
+    ],
+    "isDigital": false,
+    "popularity": 569,
+    "createdAt": "2026-06-26T09:00:00.000Z",
+    "campaignIds": [
+      "k-yilbasi-indirimi"
+    ]
+  },
+  {
+    "id": "p027",
+    "slug": "ayna-ayna-kapusonlu-sweatshirt",
+    "title": "Ayna Ayna Kapüşonlu Sweatshirt",
+    "brandId": "b-lale-sari",
+    "brandSlug": "lale-sari",
+    "brandName": "Lale Sarı",
+    "categoryId": "c-kapusonlu",
+    "categorySlug": "kapusonlu",
+    "categoryName": "Kapüşonlu",
+    "price": 1649.9,
+    "oldPrice": null,
+    "images": [
+      "/img/hoodie/p027-1.svg?c=e8b923&l=Ayna%20Ayna&s=Lale%20Sar%C4%B1",
+      "/img/hoodie/p027-2.svg?c=e8b923&l=Ayna%20Ayna&s=Lale%20Sar%C4%B1",
+      "/img/hoodie/p027-3.svg?c=e8b923&l=Ayna%20Ayna&s=Lale%20Sar%C4%B1"
+    ],
+    "description": "Kalın dokulu, içi şardonlu kapüşonlu sweatshirt. Göğüste “Ayna Ayna” işlemesi bulunur.",
+    "features": [
+      "%80 pamuk, %20 polyester",
+      "Kanguru cep",
+      "Ayarlanabilir kapüşon"
+    ],
+    "variants": [
+      {
+        "id": "beden",
+        "name": "Beden",
+        "options": [
+          {
+            "id": "s",
+            "label": "S",
+            "priceDiff": 0,
+            "stock": 11
+          },
+          {
+            "id": "m",
+            "label": "M",
+            "priceDiff": 0,
+            "stock": 17
+          },
+          {
+            "id": "l",
+            "label": "L",
+            "priceDiff": 0,
+            "stock": 3
+          },
+          {
+            "id": "xl",
+            "label": "XL",
+            "priceDiff": 0,
+            "stock": 2
+          }
+        ]
+      },
+      {
+        "id": "renk",
+        "name": "Renk",
+        "options": [
+          {
+            "id": "siyah",
+            "label": "Siyah",
+            "priceDiff": 0,
+            "stock": 30
+          },
+          {
+            "id": "gri",
+            "label": "Gri melanj",
+            "priceDiff": 0,
+            "stock": 21
+          }
+        ]
+      }
+    ],
+    "rating": 4.8,
+    "reviewCount": 369,
+    "stock": 49,
+    "tags": [
+      "yeni"
+    ],
+    "isDigital": false,
+    "popularity": 627,
+    "createdAt": "2026-12-05T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p028",
+    "slug": "lale-sari-rozet-seti",
+    "title": "Lale Sarı Rozet Seti",
+    "brandId": "b-lale-sari",
+    "brandSlug": "lale-sari",
+    "brandName": "Lale Sarı",
+    "categoryId": "c-aksesuar",
+    "categorySlug": "aksesuar",
+    "categoryName": "Aksesuar",
+    "price": 329.9,
+    "oldPrice": 409.9,
+    "images": [
+      "/img/acc-pins/p028-1.svg?c=e8b923&l=Lale%20Sar%C4%B1",
+      "/img/acc-pins/p028-2.svg?c=e8b923&l=Lale%20Sar%C4%B1",
+      "/img/cover/p028-3.svg?c=e8b923&l=Lale%20Sar%C4%B1"
+    ],
+    "description": "Lale Sarı hayranları için rozet seti. Günlük kullanıma uygun, dayanıklı malzeme.",
+    "features": [
+      "4 adet metal rozet",
+      "Emaye baskı",
+      "Kelebek arkalık"
+    ],
+    "variants": [],
+    "rating": 4.7,
+    "reviewCount": 127,
+    "stock": 0,
+    "tags": [
+      "indirim"
+    ],
+    "isDigital": false,
+    "popularity": 636,
+    "createdAt": "2026-08-02T09:00:00.000Z",
+    "campaignIds": [
+      "k-yilbasi-indirimi"
+    ]
+  },
+  {
+    "id": "p029",
+    "slug": "pazartesi-cicekleri-poster",
+    "title": "Pazartesi Çiçekleri Poster",
+    "brandId": "b-lale-sari",
+    "brandSlug": "lale-sari",
+    "brandName": "Lale Sarı",
+    "categoryId": "c-poster",
+    "categorySlug": "poster",
+    "categoryName": "Poster",
+    "price": 379.9,
+    "oldPrice": null,
+    "images": [
+      "/img/poster/p029-1.svg?c=e8b923&l=Pazartesi%20%C3%87i%C3%A7ekleri",
+      "/img/poster/p029-2.svg?c=e8b923&l=Pazartesi%20%C3%87i%C3%A7ekleri",
+      "/img/cover/p029-3.svg?c=e8b923&l=Pazartesi%20%C3%87i%C3%A7ekleri"
+    ],
+    "description": "“Pazartesi Çiçekleri” albüm kapağından uyarlanan poster. Mat kuşe kâğıda yüksek çözünürlükte basılır.",
+    "features": [
+      "Mat kuşe kâğıt",
+      "Çerçeve dahil değildir",
+      "Rulo halinde gönderilir"
+    ],
+    "variants": [
+      {
+        "id": "boyut",
+        "name": "Boyut",
+        "options": [
+          {
+            "id": "50x70",
+            "label": "50 × 70 cm",
+            "priceDiff": 0,
+            "stock": 25
+          },
+          {
+            "id": "70x100",
+            "label": "70 × 100 cm",
+            "priceDiff": 150,
+            "stock": 13
+          }
+        ]
+      }
+    ],
+    "rating": 4.7,
+    "reviewCount": 464,
+    "stock": 112,
+    "tags": [
+      "cok-satan"
+    ],
+    "isDigital": false,
+    "popularity": 813,
+    "createdAt": "2026-06-18T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p030",
+    "slug": "lale-sari-ankara-konseri",
+    "title": "Lale Sarı — Ankara Konseri",
+    "brandId": "b-lale-sari",
+    "brandSlug": "lale-sari",
+    "brandName": "Lale Sarı",
+    "categoryId": "c-konser-bileti",
+    "categorySlug": "konser-bileti",
+    "categoryName": "Konser Bileti",
+    "price": 949.9,
+    "oldPrice": 1059.9,
+    "images": [
+      "/img/ticket/p030-1.svg?c=e8b923&l=Lale%20Sar%C4%B1&s=23%20Mart%202027%20%C2%B7%20Ankara",
+      "/img/stage/p030-2.svg?c=e8b923&l=Lale%20Sar%C4%B1&s=23%20Mart%202027%20%C2%B7%20Ankara",
+      "/img/cover/p030-3.svg?c=e8b923&l=Lale%20Sar%C4%B1&s=23%20Mart%202027%20%C2%B7%20Ankara"
+    ],
+    "description": "Lale Sarı, 23 Mart 2027 akşamı Kuzey Konser Salonu’nde! Biletler e-bilet olarak e-posta adresine gönderilir.",
+    "features": [
+      "Tarih: 23 Mart 2027",
+      "Mekân: Kuzey Konser Salonu, Ankara",
+      "Kapı açılış: 19.00 · Konser: 21.00",
+      "E-bilet (e-posta ile gönderilir)"
+    ],
+    "variants": [
+      {
+        "id": "kategori",
+        "name": "Bilet kategorisi",
+        "options": [
+          {
+            "id": "ayakta",
+            "label": "Ayakta",
+            "priceDiff": 0,
+            "stock": 33
+          },
+          {
+            "id": "tribun",
+            "label": "Tribün",
+            "priceDiff": 300,
+            "stock": 11
+          },
+          {
+            "id": "vip",
+            "label": "VIP",
+            "priceDiff": 900,
+            "stock": 0
+          }
+        ]
+      }
+    ],
+    "rating": 3.9,
+    "reviewCount": 307,
+    "stock": 22,
+    "tags": [
+      "indirim"
+    ],
+    "isDigital": true,
+    "popularity": 323,
+    "createdAt": "2026-07-29T09:00:00.000Z",
+    "campaignIds": [
+      "k-konser-sezonu"
+    ]
+  },
+  {
+    "id": "p031",
+    "slug": "beton-siirler-plak",
+    "title": "Beton Şiirler (Plak)",
+    "brandId": "b-ayaz-kara",
+    "brandSlug": "ayaz-kara",
+    "brandName": "Ayaz Kara",
+    "categoryId": "c-plak",
+    "categorySlug": "plak",
+    "categoryName": "Plak",
+    "price": 1019.9,
+    "oldPrice": 1199.9,
+    "images": [
+      "/img/cover/p031-1.svg?c=8a8f98&l=Beton%20%C5%9Eiirler",
+      "/img/vinyl/p031-2.svg?c=8a8f98&l=Beton%20%C5%9Eiirler",
+      "/img/back/p031-3.svg?c=8a8f98&l=Beton%20%C5%9Eiirler"
+    ],
+    "description": "Ayaz Kara adlı sanatçının 2024 yılında yayımlanan “Beton Şiirler” albümü, 180 gram plak baskısıyla. Kapak içinde şarkı sözleri kitapçığı ve dijital indirme kodu yer alır.",
+    "features": [
+      "180 gram vinil",
+      "33⅓ devir",
+      "Şarkı sözü kitapçığı",
+      "Dijital indirme kodu"
+    ],
+    "variants": [
+      {
+        "id": "renk",
+        "name": "Plak rengi",
+        "options": [
+          {
+            "id": "siyah",
+            "label": "Siyah",
+            "priceDiff": 0,
+            "stock": 5
+          },
+          {
+            "id": "renkli",
+            "label": "Renkli (sınırlı)",
+            "priceDiff": 200,
+            "stock": 5
+          }
+        ]
+      }
+    ],
+    "rating": 4.2,
+    "reviewCount": 289,
+    "stock": 66,
+    "tags": [
+      "indirim"
+    ],
+    "isDigital": false,
+    "popularity": 690,
+    "createdAt": "2026-03-29T09:00:00.000Z",
+    "campaignIds": [
+      "k-plak-gunleri"
+    ]
+  },
+  {
+    "id": "p032",
+    "slug": "kuzey-ruzg-ri-plak",
+    "title": "Kuzey Rüzgârı (Plak)",
+    "brandId": "b-ayaz-kara",
+    "brandSlug": "ayaz-kara",
+    "brandName": "Ayaz Kara",
+    "categoryId": "c-plak",
+    "categorySlug": "plak",
+    "categoryName": "Plak",
+    "price": 1299.9,
+    "oldPrice": 1529.9,
+    "images": [
+      "/img/cover/p032-1.svg?c=8a8f98&l=Kuzey%20R%C3%BCzg%C3%A2r%C4%B1",
+      "/img/vinyl/p032-2.svg?c=8a8f98&l=Kuzey%20R%C3%BCzg%C3%A2r%C4%B1",
+      "/img/back/p032-3.svg?c=8a8f98&l=Kuzey%20R%C3%BCzg%C3%A2r%C4%B1"
+    ],
+    "description": "“Kuzey Rüzgârı”, Ayaz Kara adlı sanatçının 2026 tarihli yeni albümü. Çift kapaklı (gatefold) özel baskı; içinden poster çıkar.",
+    "features": [
+      "180 gram vinil",
+      "Gatefold kapak",
+      "Albüm posteri hediye",
+      "Dijital indirme kodu"
+    ],
+    "variants": [
+      {
+        "id": "renk",
+        "name": "Plak rengi",
+        "options": [
+          {
+            "id": "siyah",
+            "label": "Siyah",
+            "priceDiff": 0,
+            "stock": 36
+          },
+          {
+            "id": "renkli",
+            "label": "Renkli (sınırlı)",
+            "priceDiff": 250,
+            "stock": 5
+          }
+        ]
+      }
+    ],
+    "rating": 3.8,
+    "reviewCount": 290,
+    "stock": 94,
+    "tags": [
+      "on-siparis",
+      "sinirli",
+      "yeni",
+      "indirim"
+    ],
+    "isDigital": false,
+    "popularity": 648,
+    "createdAt": "2026-12-13T09:00:00.000Z",
+    "campaignIds": [
+      "k-plak-gunleri"
+    ]
+  },
+  {
+    "id": "p033",
+    "slug": "kuzey-ruzg-ri-cd",
+    "title": "Kuzey Rüzgârı (CD)",
+    "brandId": "b-ayaz-kara",
+    "brandSlug": "ayaz-kara",
+    "brandName": "Ayaz Kara",
+    "categoryId": "c-cd",
+    "categorySlug": "cd",
+    "categoryName": "CD",
+    "price": 529.9,
+    "oldPrice": null,
+    "images": [
+      "/img/cover/p033-1.svg?c=8a8f98&l=Kuzey%20R%C3%BCzg%C3%A2r%C4%B1",
+      "/img/cd/p033-2.svg?c=8a8f98&l=Kuzey%20R%C3%BCzg%C3%A2r%C4%B1",
+      "/img/back/p033-3.svg?c=8a8f98&l=Kuzey%20R%C3%BCzg%C3%A2r%C4%B1"
+    ],
+    "description": "“Kuzey Rüzgârı” albümünün CD baskısı. 12 sayfalık kitapçıkta şarkı sözleri ve kayıt fotoğrafları bulunur.",
+    "features": [
+      "Standart jewel kutu",
+      "12 sayfa kitapçık",
+      "12 şarkı"
+    ],
+    "variants": [],
+    "rating": 4,
+    "reviewCount": 49,
+    "stock": 11,
+    "tags": [],
+    "isDigital": false,
+    "popularity": 293,
+    "createdAt": "2026-04-29T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p034",
+    "slug": "beton-siirler-kaset",
+    "title": "Beton Şiirler (Kaset)",
+    "brandId": "b-ayaz-kara",
+    "brandSlug": "ayaz-kara",
+    "brandName": "Ayaz Kara",
+    "categoryId": "c-kaset",
+    "categorySlug": "kaset",
+    "categoryName": "Kaset",
+    "price": 399.9,
+    "oldPrice": null,
+    "images": [
+      "/img/cassette/p034-1.svg?c=8a8f98&l=Beton%20%C5%9Eiirler",
+      "/img/cover/p034-2.svg?c=8a8f98&l=Beton%20%C5%9Eiirler",
+      "/img/back/p034-3.svg?c=8a8f98&l=Beton%20%C5%9Eiirler"
+    ],
+    "description": "Nostaljiyi sevenler için “Beton Şiirler” albümünün sınırlı sayıda üretilen kaset baskısı.",
+    "features": [
+      "Sınırlı üretim",
+      "Renkli kaset gövdesi",
+      "Katlanır kapak"
+    ],
+    "variants": [],
+    "rating": 3.9,
+    "reviewCount": 203,
+    "stock": 65,
+    "tags": [
+      "sinirli",
+      "yeni"
+    ],
+    "isDigital": false,
+    "popularity": 400,
+    "createdAt": "2026-12-15T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p035",
+    "slug": "ayaz-kara-logo-tisort",
+    "title": "Ayaz Kara Logo Tişört",
+    "brandId": "b-ayaz-kara",
+    "brandSlug": "ayaz-kara",
+    "brandName": "Ayaz Kara",
+    "categoryId": "c-tisort",
+    "categorySlug": "tisort",
+    "categoryName": "Tişört",
+    "price": 819.9,
+    "oldPrice": null,
+    "images": [
+      "/img/shirt/p035-1.svg?c=8a8f98&l=Ayaz%20Kara",
+      "/img/shirt/p035-2.svg?c=8a8f98&l=Ayaz%20Kara",
+      "/img/shirt/p035-3.svg?c=8a8f98&l=Ayaz%20Kara"
+    ],
+    "description": "Ayaz Kara logosunun ön yüze baskılı olduğu klasik kesim tişört. Arka yüzde albüm adları yer alır.",
+    "features": [
+      "%100 pamuk",
+      "Unisex kesim",
+      "Serigrafi baskı",
+      "30°C’de ters çevirerek yıkayın"
+    ],
+    "variants": [
+      {
+        "id": "beden",
+        "name": "Beden",
+        "options": [
+          {
+            "id": "s",
+            "label": "S",
+            "priceDiff": 0,
+            "stock": 40
+          },
+          {
+            "id": "m",
+            "label": "M",
+            "priceDiff": 0,
+            "stock": 27
+          },
+          {
+            "id": "l",
+            "label": "L",
+            "priceDiff": 0,
+            "stock": 40
+          },
+          {
+            "id": "xl",
+            "label": "XL",
+            "priceDiff": 0,
+            "stock": 3
+          }
+        ]
+      },
+      {
+        "id": "renk",
+        "name": "Renk",
+        "options": [
+          {
+            "id": "siyah",
+            "label": "Siyah",
+            "priceDiff": 0,
+            "stock": 7
+          },
+          {
+            "id": "beyaz",
+            "label": "Beyaz",
+            "priceDiff": 0,
+            "stock": 2
+          }
+        ]
+      }
+    ],
+    "rating": 3.9,
+    "reviewCount": 95,
+    "stock": 73,
+    "tags": [],
+    "isDigital": false,
+    "popularity": 287,
+    "createdAt": "2026-05-18T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p036",
+    "slug": "kuzey-ruzg-ri-turne-tisortu",
+    "title": "Kuzey Rüzgârı Turne Tişörtü",
+    "brandId": "b-ayaz-kara",
+    "brandSlug": "ayaz-kara",
+    "brandName": "Ayaz Kara",
+    "categoryId": "c-tisort",
+    "categorySlug": "tisort",
+    "categoryName": "Tişört",
+    "price": 749.9,
+    "oldPrice": 939.9,
+    "images": [
+      "/img/shirt/p036-1.svg?c=8a8f98&l=Kuzey%20R%C3%BCzg%C3%A2r%C4%B1&s=Ayaz%20Kara",
+      "/img/shirt/p036-2.svg?c=8a8f98&l=Kuzey%20R%C3%BCzg%C3%A2r%C4%B1&s=Ayaz%20Kara",
+      "/img/shirt/p036-3.svg?c=8a8f98&l=Kuzey%20R%C3%BCzg%C3%A2r%C4%B1&s=Ayaz%20Kara"
+    ],
+    "description": "“Kuzey Rüzgârı” turnesine özel tasarım. Arka yüzde turne şehirleri listesi baskılıdır.",
+    "features": [
+      "%100 pamuk",
+      "Oversize kesim",
+      "Ön ve arka baskı"
+    ],
+    "variants": [
+      {
+        "id": "beden",
+        "name": "Beden",
+        "options": [
+          {
+            "id": "s",
+            "label": "S",
+            "priceDiff": 0,
+            "stock": 26
+          },
+          {
+            "id": "m",
+            "label": "M",
+            "priceDiff": 0,
+            "stock": 9
+          },
+          {
+            "id": "l",
+            "label": "L",
+            "priceDiff": 0,
+            "stock": 33
+          },
+          {
+            "id": "xl",
+            "label": "XL",
+            "priceDiff": 0,
+            "stock": 8
+          }
+        ]
+      }
+    ],
+    "rating": 4.3,
+    "reviewCount": 175,
+    "stock": 8,
+    "tags": [
+      "indirim"
+    ],
+    "isDigital": false,
+    "popularity": 697,
+    "createdAt": "2026-10-28T09:00:00.000Z",
+    "campaignIds": [
+      "k-yilbasi-indirimi"
+    ]
+  },
+  {
+    "id": "p037",
+    "slug": "kuzey-ruzg-ri-kapusonlu-sweatshirt",
+    "title": "Kuzey Rüzgârı Kapüşonlu Sweatshirt",
+    "brandId": "b-ayaz-kara",
+    "brandSlug": "ayaz-kara",
+    "brandName": "Ayaz Kara",
+    "categoryId": "c-kapusonlu",
+    "categorySlug": "kapusonlu",
+    "categoryName": "Kapüşonlu",
+    "price": 1819.9,
+    "oldPrice": null,
+    "images": [
+      "/img/hoodie/p037-1.svg?c=8a8f98&l=Kuzey%20R%C3%BCzg%C3%A2r%C4%B1&s=Ayaz%20Kara",
+      "/img/hoodie/p037-2.svg?c=8a8f98&l=Kuzey%20R%C3%BCzg%C3%A2r%C4%B1&s=Ayaz%20Kara",
+      "/img/hoodie/p037-3.svg?c=8a8f98&l=Kuzey%20R%C3%BCzg%C3%A2r%C4%B1&s=Ayaz%20Kara"
+    ],
+    "description": "Kalın dokulu, içi şardonlu kapüşonlu sweatshirt. Göğüste “Kuzey Rüzgârı” işlemesi bulunur.",
+    "features": [
+      "%80 pamuk, %20 polyester",
+      "Kanguru cep",
+      "Ayarlanabilir kapüşon"
+    ],
+    "variants": [
+      {
+        "id": "beden",
+        "name": "Beden",
+        "options": [
+          {
+            "id": "s",
+            "label": "S",
+            "priceDiff": 0,
+            "stock": 25
+          },
+          {
+            "id": "m",
+            "label": "M",
+            "priceDiff": 0,
+            "stock": 7
+          },
+          {
+            "id": "l",
+            "label": "L",
+            "priceDiff": 0,
+            "stock": 21
+          },
+          {
+            "id": "xl",
+            "label": "XL",
+            "priceDiff": 0,
+            "stock": 0
+          }
+        ]
+      },
+      {
+        "id": "renk",
+        "name": "Renk",
+        "options": [
+          {
+            "id": "siyah",
+            "label": "Siyah",
+            "priceDiff": 0,
+            "stock": 11
+          },
+          {
+            "id": "gri",
+            "label": "Gri melanj",
+            "priceDiff": 0,
+            "stock": 3
+          }
+        ]
+      }
+    ],
+    "rating": 4.1,
+    "reviewCount": 205,
+    "stock": 115,
+    "tags": [
+      "cok-satan"
+    ],
+    "isDigital": false,
+    "popularity": 817,
+    "createdAt": "2026-01-24T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p038",
+    "slug": "ayaz-kara-corap-seti",
+    "title": "Ayaz Kara Çorap Seti",
+    "brandId": "b-ayaz-kara",
+    "brandSlug": "ayaz-kara",
+    "brandName": "Ayaz Kara",
+    "categoryId": "c-aksesuar",
+    "categorySlug": "aksesuar",
+    "categoryName": "Aksesuar",
+    "price": 299.9,
+    "oldPrice": 379.9,
+    "images": [
+      "/img/acc-socks/p038-1.svg?c=8a8f98&l=Ayaz%20Kara",
+      "/img/acc-socks/p038-2.svg?c=8a8f98&l=Ayaz%20Kara",
+      "/img/cover/p038-3.svg?c=8a8f98&l=Ayaz%20Kara"
+    ],
+    "description": "Ayaz Kara hayranları için çorap seti. Günlük kullanıma uygun, dayanıklı malzeme.",
+    "features": [
+      "2 çift",
+      "Pamuklu, nefes alan doku",
+      "36–44 numara uyumlu"
+    ],
+    "variants": [],
+    "rating": 4.2,
+    "reviewCount": 111,
+    "stock": 99,
+    "tags": [
+      "indirim"
+    ],
+    "isDigital": false,
+    "popularity": 57,
+    "createdAt": "2026-04-12T09:00:00.000Z",
+    "campaignIds": [
+      "k-yilbasi-indirimi"
+    ]
+  },
+  {
+    "id": "p039",
+    "slug": "beton-siirler-poster",
+    "title": "Beton Şiirler Poster",
+    "brandId": "b-ayaz-kara",
+    "brandSlug": "ayaz-kara",
+    "brandName": "Ayaz Kara",
+    "categoryId": "c-poster",
+    "categorySlug": "poster",
+    "categoryName": "Poster",
+    "price": 279.9,
+    "oldPrice": null,
+    "images": [
+      "/img/poster/p039-1.svg?c=8a8f98&l=Beton%20%C5%9Eiirler",
+      "/img/poster/p039-2.svg?c=8a8f98&l=Beton%20%C5%9Eiirler",
+      "/img/cover/p039-3.svg?c=8a8f98&l=Beton%20%C5%9Eiirler"
+    ],
+    "description": "“Beton Şiirler” albüm kapağından uyarlanan poster. Mat kuşe kâğıda yüksek çözünürlükte basılır.",
+    "features": [
+      "Mat kuşe kâğıt",
+      "Çerçeve dahil değildir",
+      "Rulo halinde gönderilir"
+    ],
+    "variants": [
+      {
+        "id": "boyut",
+        "name": "Boyut",
+        "options": [
+          {
+            "id": "50x70",
+            "label": "50 × 70 cm",
+            "priceDiff": 0,
+            "stock": 29
+          },
+          {
+            "id": "70x100",
+            "label": "70 × 100 cm",
+            "priceDiff": 150,
+            "stock": 21
+          }
+        ]
+      }
+    ],
+    "rating": 4.2,
+    "reviewCount": 240,
+    "stock": 67,
+    "tags": [
+      "cok-satan"
+    ],
+    "isDigital": false,
+    "popularity": 821,
+    "createdAt": "2026-08-14T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p040",
+    "slug": "ayaz-kara-istanbul-konseri",
+    "title": "Ayaz Kara — İstanbul Konseri",
+    "brandId": "b-ayaz-kara",
+    "brandSlug": "ayaz-kara",
+    "brandName": "Ayaz Kara",
+    "categoryId": "c-konser-bileti",
+    "categorySlug": "konser-bileti",
+    "categoryName": "Konser Bileti",
+    "price": 949.9,
+    "oldPrice": 1059.9,
+    "images": [
+      "/img/ticket/p040-1.svg?c=8a8f98&l=Ayaz%20Kara&s=11%20Nisan%202027%20%C2%B7%20%C4%B0stanbul",
+      "/img/stage/p040-2.svg?c=8a8f98&l=Ayaz%20Kara&s=11%20Nisan%202027%20%C2%B7%20%C4%B0stanbul",
+      "/img/cover/p040-3.svg?c=8a8f98&l=Ayaz%20Kara&s=11%20Nisan%202027%20%C2%B7%20%C4%B0stanbul"
+    ],
+    "description": "Ayaz Kara, 11 Nisan 2027 akşamı Açıkhava Park’nde! Biletler e-bilet olarak e-posta adresine gönderilir.",
+    "features": [
+      "Tarih: 11 Nisan 2027",
+      "Mekân: Açıkhava Park, İstanbul",
+      "Kapı açılış: 19.00 · Konser: 21.00",
+      "E-bilet (e-posta ile gönderilir)"
+    ],
+    "variants": [
+      {
+        "id": "kategori",
+        "name": "Bilet kategorisi",
+        "options": [
+          {
+            "id": "ayakta",
+            "label": "Ayakta",
+            "priceDiff": 0,
+            "stock": 12
+          },
+          {
+            "id": "tribun",
+            "label": "Tribün",
+            "priceDiff": 300,
+            "stock": 28
+          },
+          {
+            "id": "vip",
+            "label": "VIP",
+            "priceDiff": 900,
+            "stock": 3
+          }
+        ]
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 153,
+    "stock": 109,
+    "tags": [
+      "indirim"
+    ],
+    "isDigital": true,
+    "popularity": 341,
+    "createdAt": "2026-03-02T09:00:00.000Z",
+    "campaignIds": [
+      "k-konser-sezonu"
+    ]
+  },
+  {
+    "id": "p041",
+    "slug": "duvar-k-gidi-plak",
+    "title": "Duvar Kâğıdı (Plak)",
+    "brandId": "b-kirmizi-oda",
+    "brandSlug": "kirmizi-oda",
+    "brandName": "Kırmızı Oda",
+    "categoryId": "c-plak",
+    "categorySlug": "plak",
+    "categoryName": "Plak",
+    "price": 1269.9,
+    "oldPrice": 1489.9,
+    "images": [
+      "/img/cover/p041-1.svg?c=b8322a&l=Duvar%20K%C3%A2%C4%9F%C4%B1d%C4%B1",
+      "/img/vinyl/p041-2.svg?c=b8322a&l=Duvar%20K%C3%A2%C4%9F%C4%B1d%C4%B1",
+      "/img/back/p041-3.svg?c=b8322a&l=Duvar%20K%C3%A2%C4%9F%C4%B1d%C4%B1"
+    ],
+    "description": "Kırmızı Oda grubunun 2023 yılında yayımlanan “Duvar Kâğıdı” albümü, 180 gram plak baskısıyla. Kapak içinde şarkı sözleri kitapçığı ve dijital indirme kodu yer alır.",
+    "features": [
+      "180 gram vinil",
+      "33⅓ devir",
+      "Şarkı sözü kitapçığı",
+      "Dijital indirme kodu"
+    ],
+    "variants": [
+      {
+        "id": "renk",
+        "name": "Plak rengi",
+        "options": [
+          {
+            "id": "siyah",
+            "label": "Siyah",
+            "priceDiff": 0,
+            "stock": 2
+          },
+          {
+            "id": "renkli",
+            "label": "Renkli (sınırlı)",
+            "priceDiff": 200,
+            "stock": 5
+          }
+        ]
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 169,
+    "stock": 17,
+    "tags": [
+      "indirim"
+    ],
+    "isDigital": false,
+    "popularity": 119,
+    "createdAt": "2026-08-09T09:00:00.000Z",
+    "campaignIds": [
+      "k-plak-gunleri"
+    ]
+  },
+  {
+    "id": "p042",
+    "slug": "sessiz-alarm-plak",
+    "title": "Sessiz Alarm (Plak)",
+    "brandId": "b-kirmizi-oda",
+    "brandSlug": "kirmizi-oda",
+    "brandName": "Kırmızı Oda",
+    "categoryId": "c-plak",
+    "categorySlug": "plak",
+    "categoryName": "Plak",
+    "price": 1769.9,
+    "oldPrice": null,
+    "images": [
+      "/img/cover/p042-1.svg?c=b8322a&l=Sessiz%20Alarm",
+      "/img/vinyl/p042-2.svg?c=b8322a&l=Sessiz%20Alarm",
+      "/img/back/p042-3.svg?c=b8322a&l=Sessiz%20Alarm"
+    ],
+    "description": "“Sessiz Alarm”, Kırmızı Oda grubunun 2025 tarihli yeni albümü. Çift kapaklı (gatefold) özel baskı; içinden poster çıkar.",
+    "features": [
+      "180 gram vinil",
+      "Gatefold kapak",
+      "Albüm posteri hediye",
+      "Dijital indirme kodu"
+    ],
+    "variants": [
+      {
+        "id": "renk",
+        "name": "Plak rengi",
+        "options": [
+          {
+            "id": "siyah",
+            "label": "Siyah",
+            "priceDiff": 0,
+            "stock": 34
+          },
+          {
+            "id": "renkli",
+            "label": "Renkli (sınırlı)",
+            "priceDiff": 250,
+            "stock": 4
+          }
+        ]
+      }
+    ],
+    "rating": 3.9,
+    "reviewCount": 296,
+    "stock": 75,
+    "tags": [
+      "sinirli"
+    ],
+    "isDigital": false,
+    "popularity": 388,
+    "createdAt": "2026-05-11T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p043",
+    "slug": "sessiz-alarm-cd",
+    "title": "Sessiz Alarm (CD)",
+    "brandId": "b-kirmizi-oda",
+    "brandSlug": "kirmizi-oda",
+    "brandName": "Kırmızı Oda",
+    "categoryId": "c-cd",
+    "categorySlug": "cd",
+    "categoryName": "CD",
+    "price": 409.9,
+    "oldPrice": null,
+    "images": [
+      "/img/cover/p043-1.svg?c=b8322a&l=Sessiz%20Alarm",
+      "/img/cd/p043-2.svg?c=b8322a&l=Sessiz%20Alarm",
+      "/img/back/p043-3.svg?c=b8322a&l=Sessiz%20Alarm"
+    ],
+    "description": "“Sessiz Alarm” albümünün CD baskısı. 12 sayfalık kitapçıkta şarkı sözleri ve kayıt fotoğrafları bulunur.",
+    "features": [
+      "Standart jewel kutu",
+      "12 sayfa kitapçık",
+      "12 şarkı"
+    ],
+    "variants": [],
+    "rating": 4.4,
+    "reviewCount": 303,
+    "stock": 47,
+    "tags": [
+      "cok-satan"
+    ],
+    "isDigital": false,
+    "popularity": 923,
+    "createdAt": "2026-10-16T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p044",
+    "slug": "duvar-k-gidi-kaset",
+    "title": "Duvar Kâğıdı (Kaset)",
+    "brandId": "b-kirmizi-oda",
+    "brandSlug": "kirmizi-oda",
+    "brandName": "Kırmızı Oda",
+    "categoryId": "c-kaset",
+    "categorySlug": "kaset",
+    "categoryName": "Kaset",
+    "price": 319.9,
+    "oldPrice": null,
+    "images": [
+      "/img/cassette/p044-1.svg?c=b8322a&l=Duvar%20K%C3%A2%C4%9F%C4%B1d%C4%B1",
+      "/img/cover/p044-2.svg?c=b8322a&l=Duvar%20K%C3%A2%C4%9F%C4%B1d%C4%B1",
+      "/img/back/p044-3.svg?c=b8322a&l=Duvar%20K%C3%A2%C4%9F%C4%B1d%C4%B1"
+    ],
+    "description": "Nostaljiyi sevenler için “Duvar Kâğıdı” albümünün sınırlı sayıda üretilen kaset baskısı.",
+    "features": [
+      "Sınırlı üretim",
+      "Renkli kaset gövdesi",
+      "Katlanır kapak"
+    ],
+    "variants": [],
+    "rating": 4.8,
+    "reviewCount": 360,
+    "stock": 81,
+    "tags": [
+      "sinirli",
+      "cok-satan"
+    ],
+    "isDigital": false,
+    "popularity": 899,
+    "createdAt": "2026-03-09T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p045",
+    "slug": "kirmizi-oda-logo-tisort",
+    "title": "Kırmızı Oda Logo Tişört",
+    "brandId": "b-kirmizi-oda",
+    "brandSlug": "kirmizi-oda",
+    "brandName": "Kırmızı Oda",
+    "categoryId": "c-tisort",
+    "categorySlug": "tisort",
+    "categoryName": "Tişört",
+    "price": 729.9,
+    "oldPrice": null,
+    "images": [
+      "/img/shirt/p045-1.svg?c=b8322a&l=K%C4%B1rm%C4%B1z%C4%B1%20Oda",
+      "/img/shirt/p045-2.svg?c=b8322a&l=K%C4%B1rm%C4%B1z%C4%B1%20Oda",
+      "/img/shirt/p045-3.svg?c=b8322a&l=K%C4%B1rm%C4%B1z%C4%B1%20Oda"
+    ],
+    "description": "Kırmızı Oda logosunun ön yüze baskılı olduğu klasik kesim tişört. Arka yüzde albüm adları yer alır.",
+    "features": [
+      "%100 pamuk",
+      "Unisex kesim",
+      "Serigrafi baskı",
+      "30°C’de ters çevirerek yıkayın"
+    ],
+    "variants": [
+      {
+        "id": "beden",
+        "name": "Beden",
+        "options": [
+          {
+            "id": "s",
+            "label": "S",
+            "priceDiff": 0,
+            "stock": 23
+          },
+          {
+            "id": "m",
+            "label": "M",
+            "priceDiff": 0,
+            "stock": 28
+          },
+          {
+            "id": "l",
+            "label": "L",
+            "priceDiff": 0,
+            "stock": 25
+          },
+          {
+            "id": "xl",
+            "label": "XL",
+            "priceDiff": 0,
+            "stock": 5
+          }
+        ]
+      },
+      {
+        "id": "renk",
+        "name": "Renk",
+        "options": [
+          {
+            "id": "siyah",
+            "label": "Siyah",
+            "priceDiff": 0,
+            "stock": 24
+          },
+          {
+            "id": "beyaz",
+            "label": "Beyaz",
+            "priceDiff": 0,
+            "stock": 32
+          }
+        ]
+      }
+    ],
+    "rating": 4.1,
+    "reviewCount": 372,
+    "stock": 0,
+    "tags": [],
+    "isDigital": false,
+    "popularity": 488,
+    "createdAt": "2026-03-24T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p046",
+    "slug": "sessiz-alarm-turne-tisortu",
+    "title": "Sessiz Alarm Turne Tişörtü",
+    "brandId": "b-kirmizi-oda",
+    "brandSlug": "kirmizi-oda",
+    "brandName": "Kırmızı Oda",
+    "categoryId": "c-tisort",
+    "categorySlug": "tisort",
+    "categoryName": "Tişört",
+    "price": 639.9,
+    "oldPrice": 799.9,
+    "images": [
+      "/img/shirt/p046-1.svg?c=b8322a&l=Sessiz%20Alarm&s=K%C4%B1rm%C4%B1z%C4%B1%20Oda",
+      "/img/shirt/p046-2.svg?c=b8322a&l=Sessiz%20Alarm&s=K%C4%B1rm%C4%B1z%C4%B1%20Oda",
+      "/img/shirt/p046-3.svg?c=b8322a&l=Sessiz%20Alarm&s=K%C4%B1rm%C4%B1z%C4%B1%20Oda"
+    ],
+    "description": "“Sessiz Alarm” turnesine özel tasarım. Arka yüzde turne şehirleri listesi baskılıdır.",
+    "features": [
+      "%100 pamuk",
+      "Oversize kesim",
+      "Ön ve arka baskı"
+    ],
+    "variants": [
+      {
+        "id": "beden",
+        "name": "Beden",
+        "options": [
+          {
+            "id": "s",
+            "label": "S",
+            "priceDiff": 0,
+            "stock": 33
+          },
+          {
+            "id": "m",
+            "label": "M",
+            "priceDiff": 0,
+            "stock": 40
+          },
+          {
+            "id": "l",
+            "label": "L",
+            "priceDiff": 0,
+            "stock": 2
+          },
+          {
+            "id": "xl",
+            "label": "XL",
+            "priceDiff": 0,
+            "stock": 10
+          }
+        ]
+      }
+    ],
+    "rating": 4.1,
+    "reviewCount": 288,
+    "stock": 0,
+    "tags": [
+      "indirim"
+    ],
+    "isDigital": false,
+    "popularity": 534,
+    "createdAt": "2026-09-08T09:00:00.000Z",
+    "campaignIds": [
+      "k-yilbasi-indirimi"
+    ]
+  },
+  {
+    "id": "p047",
+    "slug": "sessiz-alarm-kapusonlu-sweatshirt",
+    "title": "Sessiz Alarm Kapüşonlu Sweatshirt",
+    "brandId": "b-kirmizi-oda",
+    "brandSlug": "kirmizi-oda",
+    "brandName": "Kırmızı Oda",
+    "categoryId": "c-kapusonlu",
+    "categorySlug": "kapusonlu",
+    "categoryName": "Kapüşonlu",
+    "price": 1499.9,
+    "oldPrice": null,
+    "images": [
+      "/img/hoodie/p047-1.svg?c=b8322a&l=Sessiz%20Alarm&s=K%C4%B1rm%C4%B1z%C4%B1%20Oda",
+      "/img/hoodie/p047-2.svg?c=b8322a&l=Sessiz%20Alarm&s=K%C4%B1rm%C4%B1z%C4%B1%20Oda",
+      "/img/hoodie/p047-3.svg?c=b8322a&l=Sessiz%20Alarm&s=K%C4%B1rm%C4%B1z%C4%B1%20Oda"
+    ],
+    "description": "Kalın dokulu, içi şardonlu kapüşonlu sweatshirt. Göğüste “Sessiz Alarm” işlemesi bulunur.",
+    "features": [
+      "%80 pamuk, %20 polyester",
+      "Kanguru cep",
+      "Ayarlanabilir kapüşon"
+    ],
+    "variants": [
+      {
+        "id": "beden",
+        "name": "Beden",
+        "options": [
+          {
+            "id": "s",
+            "label": "S",
+            "priceDiff": 0,
+            "stock": 6
+          },
+          {
+            "id": "m",
+            "label": "M",
+            "priceDiff": 0,
+            "stock": 30
+          },
+          {
+            "id": "l",
+            "label": "L",
+            "priceDiff": 0,
+            "stock": 20
+          },
+          {
+            "id": "xl",
+            "label": "XL",
+            "priceDiff": 0,
+            "stock": 0
+          }
+        ]
+      },
+      {
+        "id": "renk",
+        "name": "Renk",
+        "options": [
+          {
+            "id": "siyah",
+            "label": "Siyah",
+            "priceDiff": 0,
+            "stock": 32
+          },
+          {
+            "id": "gri",
+            "label": "Gri melanj",
+            "priceDiff": 0,
+            "stock": 23
+          }
+        ]
+      }
+    ],
+    "rating": 3.7,
+    "reviewCount": 310,
+    "stock": 99,
+    "tags": [],
+    "isDigital": false,
+    "popularity": 13,
+    "createdAt": "2026-02-03T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p048",
+    "slug": "kirmizi-oda-sapka",
+    "title": "Kırmızı Oda Şapka",
+    "brandId": "b-kirmizi-oda",
+    "brandSlug": "kirmizi-oda",
+    "brandName": "Kırmızı Oda",
+    "categoryId": "c-aksesuar",
+    "categorySlug": "aksesuar",
+    "categoryName": "Aksesuar",
+    "price": 169.9,
+    "oldPrice": 209.9,
+    "images": [
+      "/img/acc-cap/p048-1.svg?c=b8322a&l=K%C4%B1rm%C4%B1z%C4%B1%20Oda",
+      "/img/acc-cap/p048-2.svg?c=b8322a&l=K%C4%B1rm%C4%B1z%C4%B1%20Oda",
+      "/img/cover/p048-3.svg?c=b8322a&l=K%C4%B1rm%C4%B1z%C4%B1%20Oda"
+    ],
+    "description": "Kırmızı Oda hayranları için şapka. Günlük kullanıma uygun, dayanıklı malzeme.",
+    "features": [
+      "Ayarlanabilir arka toka",
+      "Nakış işlemeli logo",
+      "Tek beden"
+    ],
+    "variants": [],
+    "rating": 4.2,
+    "reviewCount": 57,
+    "stock": 52,
+    "tags": [
+      "yeni",
+      "indirim"
+    ],
+    "isDigital": false,
+    "popularity": 655,
+    "createdAt": "2026-11-04T09:00:00.000Z",
+    "campaignIds": [
+      "k-yilbasi-indirimi"
+    ]
+  },
+  {
+    "id": "p049",
+    "slug": "duvar-k-gidi-poster",
+    "title": "Duvar Kâğıdı Poster",
+    "brandId": "b-kirmizi-oda",
+    "brandSlug": "kirmizi-oda",
+    "brandName": "Kırmızı Oda",
+    "categoryId": "c-poster",
+    "categorySlug": "poster",
+    "categoryName": "Poster",
+    "price": 249.9,
+    "oldPrice": null,
+    "images": [
+      "/img/poster/p049-1.svg?c=b8322a&l=Duvar%20K%C3%A2%C4%9F%C4%B1d%C4%B1",
+      "/img/poster/p049-2.svg?c=b8322a&l=Duvar%20K%C3%A2%C4%9F%C4%B1d%C4%B1",
+      "/img/cover/p049-3.svg?c=b8322a&l=Duvar%20K%C3%A2%C4%9F%C4%B1d%C4%B1"
+    ],
+    "description": "“Duvar Kâğıdı” albüm kapağından uyarlanan poster. Mat kuşe kâğıda yüksek çözünürlükte basılır.",
+    "features": [
+      "Mat kuşe kâğıt",
+      "Çerçeve dahil değildir",
+      "Rulo halinde gönderilir"
+    ],
+    "variants": [
+      {
+        "id": "boyut",
+        "name": "Boyut",
+        "options": [
+          {
+            "id": "50x70",
+            "label": "50 × 70 cm",
+            "priceDiff": 0,
+            "stock": 10
+          },
+          {
+            "id": "70x100",
+            "label": "70 × 100 cm",
+            "priceDiff": 150,
+            "stock": 7
+          }
+        ]
+      }
+    ],
+    "rating": 4.3,
+    "reviewCount": 468,
+    "stock": 34,
+    "tags": [],
+    "isDigital": false,
+    "popularity": 127,
+    "createdAt": "2026-07-06T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p050",
+    "slug": "kirmizi-oda-eskisehir-konseri",
+    "title": "Kırmızı Oda — Eskişehir Konseri",
+    "brandId": "b-kirmizi-oda",
+    "brandSlug": "kirmizi-oda",
+    "brandName": "Kırmızı Oda",
+    "categoryId": "c-konser-bileti",
+    "categorySlug": "konser-bileti",
+    "categoryName": "Konser Bileti",
+    "price": 809.9,
+    "oldPrice": 899.9,
+    "images": [
+      "/img/ticket/p050-1.svg?c=b8322a&l=K%C4%B1rm%C4%B1z%C4%B1%20Oda&s=13%20May%C4%B1s%202027%20%C2%B7%20Eski%C5%9Fehir",
+      "/img/stage/p050-2.svg?c=b8322a&l=K%C4%B1rm%C4%B1z%C4%B1%20Oda&s=13%20May%C4%B1s%202027%20%C2%B7%20Eski%C5%9Fehir",
+      "/img/cover/p050-3.svg?c=b8322a&l=K%C4%B1rm%C4%B1z%C4%B1%20Oda&s=13%20May%C4%B1s%202027%20%C2%B7%20Eski%C5%9Fehir"
+    ],
+    "description": "Kırmızı Oda, 13 Mayıs 2027 akşamı Eski Tren Garı Sahnesi’nde! Biletler e-bilet olarak e-posta adresine gönderilir.",
+    "features": [
+      "Tarih: 13 Mayıs 2027",
+      "Mekân: Eski Tren Garı Sahnesi, Eskişehir",
+      "Kapı açılış: 19.00 · Konser: 21.00",
+      "E-bilet (e-posta ile gönderilir)"
+    ],
+    "variants": [
+      {
+        "id": "kategori",
+        "name": "Bilet kategorisi",
+        "options": [
+          {
+            "id": "ayakta",
+            "label": "Ayakta",
+            "priceDiff": 0,
+            "stock": 11
+          },
+          {
+            "id": "tribun",
+            "label": "Tribün",
+            "priceDiff": 300,
+            "stock": 3
+          },
+          {
+            "id": "vip",
+            "label": "VIP",
+            "priceDiff": 900,
+            "stock": 2
+          }
+        ]
+      }
+    ],
+    "rating": 3.9,
+    "reviewCount": 295,
+    "stock": 59,
+    "tags": [
+      "cok-satan",
+      "indirim"
+    ],
+    "isDigital": true,
+    "popularity": 964,
+    "createdAt": "2026-07-29T09:00:00.000Z",
+    "campaignIds": [
+      "k-konser-sezonu"
+    ]
+  },
+  {
+    "id": "p051",
+    "slug": "kutup-isiklari-plak",
+    "title": "Kutup Işıkları (Plak)",
+    "brandId": "b-nova-kuzey",
+    "brandSlug": "nova-kuzey",
+    "brandName": "Nova Kuzey",
+    "categoryId": "c-plak",
+    "categorySlug": "plak",
+    "categoryName": "Plak",
+    "price": 1199.9,
+    "oldPrice": null,
+    "images": [
+      "/img/cover/p051-1.svg?c=8f5cf0&l=Kutup%20I%C5%9F%C4%B1klar%C4%B1",
+      "/img/vinyl/p051-2.svg?c=8f5cf0&l=Kutup%20I%C5%9F%C4%B1klar%C4%B1",
+      "/img/back/p051-3.svg?c=8f5cf0&l=Kutup%20I%C5%9F%C4%B1klar%C4%B1"
+    ],
+    "description": "Nova Kuzey adlı sanatçının 2024 yılında yayımlanan “Kutup Işıkları” albümü, 180 gram plak baskısıyla. Kapak içinde şarkı sözleri kitapçığı ve dijital indirme kodu yer alır.",
+    "features": [
+      "180 gram vinil",
+      "33⅓ devir",
+      "Şarkı sözü kitapçığı",
+      "Dijital indirme kodu"
+    ],
+    "variants": [
+      {
+        "id": "renk",
+        "name": "Plak rengi",
+        "options": [
+          {
+            "id": "siyah",
+            "label": "Siyah",
+            "priceDiff": 0,
+            "stock": 15
+          },
+          {
+            "id": "renkli",
+            "label": "Renkli (sınırlı)",
+            "priceDiff": 200,
+            "stock": 2
+          }
+        ]
+      }
+    ],
+    "rating": 4.4,
+    "reviewCount": 173,
+    "stock": 60,
+    "tags": [
+      "imzali"
+    ],
+    "isDigital": false,
+    "popularity": 280,
+    "createdAt": "2026-07-22T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p052",
+    "slug": "retro-gelecek-plak",
+    "title": "Retro Gelecek (Plak)",
+    "brandId": "b-nova-kuzey",
+    "brandSlug": "nova-kuzey",
+    "brandName": "Nova Kuzey",
+    "categoryId": "c-plak",
+    "categorySlug": "plak",
+    "categoryName": "Plak",
+    "price": 1349.9,
+    "oldPrice": 1589.9,
+    "images": [
+      "/img/cover/p052-1.svg?c=8f5cf0&l=Retro%20Gelecek",
+      "/img/vinyl/p052-2.svg?c=8f5cf0&l=Retro%20Gelecek",
+      "/img/back/p052-3.svg?c=8f5cf0&l=Retro%20Gelecek"
+    ],
+    "description": "“Retro Gelecek”, Nova Kuzey adlı sanatçının 2026 tarihli yeni albümü. Çift kapaklı (gatefold) özel baskı; içinden poster çıkar.",
+    "features": [
+      "180 gram vinil",
+      "Gatefold kapak",
+      "Albüm posteri hediye",
+      "Dijital indirme kodu"
+    ],
+    "variants": [
+      {
+        "id": "renk",
+        "name": "Plak rengi",
+        "options": [
+          {
+            "id": "siyah",
+            "label": "Siyah",
+            "priceDiff": 0,
+            "stock": 22
+          },
+          {
+            "id": "renkli",
+            "label": "Renkli (sınırlı)",
+            "priceDiff": 250,
+            "stock": 1
+          }
+        ]
+      }
+    ],
+    "rating": 4.4,
+    "reviewCount": 477,
+    "stock": 90,
+    "tags": [
+      "sinirli",
+      "indirim"
+    ],
+    "isDigital": false,
+    "popularity": 631,
+    "createdAt": "2026-07-13T09:00:00.000Z",
+    "campaignIds": [
+      "k-plak-gunleri"
+    ]
+  },
+  {
+    "id": "p053",
+    "slug": "retro-gelecek-cd",
+    "title": "Retro Gelecek (CD)",
+    "brandId": "b-nova-kuzey",
+    "brandSlug": "nova-kuzey",
+    "brandName": "Nova Kuzey",
+    "categoryId": "c-cd",
+    "categorySlug": "cd",
+    "categoryName": "CD",
+    "price": 449.9,
+    "oldPrice": null,
+    "images": [
+      "/img/cover/p053-1.svg?c=8f5cf0&l=Retro%20Gelecek",
+      "/img/cd/p053-2.svg?c=8f5cf0&l=Retro%20Gelecek",
+      "/img/back/p053-3.svg?c=8f5cf0&l=Retro%20Gelecek"
+    ],
+    "description": "“Retro Gelecek” albümünün CD baskısı. 12 sayfalık kitapçıkta şarkı sözleri ve kayıt fotoğrafları bulunur.",
+    "features": [
+      "Standart jewel kutu",
+      "12 sayfa kitapçık",
+      "13 şarkı"
+    ],
+    "variants": [],
+    "rating": 4.6,
+    "reviewCount": 137,
+    "stock": 39,
+    "tags": [
+      "yeni"
+    ],
+    "isDigital": false,
+    "popularity": 12,
+    "createdAt": "2026-11-18T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p054",
+    "slug": "kutup-isiklari-kaset",
+    "title": "Kutup Işıkları (Kaset)",
+    "brandId": "b-nova-kuzey",
+    "brandSlug": "nova-kuzey",
+    "brandName": "Nova Kuzey",
+    "categoryId": "c-kaset",
+    "categorySlug": "kaset",
+    "categoryName": "Kaset",
+    "price": 389.9,
+    "oldPrice": null,
+    "images": [
+      "/img/cassette/p054-1.svg?c=8f5cf0&l=Kutup%20I%C5%9F%C4%B1klar%C4%B1",
+      "/img/cover/p054-2.svg?c=8f5cf0&l=Kutup%20I%C5%9F%C4%B1klar%C4%B1",
+      "/img/back/p054-3.svg?c=8f5cf0&l=Kutup%20I%C5%9F%C4%B1klar%C4%B1"
+    ],
+    "description": "Nostaljiyi sevenler için “Kutup Işıkları” albümünün sınırlı sayıda üretilen kaset baskısı.",
+    "features": [
+      "Sınırlı üretim",
+      "Renkli kaset gövdesi",
+      "Katlanır kapak"
+    ],
+    "variants": [],
+    "rating": 4.8,
+    "reviewCount": 270,
+    "stock": 69,
+    "tags": [
+      "sinirli"
+    ],
+    "isDigital": false,
+    "popularity": 652,
+    "createdAt": "2026-09-21T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p055",
+    "slug": "nova-kuzey-logo-tisort",
+    "title": "Nova Kuzey Logo Tişört",
+    "brandId": "b-nova-kuzey",
+    "brandSlug": "nova-kuzey",
+    "brandName": "Nova Kuzey",
+    "categoryId": "c-tisort",
+    "categorySlug": "tisort",
+    "categoryName": "Tişört",
+    "price": 719.9,
+    "oldPrice": null,
+    "images": [
+      "/img/shirt/p055-1.svg?c=8f5cf0&l=Nova%20Kuzey",
+      "/img/shirt/p055-2.svg?c=8f5cf0&l=Nova%20Kuzey",
+      "/img/shirt/p055-3.svg?c=8f5cf0&l=Nova%20Kuzey"
+    ],
+    "description": "Nova Kuzey logosunun ön yüze baskılı olduğu klasik kesim tişört. Arka yüzde albüm adları yer alır.",
+    "features": [
+      "%100 pamuk",
+      "Unisex kesim",
+      "Serigrafi baskı",
+      "30°C’de ters çevirerek yıkayın"
+    ],
+    "variants": [
+      {
+        "id": "beden",
+        "name": "Beden",
+        "options": [
+          {
+            "id": "s",
+            "label": "S",
+            "priceDiff": 0,
+            "stock": 40
+          },
+          {
+            "id": "m",
+            "label": "M",
+            "priceDiff": 0,
+            "stock": 29
+          },
+          {
+            "id": "l",
+            "label": "L",
+            "priceDiff": 0,
+            "stock": 21
+          },
+          {
+            "id": "xl",
+            "label": "XL",
+            "priceDiff": 0,
+            "stock": 5
+          }
+        ]
+      },
+      {
+        "id": "renk",
+        "name": "Renk",
+        "options": [
+          {
+            "id": "siyah",
+            "label": "Siyah",
+            "priceDiff": 0,
+            "stock": 10
+          },
+          {
+            "id": "beyaz",
+            "label": "Beyaz",
+            "priceDiff": 0,
+            "stock": 16
+          }
+        ]
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 161,
+    "stock": 25,
+    "tags": [
+      "yeni"
+    ],
+    "isDigital": false,
+    "popularity": 394,
+    "createdAt": "2026-11-24T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p056",
+    "slug": "retro-gelecek-turne-tisortu",
+    "title": "Retro Gelecek Turne Tişörtü",
+    "brandId": "b-nova-kuzey",
+    "brandSlug": "nova-kuzey",
+    "brandName": "Nova Kuzey",
+    "categoryId": "c-tisort",
+    "categorySlug": "tisort",
+    "categoryName": "Tişört",
+    "price": 749.9,
+    "oldPrice": 939.9,
+    "images": [
+      "/img/shirt/p056-1.svg?c=8f5cf0&l=Retro%20Gelecek&s=Nova%20Kuzey",
+      "/img/shirt/p056-2.svg?c=8f5cf0&l=Retro%20Gelecek&s=Nova%20Kuzey",
+      "/img/shirt/p056-3.svg?c=8f5cf0&l=Retro%20Gelecek&s=Nova%20Kuzey"
+    ],
+    "description": "“Retro Gelecek” turnesine özel tasarım. Arka yüzde turne şehirleri listesi baskılıdır.",
+    "features": [
+      "%100 pamuk",
+      "Oversize kesim",
+      "Ön ve arka baskı"
+    ],
+    "variants": [
+      {
+        "id": "beden",
+        "name": "Beden",
+        "options": [
+          {
+            "id": "s",
+            "label": "S",
+            "priceDiff": 0,
+            "stock": 10
+          },
+          {
+            "id": "m",
+            "label": "M",
+            "priceDiff": 0,
+            "stock": 5
+          },
+          {
+            "id": "l",
+            "label": "L",
+            "priceDiff": 0,
+            "stock": 7
+          },
+          {
+            "id": "xl",
+            "label": "XL",
+            "priceDiff": 0,
+            "stock": 5
+          }
+        ]
+      }
+    ],
+    "rating": 4.1,
+    "reviewCount": 59,
+    "stock": 25,
+    "tags": [
+      "indirim"
+    ],
+    "isDigital": false,
+    "popularity": 516,
+    "createdAt": "2026-01-19T09:00:00.000Z",
+    "campaignIds": [
+      "k-yilbasi-indirimi"
+    ]
+  },
+  {
+    "id": "p057",
+    "slug": "retro-gelecek-kapusonlu-sweatshirt",
+    "title": "Retro Gelecek Kapüşonlu Sweatshirt",
+    "brandId": "b-nova-kuzey",
+    "brandSlug": "nova-kuzey",
+    "brandName": "Nova Kuzey",
+    "categoryId": "c-kapusonlu",
+    "categorySlug": "kapusonlu",
+    "categoryName": "Kapüşonlu",
+    "price": 1429.9,
+    "oldPrice": null,
+    "images": [
+      "/img/hoodie/p057-1.svg?c=8f5cf0&l=Retro%20Gelecek&s=Nova%20Kuzey",
+      "/img/hoodie/p057-2.svg?c=8f5cf0&l=Retro%20Gelecek&s=Nova%20Kuzey",
+      "/img/hoodie/p057-3.svg?c=8f5cf0&l=Retro%20Gelecek&s=Nova%20Kuzey"
+    ],
+    "description": "Kalın dokulu, içi şardonlu kapüşonlu sweatshirt. Göğüste “Retro Gelecek” işlemesi bulunur.",
+    "features": [
+      "%80 pamuk, %20 polyester",
+      "Kanguru cep",
+      "Ayarlanabilir kapüşon"
+    ],
+    "variants": [
+      {
+        "id": "beden",
+        "name": "Beden",
+        "options": [
+          {
+            "id": "s",
+            "label": "S",
+            "priceDiff": 0,
+            "stock": 17
+          },
+          {
+            "id": "m",
+            "label": "M",
+            "priceDiff": 0,
+            "stock": 2
+          },
+          {
+            "id": "l",
+            "label": "L",
+            "priceDiff": 0,
+            "stock": 8
+          },
+          {
+            "id": "xl",
+            "label": "XL",
+            "priceDiff": 0,
+            "stock": 6
+          }
+        ]
+      },
+      {
+        "id": "renk",
+        "name": "Renk",
+        "options": [
+          {
+            "id": "siyah",
+            "label": "Siyah",
+            "priceDiff": 0,
+            "stock": 10
+          },
+          {
+            "id": "gri",
+            "label": "Gri melanj",
+            "priceDiff": 0,
+            "stock": 16
+          }
+        ]
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 234,
+    "stock": 52,
+    "tags": [
+      "cok-satan"
+    ],
+    "isDigital": false,
+    "popularity": 792,
+    "createdAt": "2026-08-19T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p058",
+    "slug": "nova-kuzey-bez-canta",
+    "title": "Nova Kuzey Bez Çanta",
+    "brandId": "b-nova-kuzey",
+    "brandSlug": "nova-kuzey",
+    "brandName": "Nova Kuzey",
+    "categoryId": "c-aksesuar",
+    "categorySlug": "aksesuar",
+    "categoryName": "Aksesuar",
+    "price": 529.9,
+    "oldPrice": 659.9,
+    "images": [
+      "/img/acc-tote/p058-1.svg?c=8f5cf0&l=Nova%20Kuzey",
+      "/img/acc-tote/p058-2.svg?c=8f5cf0&l=Nova%20Kuzey",
+      "/img/cover/p058-3.svg?c=8f5cf0&l=Nova%20Kuzey"
+    ],
+    "description": "Nova Kuzey hayranları için bez çanta. Günlük kullanıma uygun, dayanıklı malzeme.",
+    "features": [
+      "%100 organik pamuk",
+      "38 × 42 cm",
+      "Uzun sap"
+    ],
+    "variants": [],
+    "rating": 4.2,
+    "reviewCount": 44,
+    "stock": 39,
+    "tags": [
+      "yeni",
+      "cok-satan",
+      "indirim"
+    ],
+    "isDigital": false,
+    "popularity": 860,
+    "createdAt": "2026-11-29T09:00:00.000Z",
+    "campaignIds": [
+      "k-yilbasi-indirimi"
+    ]
+  },
+  {
+    "id": "p059",
+    "slug": "kutup-isiklari-poster",
+    "title": "Kutup Işıkları Poster",
+    "brandId": "b-nova-kuzey",
+    "brandSlug": "nova-kuzey",
+    "brandName": "Nova Kuzey",
+    "categoryId": "c-poster",
+    "categorySlug": "poster",
+    "categoryName": "Poster",
+    "price": 299.9,
+    "oldPrice": null,
+    "images": [
+      "/img/poster/p059-1.svg?c=8f5cf0&l=Kutup%20I%C5%9F%C4%B1klar%C4%B1",
+      "/img/poster/p059-2.svg?c=8f5cf0&l=Kutup%20I%C5%9F%C4%B1klar%C4%B1",
+      "/img/cover/p059-3.svg?c=8f5cf0&l=Kutup%20I%C5%9F%C4%B1klar%C4%B1"
+    ],
+    "description": "“Kutup Işıkları” albüm kapağından uyarlanan poster. Mat kuşe kâğıda yüksek çözünürlükte basılır.",
+    "features": [
+      "Mat kuşe kâğıt",
+      "Çerçeve dahil değildir",
+      "Rulo halinde gönderilir"
+    ],
+    "variants": [
+      {
+        "id": "boyut",
+        "name": "Boyut",
+        "options": [
+          {
+            "id": "50x70",
+            "label": "50 × 70 cm",
+            "priceDiff": 0,
+            "stock": 17
+          },
+          {
+            "id": "70x100",
+            "label": "70 × 100 cm",
+            "priceDiff": 150,
+            "stock": 26
+          }
+        ]
+      }
+    ],
+    "rating": 4.3,
+    "reviewCount": 83,
+    "stock": 0,
+    "tags": [],
+    "isDigital": false,
+    "popularity": 390,
+    "createdAt": "2026-05-09T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p060",
+    "slug": "nova-kuzey-antalya-konseri",
+    "title": "Nova Kuzey — Antalya Konseri",
+    "brandId": "b-nova-kuzey",
+    "brandSlug": "nova-kuzey",
+    "brandName": "Nova Kuzey",
+    "categoryId": "c-konser-bileti",
+    "categorySlug": "konser-bileti",
+    "categoryName": "Konser Bileti",
+    "price": 1269.9,
+    "oldPrice": 1409.9,
+    "images": [
+      "/img/ticket/p060-1.svg?c=8f5cf0&l=Nova%20Kuzey&s=12%20Ocak%202027%20%C2%B7%20Antalya",
+      "/img/stage/p060-2.svg?c=8f5cf0&l=Nova%20Kuzey&s=12%20Ocak%202027%20%C2%B7%20Antalya",
+      "/img/cover/p060-3.svg?c=8f5cf0&l=Nova%20Kuzey&s=12%20Ocak%202027%20%C2%B7%20Antalya"
+    ],
+    "description": "Nova Kuzey, 12 Ocak 2027 akşamı Sahil Amfi’nde! Biletler e-bilet olarak e-posta adresine gönderilir.",
+    "features": [
+      "Tarih: 12 Ocak 2027",
+      "Mekân: Sahil Amfi, Antalya",
+      "Kapı açılış: 19.00 · Konser: 21.00",
+      "E-bilet (e-posta ile gönderilir)"
+    ],
+    "variants": [
+      {
+        "id": "kategori",
+        "name": "Bilet kategorisi",
+        "options": [
+          {
+            "id": "ayakta",
+            "label": "Ayakta",
+            "priceDiff": 0,
+            "stock": 4
+          },
+          {
+            "id": "tribun",
+            "label": "Tribün",
+            "priceDiff": 300,
+            "stock": 4
+          },
+          {
+            "id": "vip",
+            "label": "VIP",
+            "priceDiff": 900,
+            "stock": 3
+          }
+        ]
+      }
+    ],
+    "rating": 4.9,
+    "reviewCount": 56,
+    "stock": 92,
+    "tags": [
+      "indirim"
+    ],
+    "isDigital": true,
+    "popularity": 140,
+    "createdAt": "2026-03-26T09:00:00.000Z",
+    "campaignIds": [
+      "k-konser-sezonu"
+    ]
+  },
+  {
+    "id": "p061",
+    "slug": "tuzlu-su-plak",
+    "title": "Tuzlu Su (Plak)",
+    "brandId": "b-deniz-kiyisi",
+    "brandSlug": "deniz-kiyisi",
+    "brandName": "Deniz Kıyısı",
+    "categoryId": "c-plak",
+    "categorySlug": "plak",
+    "categoryName": "Plak",
+    "price": 1279.9,
+    "oldPrice": 1509.9,
+    "images": [
+      "/img/cover/p061-1.svg?c=22a699&l=Tuzlu%20Su",
+      "/img/vinyl/p061-2.svg?c=22a699&l=Tuzlu%20Su",
+      "/img/back/p061-3.svg?c=22a699&l=Tuzlu%20Su"
+    ],
+    "description": "Deniz Kıyısı grubunun 2022 yılında yayımlanan “Tuzlu Su” albümü, 180 gram plak baskısıyla. Kapak içinde şarkı sözleri kitapçığı ve dijital indirme kodu yer alır.",
+    "features": [
+      "180 gram vinil",
+      "33⅓ devir",
+      "Şarkı sözü kitapçığı",
+      "Dijital indirme kodu"
+    ],
+    "variants": [
+      {
+        "id": "renk",
+        "name": "Plak rengi",
+        "options": [
+          {
+            "id": "siyah",
+            "label": "Siyah",
+            "priceDiff": 0,
+            "stock": 25
+          },
+          {
+            "id": "renkli",
+            "label": "Renkli (sınırlı)",
+            "priceDiff": 200,
+            "stock": 2
+          }
+        ]
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 450,
+    "stock": 13,
+    "tags": [
+      "indirim"
+    ],
+    "isDigital": false,
+    "popularity": 469,
+    "createdAt": "2026-08-02T09:00:00.000Z",
+    "campaignIds": [
+      "k-plak-gunleri"
+    ]
+  },
+  {
+    "id": "p062",
+    "slug": "martilar-plak",
+    "title": "Martılar (Plak)",
+    "brandId": "b-deniz-kiyisi",
+    "brandSlug": "deniz-kiyisi",
+    "brandName": "Deniz Kıyısı",
+    "categoryId": "c-plak",
+    "categorySlug": "plak",
+    "categoryName": "Plak",
+    "price": 1489.9,
+    "oldPrice": 1749.9,
+    "images": [
+      "/img/cover/p062-1.svg?c=22a699&l=Mart%C4%B1lar",
+      "/img/vinyl/p062-2.svg?c=22a699&l=Mart%C4%B1lar",
+      "/img/back/p062-3.svg?c=22a699&l=Mart%C4%B1lar"
+    ],
+    "description": "“Martılar”, Deniz Kıyısı grubunun 2025 tarihli yeni albümü. Çift kapaklı (gatefold) özel baskı; içinden poster çıkar.",
+    "features": [
+      "180 gram vinil",
+      "Gatefold kapak",
+      "Albüm posteri hediye",
+      "Dijital indirme kodu"
+    ],
+    "variants": [
+      {
+        "id": "renk",
+        "name": "Plak rengi",
+        "options": [
+          {
+            "id": "siyah",
+            "label": "Siyah",
+            "priceDiff": 0,
+            "stock": 32
+          },
+          {
+            "id": "renkli",
+            "label": "Renkli (sınırlı)",
+            "priceDiff": 250,
+            "stock": 1
+          }
+        ]
+      }
+    ],
+    "rating": 3.9,
+    "reviewCount": 315,
+    "stock": 21,
+    "tags": [
+      "sinirli",
+      "indirim"
+    ],
+    "isDigital": false,
+    "popularity": 733,
+    "createdAt": "2026-05-24T09:00:00.000Z",
+    "campaignIds": [
+      "k-plak-gunleri"
+    ]
+  },
+  {
+    "id": "p063",
+    "slug": "martilar-cd",
+    "title": "Martılar (CD)",
+    "brandId": "b-deniz-kiyisi",
+    "brandSlug": "deniz-kiyisi",
+    "brandName": "Deniz Kıyısı",
+    "categoryId": "c-cd",
+    "categorySlug": "cd",
+    "categoryName": "CD",
+    "price": 549.9,
+    "oldPrice": null,
+    "images": [
+      "/img/cover/p063-1.svg?c=22a699&l=Mart%C4%B1lar",
+      "/img/cd/p063-2.svg?c=22a699&l=Mart%C4%B1lar",
+      "/img/back/p063-3.svg?c=22a699&l=Mart%C4%B1lar"
+    ],
+    "description": "“Martılar” albümünün CD baskısı. 12 sayfalık kitapçıkta şarkı sözleri ve kayıt fotoğrafları bulunur.",
+    "features": [
+      "Standart jewel kutu",
+      "12 sayfa kitapçık",
+      "12 şarkı"
+    ],
+    "variants": [],
+    "rating": 4.5,
+    "reviewCount": 97,
+    "stock": 65,
+    "tags": [],
+    "isDigital": false,
+    "popularity": 299,
+    "createdAt": "2026-04-02T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p064",
+    "slug": "tuzlu-su-kaset",
+    "title": "Tuzlu Su (Kaset)",
+    "brandId": "b-deniz-kiyisi",
+    "brandSlug": "deniz-kiyisi",
+    "brandName": "Deniz Kıyısı",
+    "categoryId": "c-kaset",
+    "categorySlug": "kaset",
+    "categoryName": "Kaset",
+    "price": 379.9,
+    "oldPrice": null,
+    "images": [
+      "/img/cassette/p064-1.svg?c=22a699&l=Tuzlu%20Su",
+      "/img/cover/p064-2.svg?c=22a699&l=Tuzlu%20Su",
+      "/img/back/p064-3.svg?c=22a699&l=Tuzlu%20Su"
+    ],
+    "description": "Nostaljiyi sevenler için “Tuzlu Su” albümünün sınırlı sayıda üretilen kaset baskısı.",
+    "features": [
+      "Sınırlı üretim",
+      "Renkli kaset gövdesi",
+      "Katlanır kapak"
+    ],
+    "variants": [],
+    "rating": 3.8,
+    "reviewCount": 473,
+    "stock": 73,
+    "tags": [
+      "sinirli"
+    ],
+    "isDigital": false,
+    "popularity": 763,
+    "createdAt": "2026-03-20T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p065",
+    "slug": "deniz-kiyisi-logo-tisort",
+    "title": "Deniz Kıyısı Logo Tişört",
+    "brandId": "b-deniz-kiyisi",
+    "brandSlug": "deniz-kiyisi",
+    "brandName": "Deniz Kıyısı",
+    "categoryId": "c-tisort",
+    "categorySlug": "tisort",
+    "categoryName": "Tişört",
+    "price": 709.9,
+    "oldPrice": null,
+    "images": [
+      "/img/shirt/p065-1.svg?c=22a699&l=Deniz%20K%C4%B1y%C4%B1s%C4%B1",
+      "/img/shirt/p065-2.svg?c=22a699&l=Deniz%20K%C4%B1y%C4%B1s%C4%B1",
+      "/img/shirt/p065-3.svg?c=22a699&l=Deniz%20K%C4%B1y%C4%B1s%C4%B1"
+    ],
+    "description": "Deniz Kıyısı logosunun ön yüze baskılı olduğu klasik kesim tişört. Arka yüzde albüm adları yer alır.",
+    "features": [
+      "%100 pamuk",
+      "Unisex kesim",
+      "Serigrafi baskı",
+      "30°C’de ters çevirerek yıkayın"
+    ],
+    "variants": [
+      {
+        "id": "beden",
+        "name": "Beden",
+        "options": [
+          {
+            "id": "s",
+            "label": "S",
+            "priceDiff": 0,
+            "stock": 11
+          },
+          {
+            "id": "m",
+            "label": "M",
+            "priceDiff": 0,
+            "stock": 22
+          },
+          {
+            "id": "l",
+            "label": "L",
+            "priceDiff": 0,
+            "stock": 35
+          },
+          {
+            "id": "xl",
+            "label": "XL",
+            "priceDiff": 0,
+            "stock": 0
+          }
+        ]
+      },
+      {
+        "id": "renk",
+        "name": "Renk",
+        "options": [
+          {
+            "id": "siyah",
+            "label": "Siyah",
+            "priceDiff": 0,
+            "stock": 15
+          },
+          {
+            "id": "beyaz",
+            "label": "Beyaz",
+            "priceDiff": 0,
+            "stock": 9
+          }
+        ]
+      }
+    ],
+    "rating": 3.7,
+    "reviewCount": 420,
+    "stock": 120,
+    "tags": [],
+    "isDigital": false,
+    "popularity": 14,
+    "createdAt": "2026-03-04T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p066",
+    "slug": "martilar-turne-tisortu",
+    "title": "Martılar Turne Tişörtü",
+    "brandId": "b-deniz-kiyisi",
+    "brandSlug": "deniz-kiyisi",
+    "brandName": "Deniz Kıyısı",
+    "categoryId": "c-tisort",
+    "categorySlug": "tisort",
+    "categoryName": "Tişört",
+    "price": 739.9,
+    "oldPrice": 919.9,
+    "images": [
+      "/img/shirt/p066-1.svg?c=22a699&l=Mart%C4%B1lar&s=Deniz%20K%C4%B1y%C4%B1s%C4%B1",
+      "/img/shirt/p066-2.svg?c=22a699&l=Mart%C4%B1lar&s=Deniz%20K%C4%B1y%C4%B1s%C4%B1",
+      "/img/shirt/p066-3.svg?c=22a699&l=Mart%C4%B1lar&s=Deniz%20K%C4%B1y%C4%B1s%C4%B1"
+    ],
+    "description": "“Martılar” turnesine özel tasarım. Arka yüzde turne şehirleri listesi baskılıdır.",
+    "features": [
+      "%100 pamuk",
+      "Oversize kesim",
+      "Ön ve arka baskı"
+    ],
+    "variants": [
+      {
+        "id": "beden",
+        "name": "Beden",
+        "options": [
+          {
+            "id": "s",
+            "label": "S",
+            "priceDiff": 0,
+            "stock": 7
+          },
+          {
+            "id": "m",
+            "label": "M",
+            "priceDiff": 0,
+            "stock": 22
+          },
+          {
+            "id": "l",
+            "label": "L",
+            "priceDiff": 0,
+            "stock": 9
+          },
+          {
+            "id": "xl",
+            "label": "XL",
+            "priceDiff": 0,
+            "stock": 6
+          }
+        ]
+      }
+    ],
+    "rating": 4.8,
+    "reviewCount": 276,
+    "stock": 0,
+    "tags": [
+      "indirim"
+    ],
+    "isDigital": false,
+    "popularity": 21,
+    "createdAt": "2026-03-15T09:00:00.000Z",
+    "campaignIds": [
+      "k-yilbasi-indirimi"
+    ]
+  },
+  {
+    "id": "p067",
+    "slug": "martilar-kapusonlu-sweatshirt",
+    "title": "Martılar Kapüşonlu Sweatshirt",
+    "brandId": "b-deniz-kiyisi",
+    "brandSlug": "deniz-kiyisi",
+    "brandName": "Deniz Kıyısı",
+    "categoryId": "c-kapusonlu",
+    "categorySlug": "kapusonlu",
+    "categoryName": "Kapüşonlu",
+    "price": 1499.9,
+    "oldPrice": null,
+    "images": [
+      "/img/hoodie/p067-1.svg?c=22a699&l=Mart%C4%B1lar&s=Deniz%20K%C4%B1y%C4%B1s%C4%B1",
+      "/img/hoodie/p067-2.svg?c=22a699&l=Mart%C4%B1lar&s=Deniz%20K%C4%B1y%C4%B1s%C4%B1",
+      "/img/hoodie/p067-3.svg?c=22a699&l=Mart%C4%B1lar&s=Deniz%20K%C4%B1y%C4%B1s%C4%B1"
+    ],
+    "description": "Kalın dokulu, içi şardonlu kapüşonlu sweatshirt. Göğüste “Martılar” işlemesi bulunur.",
+    "features": [
+      "%80 pamuk, %20 polyester",
+      "Kanguru cep",
+      "Ayarlanabilir kapüşon"
+    ],
+    "variants": [
+      {
+        "id": "beden",
+        "name": "Beden",
+        "options": [
+          {
+            "id": "s",
+            "label": "S",
+            "priceDiff": 0,
+            "stock": 20
+          },
+          {
+            "id": "m",
+            "label": "M",
+            "priceDiff": 0,
+            "stock": 6
+          },
+          {
+            "id": "l",
+            "label": "L",
+            "priceDiff": 0,
+            "stock": 24
+          },
+          {
+            "id": "xl",
+            "label": "XL",
+            "priceDiff": 0,
+            "stock": 1
+          }
+        ]
+      },
+      {
+        "id": "renk",
+        "name": "Renk",
+        "options": [
+          {
+            "id": "siyah",
+            "label": "Siyah",
+            "priceDiff": 0,
+            "stock": 3
+          },
+          {
+            "id": "gri",
+            "label": "Gri melanj",
+            "priceDiff": 0,
+            "stock": 7
+          }
+        ]
+      }
+    ],
+    "rating": 4.1,
+    "reviewCount": 68,
+    "stock": 0,
+    "tags": [],
+    "isDigital": false,
+    "popularity": 33,
+    "createdAt": "2026-06-18T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p068",
+    "slug": "deniz-kiyisi-rozet-seti",
+    "title": "Deniz Kıyısı Rozet Seti",
+    "brandId": "b-deniz-kiyisi",
+    "brandSlug": "deniz-kiyisi",
+    "brandName": "Deniz Kıyısı",
+    "categoryId": "c-aksesuar",
+    "categorySlug": "aksesuar",
+    "categoryName": "Aksesuar",
+    "price": 339.9,
+    "oldPrice": 419.9,
+    "images": [
+      "/img/acc-pins/p068-1.svg?c=22a699&l=Deniz%20K%C4%B1y%C4%B1s%C4%B1",
+      "/img/acc-pins/p068-2.svg?c=22a699&l=Deniz%20K%C4%B1y%C4%B1s%C4%B1",
+      "/img/cover/p068-3.svg?c=22a699&l=Deniz%20K%C4%B1y%C4%B1s%C4%B1"
+    ],
+    "description": "Deniz Kıyısı hayranları için rozet seti. Günlük kullanıma uygun, dayanıklı malzeme.",
+    "features": [
+      "4 adet metal rozet",
+      "Emaye baskı",
+      "Kelebek arkalık"
+    ],
+    "variants": [],
+    "rating": 4.5,
+    "reviewCount": 117,
+    "stock": 56,
+    "tags": [
+      "indirim"
+    ],
+    "isDigital": false,
+    "popularity": 463,
+    "createdAt": "2026-09-26T09:00:00.000Z",
+    "campaignIds": [
+      "k-yilbasi-indirimi"
+    ]
+  },
+  {
+    "id": "p069",
+    "slug": "tuzlu-su-poster",
+    "title": "Tuzlu Su Poster",
+    "brandId": "b-deniz-kiyisi",
+    "brandSlug": "deniz-kiyisi",
+    "brandName": "Deniz Kıyısı",
+    "categoryId": "c-poster",
+    "categorySlug": "poster",
+    "categoryName": "Poster",
+    "price": 409.9,
+    "oldPrice": null,
+    "images": [
+      "/img/poster/p069-1.svg?c=22a699&l=Tuzlu%20Su",
+      "/img/poster/p069-2.svg?c=22a699&l=Tuzlu%20Su",
+      "/img/cover/p069-3.svg?c=22a699&l=Tuzlu%20Su"
+    ],
+    "description": "“Tuzlu Su” albüm kapağından uyarlanan poster. Mat kuşe kâğıda yüksek çözünürlükte basılır.",
+    "features": [
+      "Mat kuşe kâğıt",
+      "Çerçeve dahil değildir",
+      "Rulo halinde gönderilir"
+    ],
+    "variants": [
+      {
+        "id": "boyut",
+        "name": "Boyut",
+        "options": [
+          {
+            "id": "50x70",
+            "label": "50 × 70 cm",
+            "priceDiff": 0,
+            "stock": 11
+          },
+          {
+            "id": "70x100",
+            "label": "70 × 100 cm",
+            "priceDiff": 150,
+            "stock": 22
+          }
+        ]
+      }
+    ],
+    "rating": 4.1,
+    "reviewCount": 15,
+    "stock": 21,
+    "tags": [],
+    "isDigital": false,
+    "popularity": 252,
+    "createdAt": "2026-09-25T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p070",
+    "slug": "deniz-kiyisi-bursa-konseri",
+    "title": "Deniz Kıyısı — Bursa Konseri",
+    "brandId": "b-deniz-kiyisi",
+    "brandSlug": "deniz-kiyisi",
+    "brandName": "Deniz Kıyısı",
+    "categoryId": "c-konser-bileti",
+    "categorySlug": "konser-bileti",
+    "categoryName": "Konser Bileti",
+    "price": 1189.9,
+    "oldPrice": 1319.9,
+    "images": [
+      "/img/ticket/p070-1.svg?c=22a699&l=Deniz%20K%C4%B1y%C4%B1s%C4%B1&s=12%20%C5%9Eubat%202027%20%C2%B7%20Bursa",
+      "/img/stage/p070-2.svg?c=22a699&l=Deniz%20K%C4%B1y%C4%B1s%C4%B1&s=12%20%C5%9Eubat%202027%20%C2%B7%20Bursa",
+      "/img/cover/p070-3.svg?c=22a699&l=Deniz%20K%C4%B1y%C4%B1s%C4%B1&s=12%20%C5%9Eubat%202027%20%C2%B7%20Bursa"
+    ],
+    "description": "Deniz Kıyısı, 12 Şubat 2027 akşamı Kültürpark Sahnesi’nde! Biletler e-bilet olarak e-posta adresine gönderilir.",
+    "features": [
+      "Tarih: 12 Şubat 2027",
+      "Mekân: Kültürpark Sahnesi, Bursa",
+      "Kapı açılış: 19.00 · Konser: 21.00",
+      "E-bilet (e-posta ile gönderilir)"
+    ],
+    "variants": [
+      {
+        "id": "kategori",
+        "name": "Bilet kategorisi",
+        "options": [
+          {
+            "id": "ayakta",
+            "label": "Ayakta",
+            "priceDiff": 0,
+            "stock": 2
+          },
+          {
+            "id": "tribun",
+            "label": "Tribün",
+            "priceDiff": 300,
+            "stock": 15
+          },
+          {
+            "id": "vip",
+            "label": "VIP",
+            "priceDiff": 900,
+            "stock": 8
+          }
+        ]
+      }
+    ],
+    "rating": 3.9,
+    "reviewCount": 417,
+    "stock": 44,
+    "tags": [
+      "indirim"
+    ],
+    "isDigital": true,
+    "popularity": 416,
+    "createdAt": "2026-01-14T09:00:00.000Z",
+    "campaignIds": [
+      "k-konser-sezonu"
+    ]
+  },
+  {
+    "id": "p071",
+    "slug": "yagmurlu-pazar-plak",
+    "title": "Yağmurlu Pazar (Plak)",
+    "brandId": "b-dalga-boyu",
+    "brandSlug": "dalga-boyu",
+    "brandName": "Dalga Boyu",
+    "categoryId": "c-plak",
+    "categorySlug": "plak",
+    "categoryName": "Plak",
+    "price": 1269.9,
+    "oldPrice": 1499.9,
+    "images": [
+      "/img/cover/p071-1.svg?c=f08a5d&l=Ya%C4%9Fmurlu%20Pazar",
+      "/img/vinyl/p071-2.svg?c=f08a5d&l=Ya%C4%9Fmurlu%20Pazar",
+      "/img/back/p071-3.svg?c=f08a5d&l=Ya%C4%9Fmurlu%20Pazar"
+    ],
+    "description": "Dalga Boyu adlı sanatçının 2024 yılında yayımlanan “Yağmurlu Pazar” albümü, 180 gram plak baskısıyla. Kapak içinde şarkı sözleri kitapçığı ve dijital indirme kodu yer alır.",
+    "features": [
+      "180 gram vinil",
+      "33⅓ devir",
+      "Şarkı sözü kitapçığı",
+      "Dijital indirme kodu"
+    ],
+    "variants": [
+      {
+        "id": "renk",
+        "name": "Plak rengi",
+        "options": [
+          {
+            "id": "siyah",
+            "label": "Siyah",
+            "priceDiff": 0,
+            "stock": 37
+          },
+          {
+            "id": "renkli",
+            "label": "Renkli (sınırlı)",
+            "priceDiff": 200,
+            "stock": 4
+          }
+        ]
+      }
+    ],
+    "rating": 4.5,
+    "reviewCount": 51,
+    "stock": 110,
+    "tags": [
+      "indirim"
+    ],
+    "isDigital": false,
+    "popularity": 474,
+    "createdAt": "2026-08-19T09:00:00.000Z",
+    "campaignIds": [
+      "k-plak-gunleri"
+    ]
+  },
+  {
+    "id": "p072",
+    "slug": "kahve-ve-kaset-plak",
+    "title": "Kahve ve Kaset (Plak)",
+    "brandId": "b-dalga-boyu",
+    "brandSlug": "dalga-boyu",
+    "brandName": "Dalga Boyu",
+    "categoryId": "c-plak",
+    "categorySlug": "plak",
+    "categoryName": "Plak",
+    "price": 1859.9,
+    "oldPrice": null,
+    "images": [
+      "/img/cover/p072-1.svg?c=f08a5d&l=Kahve%20ve%20Kaset",
+      "/img/vinyl/p072-2.svg?c=f08a5d&l=Kahve%20ve%20Kaset",
+      "/img/back/p072-3.svg?c=f08a5d&l=Kahve%20ve%20Kaset"
+    ],
+    "description": "“Kahve ve Kaset”, Dalga Boyu adlı sanatçının 2026 tarihli yeni albümü. Çift kapaklı (gatefold) özel baskı; içinden poster çıkar.",
+    "features": [
+      "180 gram vinil",
+      "Gatefold kapak",
+      "Albüm posteri hediye",
+      "Dijital indirme kodu"
+    ],
+    "variants": [
+      {
+        "id": "renk",
+        "name": "Plak rengi",
+        "options": [
+          {
+            "id": "siyah",
+            "label": "Siyah",
+            "priceDiff": 0,
+            "stock": 18
+          },
+          {
+            "id": "renkli",
+            "label": "Renkli (sınırlı)",
+            "priceDiff": 250,
+            "stock": 1
+          }
+        ]
+      }
+    ],
+    "rating": 4.1,
+    "reviewCount": 374,
+    "stock": 28,
+    "tags": [
+      "sinirli"
+    ],
+    "isDigital": false,
+    "popularity": 76,
+    "createdAt": "2026-02-26T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p073",
+    "slug": "kahve-ve-kaset-cd",
+    "title": "Kahve ve Kaset (CD)",
+    "brandId": "b-dalga-boyu",
+    "brandSlug": "dalga-boyu",
+    "brandName": "Dalga Boyu",
+    "categoryId": "c-cd",
+    "categorySlug": "cd",
+    "categoryName": "CD",
+    "price": 469.9,
+    "oldPrice": null,
+    "images": [
+      "/img/cover/p073-1.svg?c=f08a5d&l=Kahve%20ve%20Kaset",
+      "/img/cd/p073-2.svg?c=f08a5d&l=Kahve%20ve%20Kaset",
+      "/img/back/p073-3.svg?c=f08a5d&l=Kahve%20ve%20Kaset"
+    ],
+    "description": "“Kahve ve Kaset” albümünün CD baskısı. 12 sayfalık kitapçıkta şarkı sözleri ve kayıt fotoğrafları bulunur.",
+    "features": [
+      "Standart jewel kutu",
+      "12 sayfa kitapçık",
+      "9 şarkı"
+    ],
+    "variants": [],
+    "rating": 4,
+    "reviewCount": 410,
+    "stock": 87,
+    "tags": [],
+    "isDigital": false,
+    "popularity": 593,
+    "createdAt": "2026-04-27T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p074",
+    "slug": "yagmurlu-pazar-kaset",
+    "title": "Yağmurlu Pazar (Kaset)",
+    "brandId": "b-dalga-boyu",
+    "brandSlug": "dalga-boyu",
+    "brandName": "Dalga Boyu",
+    "categoryId": "c-kaset",
+    "categorySlug": "kaset",
+    "categoryName": "Kaset",
+    "price": 309.9,
+    "oldPrice": null,
+    "images": [
+      "/img/cassette/p074-1.svg?c=f08a5d&l=Ya%C4%9Fmurlu%20Pazar",
+      "/img/cover/p074-2.svg?c=f08a5d&l=Ya%C4%9Fmurlu%20Pazar",
+      "/img/back/p074-3.svg?c=f08a5d&l=Ya%C4%9Fmurlu%20Pazar"
+    ],
+    "description": "Nostaljiyi sevenler için “Yağmurlu Pazar” albümünün sınırlı sayıda üretilen kaset baskısı.",
+    "features": [
+      "Sınırlı üretim",
+      "Renkli kaset gövdesi",
+      "Katlanır kapak"
+    ],
+    "variants": [],
+    "rating": 3.9,
+    "reviewCount": 264,
+    "stock": 40,
+    "tags": [
+      "sinirli"
+    ],
+    "isDigital": false,
+    "popularity": 648,
+    "createdAt": "2026-07-13T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p075",
+    "slug": "dalga-boyu-logo-tisort",
+    "title": "Dalga Boyu Logo Tişört",
+    "brandId": "b-dalga-boyu",
+    "brandSlug": "dalga-boyu",
+    "brandName": "Dalga Boyu",
+    "categoryId": "c-tisort",
+    "categorySlug": "tisort",
+    "categoryName": "Tişört",
+    "price": 929.9,
+    "oldPrice": null,
+    "images": [
+      "/img/shirt/p075-1.svg?c=f08a5d&l=Dalga%20Boyu",
+      "/img/shirt/p075-2.svg?c=f08a5d&l=Dalga%20Boyu",
+      "/img/shirt/p075-3.svg?c=f08a5d&l=Dalga%20Boyu"
+    ],
+    "description": "Dalga Boyu logosunun ön yüze baskılı olduğu klasik kesim tişört. Arka yüzde albüm adları yer alır.",
+    "features": [
+      "%100 pamuk",
+      "Unisex kesim",
+      "Serigrafi baskı",
+      "30°C’de ters çevirerek yıkayın"
+    ],
+    "variants": [
+      {
+        "id": "beden",
+        "name": "Beden",
+        "options": [
+          {
+            "id": "s",
+            "label": "S",
+            "priceDiff": 0,
+            "stock": 2
+          },
+          {
+            "id": "m",
+            "label": "M",
+            "priceDiff": 0,
+            "stock": 25
+          },
+          {
+            "id": "l",
+            "label": "L",
+            "priceDiff": 0,
+            "stock": 15
+          },
+          {
+            "id": "xl",
+            "label": "XL",
+            "priceDiff": 0,
+            "stock": 0
+          }
+        ]
+      },
+      {
+        "id": "renk",
+        "name": "Renk",
+        "options": [
+          {
+            "id": "siyah",
+            "label": "Siyah",
+            "priceDiff": 0,
+            "stock": 9
+          },
+          {
+            "id": "beyaz",
+            "label": "Beyaz",
+            "priceDiff": 0,
+            "stock": 20
+          }
+        ]
+      }
+    ],
+    "rating": 4.4,
+    "reviewCount": 480,
+    "stock": 0,
+    "tags": [
+      "cok-satan"
+    ],
+    "isDigital": false,
+    "popularity": 880,
+    "createdAt": "2026-05-22T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p076",
+    "slug": "kahve-ve-kaset-turne-tisortu",
+    "title": "Kahve ve Kaset Turne Tişörtü",
+    "brandId": "b-dalga-boyu",
+    "brandSlug": "dalga-boyu",
+    "brandName": "Dalga Boyu",
+    "categoryId": "c-tisort",
+    "categorySlug": "tisort",
+    "categoryName": "Tişört",
+    "price": 699.9,
+    "oldPrice": 879.9,
+    "images": [
+      "/img/shirt/p076-1.svg?c=f08a5d&l=Kahve%20ve%20Kaset&s=Dalga%20Boyu",
+      "/img/shirt/p076-2.svg?c=f08a5d&l=Kahve%20ve%20Kaset&s=Dalga%20Boyu",
+      "/img/shirt/p076-3.svg?c=f08a5d&l=Kahve%20ve%20Kaset&s=Dalga%20Boyu"
+    ],
+    "description": "“Kahve ve Kaset” turnesine özel tasarım. Arka yüzde turne şehirleri listesi baskılıdır.",
+    "features": [
+      "%100 pamuk",
+      "Oversize kesim",
+      "Ön ve arka baskı"
+    ],
+    "variants": [
+      {
+        "id": "beden",
+        "name": "Beden",
+        "options": [
+          {
+            "id": "s",
+            "label": "S",
+            "priceDiff": 0,
+            "stock": 15
+          },
+          {
+            "id": "m",
+            "label": "M",
+            "priceDiff": 0,
+            "stock": 16
+          },
+          {
+            "id": "l",
+            "label": "L",
+            "priceDiff": 0,
+            "stock": 30
+          },
+          {
+            "id": "xl",
+            "label": "XL",
+            "priceDiff": 0,
+            "stock": 7
+          }
+        ]
+      }
+    ],
+    "rating": 4.6,
+    "reviewCount": 42,
+    "stock": 6,
+    "tags": [
+      "indirim"
+    ],
+    "isDigital": false,
+    "popularity": 448,
+    "createdAt": "2026-06-27T09:00:00.000Z",
+    "campaignIds": [
+      "k-yilbasi-indirimi"
+    ]
+  },
+  {
+    "id": "p077",
+    "slug": "kahve-ve-kaset-kapusonlu-sweatshirt",
+    "title": "Kahve ve Kaset Kapüşonlu Sweatshirt",
+    "brandId": "b-dalga-boyu",
+    "brandSlug": "dalga-boyu",
+    "brandName": "Dalga Boyu",
+    "categoryId": "c-kapusonlu",
+    "categorySlug": "kapusonlu",
+    "categoryName": "Kapüşonlu",
+    "price": 1449.9,
+    "oldPrice": null,
+    "images": [
+      "/img/hoodie/p077-1.svg?c=f08a5d&l=Kahve%20ve%20Kaset&s=Dalga%20Boyu",
+      "/img/hoodie/p077-2.svg?c=f08a5d&l=Kahve%20ve%20Kaset&s=Dalga%20Boyu",
+      "/img/hoodie/p077-3.svg?c=f08a5d&l=Kahve%20ve%20Kaset&s=Dalga%20Boyu"
+    ],
+    "description": "Kalın dokulu, içi şardonlu kapüşonlu sweatshirt. Göğüste “Kahve ve Kaset” işlemesi bulunur.",
+    "features": [
+      "%80 pamuk, %20 polyester",
+      "Kanguru cep",
+      "Ayarlanabilir kapüşon"
+    ],
+    "variants": [
+      {
+        "id": "beden",
+        "name": "Beden",
+        "options": [
+          {
+            "id": "s",
+            "label": "S",
+            "priceDiff": 0,
+            "stock": 13
+          },
+          {
+            "id": "m",
+            "label": "M",
+            "priceDiff": 0,
+            "stock": 11
+          },
+          {
+            "id": "l",
+            "label": "L",
+            "priceDiff": 0,
+            "stock": 28
+          },
+          {
+            "id": "xl",
+            "label": "XL",
+            "priceDiff": 0,
+            "stock": 0
+          }
+        ]
+      },
+      {
+        "id": "renk",
+        "name": "Renk",
+        "options": [
+          {
+            "id": "siyah",
+            "label": "Siyah",
+            "priceDiff": 0,
+            "stock": 35
+          },
+          {
+            "id": "gri",
+            "label": "Gri melanj",
+            "priceDiff": 0,
+            "stock": 28
+          }
+        ]
+      }
+    ],
+    "rating": 4.6,
+    "reviewCount": 122,
+    "stock": 97,
+    "tags": [],
+    "isDigital": false,
+    "popularity": 290,
+    "createdAt": "2026-01-21T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p078",
+    "slug": "dalga-boyu-corap-seti",
+    "title": "Dalga Boyu Çorap Seti",
+    "brandId": "b-dalga-boyu",
+    "brandSlug": "dalga-boyu",
+    "brandName": "Dalga Boyu",
+    "categoryId": "c-aksesuar",
+    "categorySlug": "aksesuar",
+    "categoryName": "Aksesuar",
+    "price": 269.9,
+    "oldPrice": 339.9,
+    "images": [
+      "/img/acc-socks/p078-1.svg?c=f08a5d&l=Dalga%20Boyu",
+      "/img/acc-socks/p078-2.svg?c=f08a5d&l=Dalga%20Boyu",
+      "/img/cover/p078-3.svg?c=f08a5d&l=Dalga%20Boyu"
+    ],
+    "description": "Dalga Boyu hayranları için çorap seti. Günlük kullanıma uygun, dayanıklı malzeme.",
+    "features": [
+      "2 çift",
+      "Pamuklu, nefes alan doku",
+      "36–44 numara uyumlu"
+    ],
+    "variants": [],
+    "rating": 4.6,
+    "reviewCount": 285,
+    "stock": 34,
+    "tags": [
+      "indirim"
+    ],
+    "isDigital": false,
+    "popularity": 663,
+    "createdAt": "2026-08-31T09:00:00.000Z",
+    "campaignIds": [
+      "k-yilbasi-indirimi"
+    ]
+  },
+  {
+    "id": "p079",
+    "slug": "yagmurlu-pazar-poster",
+    "title": "Yağmurlu Pazar Poster",
+    "brandId": "b-dalga-boyu",
+    "brandSlug": "dalga-boyu",
+    "brandName": "Dalga Boyu",
+    "categoryId": "c-poster",
+    "categorySlug": "poster",
+    "categoryName": "Poster",
+    "price": 299.9,
+    "oldPrice": null,
+    "images": [
+      "/img/poster/p079-1.svg?c=f08a5d&l=Ya%C4%9Fmurlu%20Pazar",
+      "/img/poster/p079-2.svg?c=f08a5d&l=Ya%C4%9Fmurlu%20Pazar",
+      "/img/cover/p079-3.svg?c=f08a5d&l=Ya%C4%9Fmurlu%20Pazar"
+    ],
+    "description": "“Yağmurlu Pazar” albüm kapağından uyarlanan poster. Mat kuşe kâğıda yüksek çözünürlükte basılır.",
+    "features": [
+      "Mat kuşe kâğıt",
+      "Çerçeve dahil değildir",
+      "Rulo halinde gönderilir"
+    ],
+    "variants": [
+      {
+        "id": "boyut",
+        "name": "Boyut",
+        "options": [
+          {
+            "id": "50x70",
+            "label": "50 × 70 cm",
+            "priceDiff": 0,
+            "stock": 11
+          },
+          {
+            "id": "70x100",
+            "label": "70 × 100 cm",
+            "priceDiff": 150,
+            "stock": 4
+          }
+        ]
+      }
+    ],
+    "rating": 4,
+    "reviewCount": 90,
+    "stock": 36,
+    "tags": [
+      "cok-satan"
+    ],
+    "isDigital": false,
+    "popularity": 919,
+    "createdAt": "2026-09-30T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p080",
+    "slug": "dalga-boyu-ankara-konseri",
+    "title": "Dalga Boyu — Ankara Konseri",
+    "brandId": "b-dalga-boyu",
+    "brandSlug": "dalga-boyu",
+    "brandName": "Dalga Boyu",
+    "categoryId": "c-konser-bileti",
+    "categorySlug": "konser-bileti",
+    "categoryName": "Konser Bileti",
+    "price": 769.9,
+    "oldPrice": 859.9,
+    "images": [
+      "/img/ticket/p080-1.svg?c=f08a5d&l=Dalga%20Boyu&s=26%20Mart%202027%20%C2%B7%20Ankara",
+      "/img/stage/p080-2.svg?c=f08a5d&l=Dalga%20Boyu&s=26%20Mart%202027%20%C2%B7%20Ankara",
+      "/img/cover/p080-3.svg?c=f08a5d&l=Dalga%20Boyu&s=26%20Mart%202027%20%C2%B7%20Ankara"
+    ],
+    "description": "Dalga Boyu, 26 Mart 2027 akşamı Kampüs Sahnesi’nde! Biletler e-bilet olarak e-posta adresine gönderilir.",
+    "features": [
+      "Tarih: 26 Mart 2027",
+      "Mekân: Kampüs Sahnesi, Ankara",
+      "Kapı açılış: 19.00 · Konser: 21.00",
+      "E-bilet (e-posta ile gönderilir)"
+    ],
+    "variants": [
+      {
+        "id": "kategori",
+        "name": "Bilet kategorisi",
+        "options": [
+          {
+            "id": "ayakta",
+            "label": "Ayakta",
+            "priceDiff": 0,
+            "stock": 11
+          },
+          {
+            "id": "tribun",
+            "label": "Tribün",
+            "priceDiff": 300,
+            "stock": 13
+          },
+          {
+            "id": "vip",
+            "label": "VIP",
+            "priceDiff": 900,
+            "stock": 1
+          }
+        ]
+      }
+    ],
+    "rating": 4.2,
+    "reviewCount": 51,
+    "stock": 4,
+    "tags": [
+      "indirim"
+    ],
+    "isDigital": true,
+    "popularity": 95,
+    "createdAt": "2026-05-06T09:00:00.000Z",
+    "campaignIds": [
+      "k-konser-sezonu"
+    ]
+  },
+  {
+    "id": "p081",
+    "slug": "unutulan-sehir",
+    "title": "Unutulan Şehir",
+    "brandId": "b-sesli-sayfa",
+    "brandSlug": "sesli-sayfa",
+    "brandName": "Sesli Sayfa Yayınları",
+    "categoryId": "c-sesli-kitap",
+    "categorySlug": "sesli-kitap",
+    "categoryName": "Sesli Kitap",
+    "price": 129.9,
+    "oldPrice": 169.9,
+    "images": [
+      "/img/book/p081-1.svg?c=a2792c&l=Unutulan%20%C5%9Eehir&s=Ece%20Yal%C4%B1n",
+      "/img/book-player/p081-2.svg?c=a2792c&l=Unutulan%20%C5%9Eehir&s=Ece%20Yal%C4%B1n",
+      "/img/cover/p081-3.svg?c=a2792c&l=Unutulan%20%C5%9Eehir&s=Ece%20Yal%C4%B1n"
+    ],
+    "description": "Haritalardan silinmiş bir kasabaya dönen genç bir mimarın aile sırlarını çözme hikâyesi. Yazan: Ece Yalın.",
+    "features": [
+      "Yazar: Ece Yalın",
+      "Seslendiren: Umut Kılıç",
+      "Süre: 11 sa 42 dk",
+      "Tür: Roman",
+      "Spotify uygulamasında dinlenir"
+    ],
+    "variants": [],
+    "rating": 3.9,
+    "reviewCount": 369,
+    "stock": 999,
+    "tags": [
+      "indirim"
+    ],
+    "isDigital": true,
+    "popularity": 457,
+    "createdAt": "2026-04-17T09:00:00.000Z",
+    "campaignIds": [
+      "k-sesli-kitap-haftasi"
+    ]
+  },
+  {
+    "id": "p082",
+    "slug": "kayip-harita",
+    "title": "Kayıp Harita",
+    "brandId": "b-sesli-sayfa",
+    "brandSlug": "sesli-sayfa",
+    "brandName": "Sesli Sayfa Yayınları",
+    "categoryId": "c-sesli-kitap",
+    "categorySlug": "sesli-kitap",
+    "categoryName": "Sesli Kitap",
+    "price": 189.9,
+    "oldPrice": null,
+    "images": [
+      "/img/book/p082-1.svg?c=477d95&l=Kay%C4%B1p%20Harita&s=Mert%20Aksoy",
+      "/img/book-player/p082-2.svg?c=477d95&l=Kay%C4%B1p%20Harita&s=Mert%20Aksoy",
+      "/img/cover/p082-3.svg?c=477d95&l=Kay%C4%B1p%20Harita&s=Mert%20Aksoy"
+    ],
+    "description": "Dedesinden kalan eski bir haritanın peşine düşen üç arkadaşın Karadeniz yaylalarındaki yolculuğu. Yazan: Mert Aksoy.",
+    "features": [
+      "Yazar: Mert Aksoy",
+      "Seslendiren: Melis Şen",
+      "Süre: 11 sa 6 dk",
+      "Tür: Macera",
+      "Spotify uygulamasında dinlenir"
+    ],
+    "variants": [],
+    "rating": 4.5,
+    "reviewCount": 377,
+    "stock": 999,
+    "tags": [],
+    "isDigital": true,
+    "popularity": 384,
+    "createdAt": "2026-08-19T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p083",
+    "slug": "sabah-rutinleri",
+    "title": "Sabah Rutinleri",
+    "brandId": "b-sesli-sayfa",
+    "brandSlug": "sesli-sayfa",
+    "brandName": "Sesli Sayfa Yayınları",
+    "categoryId": "c-sesli-kitap",
+    "categorySlug": "sesli-kitap",
+    "categoryName": "Sesli Kitap",
+    "price": 219.9,
+    "oldPrice": 289.9,
+    "images": [
+      "/img/book/p083-1.svg?c=a2792c&l=Sabah%20Rutinleri&s=Selin%20Kaya",
+      "/img/book-player/p083-2.svg?c=a2792c&l=Sabah%20Rutinleri&s=Selin%20Kaya",
+      "/img/cover/p083-3.svg?c=a2792c&l=Sabah%20Rutinleri&s=Selin%20Kaya"
+    ],
+    "description": "Güne daha sakin ve verimli başlamak için küçük, uygulanabilir alışkanlıklar. Yazan: Selin Kaya.",
+    "features": [
+      "Yazar: Selin Kaya",
+      "Seslendiren: Umut Kılıç",
+      "Süre: 8 sa 38 dk",
+      "Tür: Kişisel gelişim",
+      "Spotify uygulamasında dinlenir"
+    ],
+    "variants": [],
+    "rating": 4.4,
+    "reviewCount": 350,
+    "stock": 999,
+    "tags": [
+      "indirim"
+    ],
+    "isDigital": true,
+    "popularity": 404,
+    "createdAt": "2026-04-11T09:00:00.000Z",
+    "campaignIds": [
+      "k-sesli-kitap-haftasi"
+    ]
+  },
+  {
+    "id": "p084",
+    "slug": "odak-sanati",
+    "title": "Odak Sanatı",
+    "brandId": "b-sesli-sayfa",
+    "brandSlug": "sesli-sayfa",
+    "brandName": "Sesli Sayfa Yayınları",
+    "categoryId": "c-sesli-kitap",
+    "categorySlug": "sesli-kitap",
+    "categoryName": "Sesli Kitap",
+    "price": 189.9,
+    "oldPrice": null,
+    "images": [
+      "/img/book/p084-1.svg?c=a2792c&l=Odak%20Sanat%C4%B1&s=Burak%20Demir",
+      "/img/book-player/p084-2.svg?c=a2792c&l=Odak%20Sanat%C4%B1&s=Burak%20Demir",
+      "/img/cover/p084-3.svg?c=a2792c&l=Odak%20Sanat%C4%B1&s=Burak%20Demir"
+    ],
+    "description": "Bildirimlerle dolu bir dünyada derin çalışmaya nasıl zaman ayrılır? Yazan: Burak Demir.",
+    "features": [
+      "Yazar: Burak Demir",
+      "Seslendiren: Melis Şen",
+      "Süre: 10 sa 8 dk",
+      "Tür: Kişisel gelişim",
+      "Spotify uygulamasında dinlenir"
+    ],
+    "variants": [],
+    "rating": 3.7,
+    "reviewCount": 242,
+    "stock": 999,
+    "tags": [],
+    "isDigital": true,
+    "popularity": 347,
+    "createdAt": "2026-01-13T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p085",
+    "slug": "sessiz-gol",
+    "title": "Sessiz Göl",
+    "brandId": "b-sesli-sayfa",
+    "brandSlug": "sesli-sayfa",
+    "brandName": "Sesli Sayfa Yayınları",
+    "categoryId": "c-sesli-kitap",
+    "categorySlug": "sesli-kitap",
+    "categoryName": "Sesli Kitap",
+    "price": 109.9,
+    "oldPrice": 149.9,
+    "images": [
+      "/img/book/p085-1.svg?c=477d95&l=Sessiz%20G%C3%B6l&s=Zeynep%20Arslan",
+      "/img/book-player/p085-2.svg?c=477d95&l=Sessiz%20G%C3%B6l&s=Zeynep%20Arslan",
+      "/img/cover/p085-3.svg?c=477d95&l=Sessiz%20G%C3%B6l&s=Zeynep%20Arslan"
+    ],
+    "description": "Kış tatili için gidilen bir göl evinde, gece yarısı başlayan tuhaf olaylar. Yazan: Zeynep Arslan.",
+    "features": [
+      "Yazar: Zeynep Arslan",
+      "Seslendiren: Ceren Toprak",
+      "Süre: 12 sa 31 dk",
+      "Tür: Gerilim",
+      "Spotify uygulamasında dinlenir"
+    ],
+    "variants": [],
+    "rating": 4.3,
+    "reviewCount": 269,
+    "stock": 999,
+    "tags": [
+      "yeni",
+      "indirim"
+    ],
+    "isDigital": true,
+    "popularity": 385,
+    "createdAt": "2026-11-22T09:00:00.000Z",
+    "campaignIds": [
+      "k-sesli-kitap-haftasi"
+    ]
+  },
+  {
+    "id": "p086",
+    "slug": "zamanin-dili",
+    "title": "Zamanın Dili",
+    "brandId": "b-sesli-sayfa",
+    "brandSlug": "sesli-sayfa",
+    "brandName": "Sesli Sayfa Yayınları",
+    "categoryId": "c-sesli-kitap",
+    "categorySlug": "sesli-kitap",
+    "categoryName": "Sesli Kitap",
+    "price": 299.9,
+    "oldPrice": null,
+    "images": [
+      "/img/book/p086-1.svg?c=b06239&l=Zaman%C4%B1n%20Dili&s=Okan%20Er",
+      "/img/book-player/p086-2.svg?c=b06239&l=Zaman%C4%B1n%20Dili&s=Okan%20Er",
+      "/img/cover/p086-3.svg?c=b06239&l=Zaman%C4%B1n%20Dili&s=Okan%20Er"
+    ],
+    "description": "Saatler, takvimler ve hatıralar üzerine kısa ve düşündürücü denemeler. Yazan: Okan Er.",
+    "features": [
+      "Yazar: Okan Er",
+      "Seslendiren: Gökhan Ateş",
+      "Süre: 9 sa 30 dk",
+      "Tür: Deneme",
+      "Spotify uygulamasında dinlenir"
+    ],
+    "variants": [],
+    "rating": 4.5,
+    "reviewCount": 19,
+    "stock": 999,
+    "tags": [],
+    "isDigital": true,
+    "popularity": 262,
+    "createdAt": "2026-06-11T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p087",
+    "slug": "yildizlara-merdiven",
+    "title": "Yıldızlara Merdiven",
+    "brandId": "b-sesli-sayfa",
+    "brandSlug": "sesli-sayfa",
+    "brandName": "Sesli Sayfa Yayınları",
+    "categoryId": "c-sesli-kitap",
+    "categorySlug": "sesli-kitap",
+    "categoryName": "Sesli Kitap",
+    "price": 159.9,
+    "oldPrice": 219.9,
+    "images": [
+      "/img/book/p087-1.svg?c=477d95&l=Y%C4%B1ld%C4%B1zlara%20Merdiven&s=Elif%20Tan",
+      "/img/book-player/p087-2.svg?c=477d95&l=Y%C4%B1ld%C4%B1zlara%20Merdiven&s=Elif%20Tan",
+      "/img/cover/p087-3.svg?c=477d95&l=Y%C4%B1ld%C4%B1zlara%20Merdiven&s=Elif%20Tan"
+    ],
+    "description": "Yörüngedeki ilk Türk istasyonunda geçen, merak uyandıran bir bilimkurgu romanı. Yazan: Elif Tan.",
+    "features": [
+      "Yazar: Elif Tan",
+      "Seslendiren: Melis Şen",
+      "Süre: 13 sa 16 dk",
+      "Tür: Bilimkurgu",
+      "Spotify uygulamasında dinlenir"
+    ],
+    "variants": [],
+    "rating": 3.8,
+    "reviewCount": 457,
+    "stock": 999,
+    "tags": [
+      "indirim"
+    ],
+    "isDigital": true,
+    "popularity": 746,
+    "createdAt": "2026-07-03T09:00:00.000Z",
+    "campaignIds": [
+      "k-sesli-kitap-haftasi"
+    ]
+  },
+  {
+    "id": "p088",
+    "slug": "mutfakta-kimya",
+    "title": "Mutfakta Kimya",
+    "brandId": "b-sesli-sayfa",
+    "brandSlug": "sesli-sayfa",
+    "brandName": "Sesli Sayfa Yayınları",
+    "categoryId": "c-sesli-kitap",
+    "categorySlug": "sesli-kitap",
+    "categoryName": "Sesli Kitap",
+    "price": 299.9,
+    "oldPrice": null,
+    "images": [
+      "/img/book/p088-1.svg?c=477d95&l=Mutfakta%20Kimya&s=Can%20%C3%96zer",
+      "/img/book-player/p088-2.svg?c=477d95&l=Mutfakta%20Kimya&s=Can%20%C3%96zer",
+      "/img/cover/p088-3.svg?c=477d95&l=Mutfakta%20Kimya&s=Can%20%C3%96zer"
+    ],
+    "description": "Ekmeğin kabarmasından karamelin renginin değişmesine, mutfaktaki bilimin anlaşılır anlatımı. Yazan: Can Özer.",
+    "features": [
+      "Yazar: Can Özer",
+      "Seslendiren: Melis Şen",
+      "Süre: 8 sa 54 dk",
+      "Tür: Popüler bilim",
+      "Spotify uygulamasında dinlenir"
+    ],
+    "variants": [],
+    "rating": 3.8,
+    "reviewCount": 383,
+    "stock": 999,
+    "tags": [
+      "cok-satan"
+    ],
+    "isDigital": true,
+    "popularity": 987,
+    "createdAt": "2026-09-06T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p089",
+    "slug": "kisa-muzik-tarihi",
+    "title": "Kısa Müzik Tarihi",
+    "brandId": "b-sesli-sayfa",
+    "brandSlug": "sesli-sayfa",
+    "brandName": "Sesli Sayfa Yayınları",
+    "categoryId": "c-sesli-kitap",
+    "categorySlug": "sesli-kitap",
+    "categoryName": "Sesli Kitap",
+    "price": 129.9,
+    "oldPrice": 179.9,
+    "images": [
+      "/img/book/p089-1.svg?c=b06239&l=K%C4%B1sa%20M%C3%BCzik%20Tarihi&s=Derya%20Uslu",
+      "/img/book-player/p089-2.svg?c=b06239&l=K%C4%B1sa%20M%C3%BCzik%20Tarihi&s=Derya%20Uslu",
+      "/img/cover/p089-3.svg?c=b06239&l=K%C4%B1sa%20M%C3%BCzik%20Tarihi&s=Derya%20Uslu"
+    ],
+    "description": "Taş devri flütlerinden akış platformlarına, müziğin insanlıkla birlikte değişen hikâyesi. Yazan: Derya Uslu.",
+    "features": [
+      "Yazar: Derya Uslu",
+      "Seslendiren: Umut Kılıç",
+      "Süre: 12 sa 31 dk",
+      "Tür: Tarih",
+      "Spotify uygulamasında dinlenir"
+    ],
+    "variants": [],
+    "rating": 4.3,
+    "reviewCount": 132,
+    "stock": 999,
+    "tags": [
+      "indirim"
+    ],
+    "isDigital": true,
+    "popularity": 732,
+    "createdAt": "2026-08-03T09:00:00.000Z",
+    "campaignIds": [
+      "k-sesli-kitap-haftasi"
+    ]
+  },
+  {
+    "id": "p090",
+    "slug": "ruzg-rin-kizi",
+    "title": "Rüzgârın Kızı",
+    "brandId": "b-sesli-sayfa",
+    "brandSlug": "sesli-sayfa",
+    "brandName": "Sesli Sayfa Yayınları",
+    "categoryId": "c-sesli-kitap",
+    "categorySlug": "sesli-kitap",
+    "categoryName": "Sesli Kitap",
+    "price": 179.9,
+    "oldPrice": null,
+    "images": [
+      "/img/book/p090-1.svg?c=2d6a4f&l=R%C3%BCzg%C3%A2r%C4%B1n%20K%C4%B1z%C4%B1&s=Aylin%20%C3%87elik",
+      "/img/book-player/p090-2.svg?c=2d6a4f&l=R%C3%BCzg%C3%A2r%C4%B1n%20K%C4%B1z%C4%B1&s=Aylin%20%C3%87elik",
+      "/img/cover/p090-3.svg?c=2d6a4f&l=R%C3%BCzg%C3%A2r%C4%B1n%20K%C4%B1z%C4%B1&s=Aylin%20%C3%87elik"
+    ],
+    "description": "Bir Ege adasında büyüyen ve rüzgâr sörfü şampiyonu olmak isteyen bir kızın hikâyesi. Yazan: Aylin Çelik.",
+    "features": [
+      "Yazar: Aylin Çelik",
+      "Seslendiren: Melis Şen",
+      "Süre: 14 sa 9 dk",
+      "Tür: Roman",
+      "Spotify uygulamasında dinlenir"
+    ],
+    "variants": [],
+    "rating": 4.6,
+    "reviewCount": 225,
+    "stock": 999,
+    "tags": [],
+    "isDigital": true,
+    "popularity": 563,
+    "createdAt": "2026-08-28T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p091",
+    "slug": "cocuklar-icin-uzay",
+    "title": "Çocuklar İçin Uzay",
+    "brandId": "b-dinle-kitap",
+    "brandSlug": "dinle-kitap",
+    "brandName": "Dinle Kitap",
+    "categoryId": "c-sesli-kitap",
+    "categorySlug": "sesli-kitap",
+    "categoryName": "Sesli Kitap",
+    "price": 189.9,
+    "oldPrice": 259.9,
+    "images": [
+      "/img/book/p091-1.svg?c=3a5ba0&l=%C3%87ocuklar%20%C4%B0%C3%A7in%20Uzay&s=Ali%20R%C4%B1za%20Bal",
+      "/img/book-player/p091-2.svg?c=3a5ba0&l=%C3%87ocuklar%20%C4%B0%C3%A7in%20Uzay&s=Ali%20R%C4%B1za%20Bal",
+      "/img/cover/p091-3.svg?c=3a5ba0&l=%C3%87ocuklar%20%C4%B0%C3%A7in%20Uzay&s=Ali%20R%C4%B1za%20Bal"
+    ],
+    "description": "Gezegenler, yıldızlar ve kara delikler; 7–12 yaş için eğlenceli bir uzay yolculuğu. Yazan: Ali Rıza Bal.",
+    "features": [
+      "Yazar: Ali Rıza Bal",
+      "Seslendiren: Berk Aydın",
+      "Süre: 12 sa 8 dk",
+      "Tür: Çocuk",
+      "Spotify uygulamasında dinlenir"
+    ],
+    "variants": [],
+    "rating": 4,
+    "reviewCount": 204,
+    "stock": 999,
+    "tags": [
+      "indirim"
+    ],
+    "isDigital": true,
+    "popularity": 294,
+    "createdAt": "2026-06-01T09:00:00.000Z",
+    "campaignIds": [
+      "k-sesli-kitap-haftasi"
+    ]
+  },
+  {
+    "id": "p092",
+    "slug": "orman-kardesler",
+    "title": "Orman Kardeşler",
+    "brandId": "b-dinle-kitap",
+    "brandSlug": "dinle-kitap",
+    "brandName": "Dinle Kitap",
+    "categoryId": "c-sesli-kitap",
+    "categorySlug": "sesli-kitap",
+    "categoryName": "Sesli Kitap",
+    "price": 189.9,
+    "oldPrice": null,
+    "images": [
+      "/img/book/p092-1.svg?c=9d2f5c&l=Orman%20Karde%C5%9Fler&s=Nehir%20Su",
+      "/img/book-player/p092-2.svg?c=9d2f5c&l=Orman%20Karde%C5%9Fler&s=Nehir%20Su",
+      "/img/cover/p092-3.svg?c=9d2f5c&l=Orman%20Karde%C5%9Fler&s=Nehir%20Su"
+    ],
+    "description": "Ormanı yangından korumak için birlik olan hayvan dostların masalı. Yazan: Nehir Su.",
+    "features": [
+      "Yazar: Nehir Su",
+      "Seslendiren: Umut Kılıç",
+      "Süre: 9 sa 12 dk",
+      "Tür: Çocuk",
+      "Spotify uygulamasında dinlenir"
+    ],
+    "variants": [],
+    "rating": 4.8,
+    "reviewCount": 56,
+    "stock": 999,
+    "tags": [],
+    "isDigital": true,
+    "popularity": 694,
+    "createdAt": "2026-02-18T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p093",
+    "slug": "gece-treni",
+    "title": "Gece Treni",
+    "brandId": "b-dinle-kitap",
+    "brandSlug": "dinle-kitap",
+    "brandName": "Dinle Kitap",
+    "categoryId": "c-sesli-kitap",
+    "categorySlug": "sesli-kitap",
+    "categoryName": "Sesli Kitap",
+    "price": 109.9,
+    "oldPrice": 149.9,
+    "images": [
+      "/img/book/p093-1.svg?c=b06239&l=Gece%20Treni&s=Kaan%20Y%C4%B1ld%C4%B1z",
+      "/img/book-player/p093-2.svg?c=b06239&l=Gece%20Treni&s=Kaan%20Y%C4%B1ld%C4%B1z",
+      "/img/cover/p093-3.svg?c=b06239&l=Gece%20Treni&s=Kaan%20Y%C4%B1ld%C4%B1z"
+    ],
+    "description": "Ankara–Kars ekspresinde kaybolan bir yolcu ve emekli bir komiserin soruşturması. Yazan: Kaan Yıldız.",
+    "features": [
+      "Yazar: Kaan Yıldız",
+      "Seslendiren: Gökhan Ateş",
+      "Süre: 4 sa 31 dk",
+      "Tür: Polisiye",
+      "Spotify uygulamasında dinlenir"
+    ],
+    "variants": [],
+    "rating": 4.6,
+    "reviewCount": 17,
+    "stock": 999,
+    "tags": [
+      "indirim"
+    ],
+    "isDigital": true,
+    "popularity": 158,
+    "createdAt": "2026-08-08T09:00:00.000Z",
+    "campaignIds": [
+      "k-sesli-kitap-haftasi"
+    ]
+  },
+  {
+    "id": "p094",
+    "slug": "dijital-detoks",
+    "title": "Dijital Detoks",
+    "brandId": "b-dinle-kitap",
+    "brandSlug": "dinle-kitap",
+    "brandName": "Dinle Kitap",
+    "categoryId": "c-sesli-kitap",
+    "categorySlug": "sesli-kitap",
+    "categoryName": "Sesli Kitap",
+    "price": 289.9,
+    "oldPrice": null,
+    "images": [
+      "/img/book/p094-1.svg?c=3a5ba0&l=Dijital%20Detoks&s=Pelin%20Ak",
+      "/img/book-player/p094-2.svg?c=3a5ba0&l=Dijital%20Detoks&s=Pelin%20Ak",
+      "/img/cover/p094-3.svg?c=3a5ba0&l=Dijital%20Detoks&s=Pelin%20Ak"
+    ],
+    "description": "Ekran süresini azaltmak ve dikkatini geri kazanmak için 30 günlük plan. Yazan: Pelin Ak.",
+    "features": [
+      "Yazar: Pelin Ak",
+      "Seslendiren: Deniz Özkan",
+      "Süre: 8 sa 14 dk",
+      "Tür: Kişisel gelişim",
+      "Spotify uygulamasında dinlenir"
+    ],
+    "variants": [],
+    "rating": 4.4,
+    "reviewCount": 355,
+    "stock": 999,
+    "tags": [
+      "yeni"
+    ],
+    "isDigital": true,
+    "popularity": 657,
+    "createdAt": "2026-11-06T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p095",
+    "slug": "eski-istanbul-hik-yeleri",
+    "title": "Eski İstanbul Hikâyeleri",
+    "brandId": "b-dinle-kitap",
+    "brandSlug": "dinle-kitap",
+    "brandName": "Dinle Kitap",
+    "categoryId": "c-sesli-kitap",
+    "categorySlug": "sesli-kitap",
+    "categoryName": "Sesli Kitap",
+    "price": 129.9,
+    "oldPrice": 169.9,
+    "images": [
+      "/img/book/p095-1.svg?c=a2792c&l=Eski%20%C4%B0stanbul%20Hik%C3%A2yeleri&s=Haluk%20Oral",
+      "/img/book-player/p095-2.svg?c=a2792c&l=Eski%20%C4%B0stanbul%20Hik%C3%A2yeleri&s=Haluk%20Oral",
+      "/img/cover/p095-3.svg?c=a2792c&l=Eski%20%C4%B0stanbul%20Hik%C3%A2yeleri&s=Haluk%20Oral"
+    ],
+    "description": "Tramvaylar, vapur iskeleleri ve mahalle kahvelerinden on iki öykü. Yazan: Haluk Oral.",
+    "features": [
+      "Yazar: Haluk Oral",
+      "Seslendiren: Berk Aydın",
+      "Süre: 5 sa 11 dk",
+      "Tür: Öykü",
+      "Spotify uygulamasında dinlenir"
+    ],
+    "variants": [],
+    "rating": 4.1,
+    "reviewCount": 330,
+    "stock": 999,
+    "tags": [
+      "yeni",
+      "indirim"
+    ],
+    "isDigital": true,
+    "popularity": 743,
+    "createdAt": "2026-11-23T09:00:00.000Z",
+    "campaignIds": [
+      "k-sesli-kitap-haftasi"
+    ]
+  },
+  {
+    "id": "p096",
+    "slug": "kod-yazan-kedi",
+    "title": "Kod Yazan Kedi",
+    "brandId": "b-dinle-kitap",
+    "brandSlug": "dinle-kitap",
+    "brandName": "Dinle Kitap",
+    "categoryId": "c-sesli-kitap",
+    "categorySlug": "sesli-kitap",
+    "categoryName": "Sesli Kitap",
+    "price": 299.9,
+    "oldPrice": null,
+    "images": [
+      "/img/book/p096-1.svg?c=6b4f9a&l=Kod%20Yazan%20Kedi&s=%C4%B0pek%20Ural",
+      "/img/book-player/p096-2.svg?c=6b4f9a&l=Kod%20Yazan%20Kedi&s=%C4%B0pek%20Ural",
+      "/img/cover/p096-3.svg?c=6b4f9a&l=Kod%20Yazan%20Kedi&s=%C4%B0pek%20Ural"
+    ],
+    "description": "Bilgisayar başında uyuyakalan bir kedinin kodlamayı keşfettiği eğlenceli hikâye. Yazan: İpek Ural.",
+    "features": [
+      "Yazar: İpek Ural",
+      "Seslendiren: Umut Kılıç",
+      "Süre: 8 sa 59 dk",
+      "Tür: Çocuk",
+      "Spotify uygulamasında dinlenir"
+    ],
+    "variants": [],
+    "rating": 4.1,
+    "reviewCount": 88,
+    "stock": 999,
+    "tags": [],
+    "isDigital": true,
+    "popularity": 709,
+    "createdAt": "2026-08-19T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p097",
+    "slug": "para-ve-psikoloji",
+    "title": "Para ve Psikoloji",
+    "brandId": "b-dinle-kitap",
+    "brandSlug": "dinle-kitap",
+    "brandName": "Dinle Kitap",
+    "categoryId": "c-sesli-kitap",
+    "categorySlug": "sesli-kitap",
+    "categoryName": "Sesli Kitap",
+    "price": 119.9,
+    "oldPrice": 159.9,
+    "images": [
+      "/img/book/p097-1.svg?c=9d2f5c&l=Para%20ve%20Psikoloji&s=Tolga%20Kurt",
+      "/img/book-player/p097-2.svg?c=9d2f5c&l=Para%20ve%20Psikoloji&s=Tolga%20Kurt",
+      "/img/cover/p097-3.svg?c=9d2f5c&l=Para%20ve%20Psikoloji&s=Tolga%20Kurt"
+    ],
+    "description": "Harcama alışkanlıklarımızın arkasındaki duygular ve daha bilinçli kararlar. Yazan: Tolga Kurt.",
+    "features": [
+      "Yazar: Tolga Kurt",
+      "Seslendiren: Ceren Toprak",
+      "Süre: 13 sa 44 dk",
+      "Tür: Ekonomi",
+      "Spotify uygulamasında dinlenir"
+    ],
+    "variants": [],
+    "rating": 4.5,
+    "reviewCount": 268,
+    "stock": 999,
+    "tags": [
+      "indirim"
+    ],
+    "isDigital": true,
+    "popularity": 159,
+    "createdAt": "2026-08-31T09:00:00.000Z",
+    "campaignIds": [
+      "k-sesli-kitap-haftasi"
+    ]
+  },
+  {
+    "id": "p098",
+    "slug": "mavi-defter",
+    "title": "Mavi Defter",
+    "brandId": "b-dinle-kitap",
+    "brandSlug": "dinle-kitap",
+    "brandName": "Dinle Kitap",
+    "categoryId": "c-sesli-kitap",
+    "categorySlug": "sesli-kitap",
+    "categoryName": "Sesli Kitap",
+    "price": 229.9,
+    "oldPrice": null,
+    "images": [
+      "/img/book/p098-1.svg?c=477d95&l=Mavi%20Defter&s=Sena%20Do%C4%9Fan",
+      "/img/book-player/p098-2.svg?c=477d95&l=Mavi%20Defter&s=Sena%20Do%C4%9Fan",
+      "/img/cover/p098-3.svg?c=477d95&l=Mavi%20Defter&s=Sena%20Do%C4%9Fan"
+    ],
+    "description": "Bir sahafta bulunan mavi bir defterin, iki farklı kuşağı birbirine bağlaması. Yazan: Sena Doğan.",
+    "features": [
+      "Yazar: Sena Doğan",
+      "Seslendiren: Umut Kılıç",
+      "Süre: 9 sa 15 dk",
+      "Tür: Roman",
+      "Spotify uygulamasında dinlenir"
+    ],
+    "variants": [],
+    "rating": 4.5,
+    "reviewCount": 127,
+    "stock": 999,
+    "tags": [],
+    "isDigital": true,
+    "popularity": 290,
+    "createdAt": "2026-08-17T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p099",
+    "slug": "daglarin-sesi",
+    "title": "Dağların Sesi",
+    "brandId": "b-dinle-kitap",
+    "brandSlug": "dinle-kitap",
+    "brandName": "Dinle Kitap",
+    "categoryId": "c-sesli-kitap",
+    "categorySlug": "sesli-kitap",
+    "categoryName": "Sesli Kitap",
+    "price": 179.9,
+    "oldPrice": 239.9,
+    "images": [
+      "/img/book/p099-1.svg?c=477d95&l=Da%C4%9Flar%C4%B1n%20Sesi&s=Emre%20Yaz%C4%B1c%C4%B1",
+      "/img/book-player/p099-2.svg?c=477d95&l=Da%C4%9Flar%C4%B1n%20Sesi&s=Emre%20Yaz%C4%B1c%C4%B1",
+      "/img/cover/p099-3.svg?c=477d95&l=Da%C4%9Flar%C4%B1n%20Sesi&s=Emre%20Yaz%C4%B1c%C4%B1"
+    ],
+    "description": "Kaçkarlardan Toroslara, dağ köylerinde geçen bir yılın notları. Yazan: Emre Yazıcı.",
+    "features": [
+      "Yazar: Emre Yazıcı",
+      "Seslendiren: Deniz Özkan",
+      "Süre: 11 sa 21 dk",
+      "Tür: Gezi",
+      "Spotify uygulamasında dinlenir"
+    ],
+    "variants": [],
+    "rating": 4.4,
+    "reviewCount": 453,
+    "stock": 999,
+    "tags": [
+      "indirim"
+    ],
+    "isDigital": true,
+    "popularity": 76,
+    "createdAt": "2026-06-03T09:00:00.000Z",
+    "campaignIds": [
+      "k-sesli-kitap-haftasi"
+    ]
+  },
+  {
+    "id": "p100",
+    "slug": "beynin-ritmi",
+    "title": "Beynin Ritmi",
+    "brandId": "b-dinle-kitap",
+    "brandSlug": "dinle-kitap",
+    "brandName": "Dinle Kitap",
+    "categoryId": "c-sesli-kitap",
+    "categorySlug": "sesli-kitap",
+    "categoryName": "Sesli Kitap",
+    "price": 279.9,
+    "oldPrice": null,
+    "images": [
+      "/img/book/p100-1.svg?c=2d6a4f&l=Beynin%20Ritmi&s=Ay%C5%9Fe%20Karaca",
+      "/img/book-player/p100-2.svg?c=2d6a4f&l=Beynin%20Ritmi&s=Ay%C5%9Fe%20Karaca",
+      "/img/cover/p100-3.svg?c=2d6a4f&l=Beynin%20Ritmi&s=Ay%C5%9Fe%20Karaca"
+    ],
+    "description": "Müzik dinlerken beynimizde neler oluyor? Nörobilimden sade bir anlatım. Yazan: Ayşe Karaca.",
+    "features": [
+      "Yazar: Ayşe Karaca",
+      "Seslendiren: Gökhan Ateş",
+      "Süre: 5 sa 22 dk",
+      "Tür: Popüler bilim",
+      "Spotify uygulamasında dinlenir"
+    ],
+    "variants": [],
+    "rating": 4.5,
+    "reviewCount": 179,
+    "stock": 999,
+    "tags": [
+      "cok-satan"
+    ],
+    "isDigital": true,
+    "popularity": 851,
+    "createdAt": "2026-08-05T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p101",
+    "slug": "spotify-hediye-karti-100",
+    "title": "Spotify Hediye Kartı 100 ₺",
+    "brandId": "b-spotify",
+    "brandSlug": "spotify",
+    "brandName": "Spotify",
+    "categoryId": "c-hediye-karti",
+    "categorySlug": "hediye-karti",
+    "categoryName": "Hediye Kartı",
+    "price": 100,
+    "oldPrice": null,
+    "images": [
+      "/img/gift/p101-1.svg?c=1ed760&l=100%20%E2%82%BA",
+      "/img/gift/p101-2.svg?c=1ed760&l=100%20%E2%82%BA",
+      "/img/gift/p101-3.svg?c=1ed760&l=100%20%E2%82%BA"
+    ],
+    "description": "100 ₺ değerinde dijital hediye kartı. Kod, sipariş sonrası e-posta adresine gönderilir; Premium üyelikte ve Mağaza alışverişlerinde kullanılabilir.",
+    "features": [
+      "Dijital kod (e-posta ile gönderilir)",
+      "Premium ve Mağaza’da geçerli",
+      "12 ay kullanım süresi"
+    ],
+    "variants": [],
+    "rating": 4.9,
+    "reviewCount": 123,
+    "stock": 999,
+    "tags": [],
+    "isDigital": true,
+    "popularity": 23,
+    "createdAt": "2026-02-06T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p102",
+    "slug": "spotify-hediye-karti-250",
+    "title": "Spotify Hediye Kartı 250 ₺",
+    "brandId": "b-spotify",
+    "brandSlug": "spotify",
+    "brandName": "Spotify",
+    "categoryId": "c-hediye-karti",
+    "categorySlug": "hediye-karti",
+    "categoryName": "Hediye Kartı",
+    "price": 250,
+    "oldPrice": null,
+    "images": [
+      "/img/gift/p102-1.svg?c=1ed760&l=250%20%E2%82%BA",
+      "/img/gift/p102-2.svg?c=1ed760&l=250%20%E2%82%BA",
+      "/img/gift/p102-3.svg?c=1ed760&l=250%20%E2%82%BA"
+    ],
+    "description": "250 ₺ değerinde dijital hediye kartı. Kod, sipariş sonrası e-posta adresine gönderilir; Premium üyelikte ve Mağaza alışverişlerinde kullanılabilir.",
+    "features": [
+      "Dijital kod (e-posta ile gönderilir)",
+      "Premium ve Mağaza’da geçerli",
+      "12 ay kullanım süresi"
+    ],
+    "variants": [],
+    "rating": 4.7,
+    "reviewCount": 329,
+    "stock": 999,
+    "tags": [],
+    "isDigital": true,
+    "popularity": 715,
+    "createdAt": "2026-07-04T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p103",
+    "slug": "spotify-hediye-karti-500",
+    "title": "Spotify Hediye Kartı 500 ₺",
+    "brandId": "b-spotify",
+    "brandSlug": "spotify",
+    "brandName": "Spotify",
+    "categoryId": "c-hediye-karti",
+    "categorySlug": "hediye-karti",
+    "categoryName": "Hediye Kartı",
+    "price": 500,
+    "oldPrice": null,
+    "images": [
+      "/img/gift/p103-1.svg?c=1ed760&l=500%20%E2%82%BA",
+      "/img/gift/p103-2.svg?c=1ed760&l=500%20%E2%82%BA",
+      "/img/gift/p103-3.svg?c=1ed760&l=500%20%E2%82%BA"
+    ],
+    "description": "500 ₺ değerinde dijital hediye kartı. Kod, sipariş sonrası e-posta adresine gönderilir; Premium üyelikte ve Mağaza alışverişlerinde kullanılabilir.",
+    "features": [
+      "Dijital kod (e-posta ile gönderilir)",
+      "Premium ve Mağaza’da geçerli",
+      "12 ay kullanım süresi"
+    ],
+    "variants": [],
+    "rating": 3.9,
+    "reviewCount": 307,
+    "stock": 999,
+    "tags": [],
+    "isDigital": true,
+    "popularity": 589,
+    "createdAt": "2026-06-07T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p104",
+    "slug": "spotify-hediye-karti-1000",
+    "title": "Spotify Hediye Kartı 1000 ₺",
+    "brandId": "b-spotify",
+    "brandSlug": "spotify",
+    "brandName": "Spotify",
+    "categoryId": "c-hediye-karti",
+    "categorySlug": "hediye-karti",
+    "categoryName": "Hediye Kartı",
+    "price": 1000,
+    "oldPrice": null,
+    "images": [
+      "/img/gift/p104-1.svg?c=1ed760&l=1000%20%E2%82%BA",
+      "/img/gift/p104-2.svg?c=1ed760&l=1000%20%E2%82%BA",
+      "/img/gift/p104-3.svg?c=1ed760&l=1000%20%E2%82%BA"
+    ],
+    "description": "1000 ₺ değerinde dijital hediye kartı. Kod, sipariş sonrası e-posta adresine gönderilir; Premium üyelikte ve Mağaza alışverişlerinde kullanılabilir.",
+    "features": [
+      "Dijital kod (e-posta ile gönderilir)",
+      "Premium ve Mağaza’da geçerli",
+      "12 ay kullanım süresi"
+    ],
+    "variants": [],
+    "rating": 4.4,
+    "reviewCount": 5,
+    "stock": 999,
+    "tags": [],
+    "isDigital": true,
+    "popularity": 736,
+    "createdAt": "2026-09-14T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p105",
+    "slug": "premium-bireysel-1-ay",
+    "title": "Premium Bireysel (1 ay)",
+    "brandId": "b-spotify",
+    "brandSlug": "spotify",
+    "brandName": "Spotify",
+    "categoryId": "c-premium",
+    "categorySlug": "premium",
+    "categoryName": "Premium Planları",
+    "price": 115,
+    "oldPrice": null,
+    "images": [
+      "/img/premium/p105-1.svg?c=ffd2d7&l=Premium%20Bireysel"
+    ],
+    "description": "Premium Bireysel aboneliğinin 1 aylık ücreti. Kendin için reklamsız müzik. Satın alma sonrası hesabına tanımlanır.",
+    "features": [
+      "1 Premium hesap",
+      "Reklamsız müzik dinleme",
+      "Şarkıları indirip çevrimdışı dinle",
+      "Şarkıları istediğin sırayla çal",
+      "Yüksek ses kalitesi",
+      "İstediğin zaman iptal et"
+    ],
+    "variants": [],
+    "rating": 4.1,
+    "reviewCount": 166,
+    "stock": 999,
+    "tags": [],
+    "isDigital": true,
+    "popularity": 294,
+    "createdAt": "2026-09-09T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p106",
+    "slug": "premium-duo-1-ay",
+    "title": "Premium Duo (1 ay)",
+    "brandId": "b-spotify",
+    "brandSlug": "spotify",
+    "brandName": "Spotify",
+    "categoryId": "c-premium",
+    "categorySlug": "premium",
+    "categoryName": "Premium Planları",
+    "price": 159,
+    "oldPrice": null,
+    "images": [
+      "/img/premium/p106-1.svg?c=ffc862&l=Premium%20Duo"
+    ],
+    "description": "Premium Duo aboneliğinin 1 aylık ücreti. Aynı evde yaşayan iki kişi için. Satın alma sonrası hesabına tanımlanır.",
+    "features": [
+      "2 Premium hesap",
+      "Reklamsız müzik dinleme",
+      "Şarkıları indirip çevrimdışı dinle",
+      "İkinize özel ortak çalma listesi",
+      "İstediğin zaman iptal et"
+    ],
+    "variants": [],
+    "rating": 4.8,
+    "reviewCount": 424,
+    "stock": 999,
+    "tags": [],
+    "isDigital": true,
+    "popularity": 514,
+    "createdAt": "2026-08-28T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p107",
+    "slug": "premium-aile-1-ay",
+    "title": "Premium Aile (1 ay)",
+    "brandId": "b-spotify",
+    "brandSlug": "spotify",
+    "brandName": "Spotify",
+    "categoryId": "c-premium",
+    "categorySlug": "premium",
+    "categoryName": "Premium Planları",
+    "price": 199,
+    "oldPrice": null,
+    "images": [
+      "/img/premium/p107-1.svg?c=a5bbd1&l=Premium%20Aile"
+    ],
+    "description": "Premium Aile aboneliğinin 1 aylık ücreti. Aynı evde yaşayan en fazla 6 kişi için. Satın alma sonrası hesabına tanımlanır.",
+    "features": [
+      "En fazla 6 Premium hesap",
+      "Müstehcen içerikleri engelleme",
+      "Aile üyelerine özel ortak çalma listesi",
+      "Çocuklar için ayrı uygulama",
+      "İstediğin zaman iptal et"
+    ],
+    "variants": [],
+    "rating": 4.6,
+    "reviewCount": 204,
+    "stock": 999,
+    "tags": [],
+    "isDigital": true,
+    "popularity": 314,
+    "createdAt": "2026-10-12T09:00:00.000Z",
+    "campaignIds": []
+  },
+  {
+    "id": "p108",
+    "slug": "premium-ogrenci-1-ay",
+    "title": "Premium Öğrenci (1 ay)",
+    "brandId": "b-spotify",
+    "brandSlug": "spotify",
+    "brandName": "Spotify",
+    "categoryId": "c-premium",
+    "categorySlug": "premium",
+    "categoryName": "Premium Planları",
+    "price": 60,
+    "oldPrice": null,
+    "images": [
+      "/img/premium/p108-1.svg?c=c4b1d4&l=Premium%20%C3%96%C4%9Frenci"
+    ],
+    "description": "Premium Öğrenci aboneliğinin 1 aylık ücreti. Üniversite öğrencilerine özel indirim. Satın alma sonrası hesabına tanımlanır.",
+    "features": [
+      "1 doğrulanmış Premium hesap",
+      "Akredite üniversite öğrencilerine özel fiyat",
+      "Reklamsız müzik dinleme",
+      "Şarkıları indirip çevrimdışı dinle",
+      "İstediğin zaman iptal et"
+    ],
+    "variants": [],
+    "rating": 4.3,
+    "reviewCount": 54,
+    "stock": 999,
+    "tags": [],
+    "isDigital": true,
+    "popularity": 940,
+    "createdAt": "2026-03-20T09:00:00.000Z",
+    "campaignIds": []
+  }
+]
