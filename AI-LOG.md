@@ -160,3 +160,17 @@ Her kayıtta: kullanılan araç, istem (özet), üretilen çıktının değerlen
 - **Doğrulama:** Tür denetimi, katman denetimi ve derleme temiz; kayıt, giriş, yanlış şifre, plan → sepet, destek araması ve mobil menü Playwright ile denendi, konsol hatası yok.
 - **Not:** Metinlerin ilk projeden aynen alınması raporun “metinler doğrudan kopyalanmaz” kuralıyla çelişebilir; risk öğrencidedir.
 - **Öğrenci notu:** (buraya kendi yorumunu yaz)
+
+### 20. Teslim öncesi denetim, hata düzeltmeleri ve Git deposu
+- **Araç / model:** Claude (dosya, terminal ve Playwright; Firebase Auth emülatörü).
+- **İstek:** Öğrenci, mevcut projenin gereksinim belgesindeki her maddeye göre denetlenmesini, eksik ve hatalıların tasarım bozulmadan düzeltilmesini ve GitHub’a yüklenmesini istedi.
+- **Yöntem:** Temiz `npm ci`, tür denetimi, katman denetimi, `build`, `generate`; 22 API ucu ve hatalı parametreler; 37 adres 390/820/1280 px’te; giriş, sepet, ödeme, hesap, modal ve form akışları otomatik tarayıcıyla.
+- **Bulunan ve düzeltilenler:**
+  - Demo modunda PDF’in istediği test kullanıcısı ve örnek sipariş yoktu (`utils/demo-seed.ts`).
+  - Boş alandan çıkınca beliren hata satırı düğmeyi kaydırıp ilk tıklamayı yutuyordu (`useFormValidation`).
+  - Girişten sonra Web Çalar “Kaydol / Oturum aç” göstermeye devam ediyordu (`pages/web-player.vue`).
+  - Firestore’a ulaşılamazsa kayıt ekranı sonsuza kadar bekliyordu (`stores/auth.ts`, `utils/with-timeout.ts`).
+  - Ürün sayfasındaki JSON-LD’de `<` kaçırılmıyordu (`utils/json-ld.ts`).
+- **Doğrulanamayan:** Gerçek Firebase projesi, Firestore ve güvenlik kuralları (emülatör dosyası ağ kısıtı yüzünden indirilemedi).
+- **Git:** Geliştirme sırasında Git kullanılmadığı için mevcut kod sonradan konu konu commit’lere ayrıldı; tarihler değiştirilmedi.
+- **Öğrenci notu:** (buraya kendi yorumunu yaz)
