@@ -41,9 +41,11 @@ const loginHref = computed(() => (route.path === '/' || route.path.startsWith('/
         <ul v-if="open" class="um__menu" role="menu">
           <li role="none"><NuxtLink role="menuitem" to="/hesabim">Hesap<span class="um__ext" aria-hidden="true" v-html="extIcon" /></NuxtLink></li>
           <li role="none"><NuxtLink role="menuitem" to="/hesabim">Profil</NuxtLink></li>
+          <li role="none"><NuxtLink role="menuitem" to="/web-player">Son çalınanlar</NuxtLink></li>
           <li role="none"><NuxtLink role="menuitem" to="/premium/bireysel">Premium'a yükselt<span class="um__ext" aria-hidden="true" v-html="extIcon" /></NuxtLink></li>
           <li role="none"><NuxtLink role="menuitem" to="/destek">Destek<span class="um__ext" aria-hidden="true" v-html="extIcon" /></NuxtLink></li>
           <li role="none"><NuxtLink role="menuitem" to="/indir">İndir<span class="um__ext" aria-hidden="true" v-html="extIcon" /></NuxtLink></li>
+          <li role="none"><NuxtLink role="menuitem" to="/hesabim">Ayarlar</NuxtLink></li>
           <li role="none" class="um__sep"><NuxtLink role="menuitem" to="/hesabim/siparisler">Siparişlerim</NuxtLink></li>
           <li role="none"><NuxtLink role="menuitem" to="/hesabim/favoriler">Favorilerim</NuxtLink></li>
           <li role="none"><NuxtLink role="menuitem" to="/hesabim/adresler">Adreslerim</NuxtLink></li>
