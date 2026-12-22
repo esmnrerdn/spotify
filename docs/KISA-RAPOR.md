@@ -1,6 +1,6 @@
 # Spotify Mağaza — Kısa proje raporu
 
-Web Programlama dönem projesi · [Ad Soyad] · [Öğrenci no] · 22 Aralık 2026
+Web Programlama dönem projesi · Esmanur Erden · 230101047 · 22 Aralık 2026
 
 ## Proje özeti
 
@@ -41,4 +41,4 @@ Benim rolüm hedefleri ve kararları belirlemek, siteyi tarayıcıda gezip farkl
 
 Proje temiz bir `npm install` sonrası anahtarsız çalışıyor; tip denetimi, `build` ve `generate` hatasız tamamlanıyor. Mağaza dışındaki sayfaların metinleri ve görünümü orijinal siteyle aynı.
 
-[Bu paragrafı kendi cümlelerinle yaz: projeden ne öğrendin, yapay zekâyı bir dahaki sefere nasıl kullanırdın? 3–4 cümle.]
+Bu projeden, yapay zekâyı etkili kullanarak bir projenin büyük kısmını çok kısa sürede yapabileceğimi öğrendim. Ajanın işini kontrol etmek benim görevimdi: kopyaladığım siteyle farklı olan yerleri ve gereksinimleri karşılamayan noktaları ekran görüntüleriyle gösterip düzelttirdim. Bir dahaki sefere istemlerimi daha sade tutar ve yapay zekâyı yine bir ajan gibi kullanırdım.
