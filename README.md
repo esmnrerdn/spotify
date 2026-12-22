@@ -215,7 +215,15 @@ Tüm yanıtlar `{ success: true, data }` ya da `{ success: false, error: { code,
 - Web çalar (`/app`, `/playlist/[id]`) gerçek ses çalmaz; çalma süresi zamanlayıcıyla benzetilir, beğenilen şarkılar `localStorage`’da tutulur.
 - Web çalar sayfalarının telefon görünümü ilk projeden farklıdır: ilk projede dar ekranda içerik sıkıştığı için kenar çubuğu mobilde gizlendi.
 - Destek sayfasındaki “Soru sor veya istek yap” kutusu yapay zekâ değildir; makale başlıklarında kelime araması yapar (yazısı orijinal siteyle aynı kalsın diye “Yapay zeka destekli” notu korundu).
-- Birim testleri (Vitest), çoklu dil (i18n) ve canlı yayın (deploy) eklenmedi (bonus maddeler). ESLint projeye bağımlılık olarak eklenmedi.
+- Çoklu dil (i18n) ve canlı yayın (deploy) eklenmedi (bonus maddeler). ESLint projeye bağımlılık olarak eklenmedi.
+
+## Bonus: birim testleri (Vitest)
+
+```bash
+npm test        # vitest run — 5 dosya, 38 test
+```
+
+Testler `tests/` klasöründedir ve `utils/` altındaki saf fonksiyonları Nuxt’ı çalıştırmadan dener: fiyat ve tarih biçimlendirme, form doğrulama kuralları (e-posta, şifre, telefon, posta kodu, kart numarası/Luhn, son kullanma tarihi), kargo ve kupon hesapları, ürün listeleme filtrelerinin URL ↔ API dönüşümü, destek makalesi adresleri, JSON-LD kaçışı ve zaman aşımı. Testler yazılırken bir hata bulundu ve düzeltildi: küçük harfle yazılan kupon kodu (`muzik10`) Türkçe büyük harf çevirisi yüzünden `MUZİK10` oluyor ve kabul edilmiyordu.
 
 ## Bonus: karanlık / açık tema
 

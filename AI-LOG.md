@@ -104,6 +104,13 @@ Her kayıtta: kullanılan araç, istem (özet), üretilen çıktının değerlen
 - **Doğrulama:** Tür denetimi, katman denetimi, `build`, `generate`; demo hesabıyla arama, liste oluşturma, menü ve tema geçişi masaüstü ve mobilde otomatik tarayıcıyla denendi, hidrasyon uyarısı görülmedi.
 - **Bilerek yapılmayan:** Canlı yayın (deploy). Spotify’ın görünümünü, giriş ve ödeme ekranlarını birebir taşıyan bir sitenin herkese açık yayımlanması gerçek siteyle karıştırılabileceği için ajan bunu yapmadı.
 
+### 23. Vitest birim testleri (bonus)
+- **Araç / model:** Claude (dosya, terminal).
+- **İstek:** Öğrenci bonus olarak Vitest birim testlerinin eklenmesini istedi.
+- **Yapılan:** `vitest` geliştirme bağımlılığı olarak eklendi (`npm test`). `tests/` altında 5 dosya, 38 test: biçimlendirme, form doğrulama, kargo/kupon, listeleme filtreleri, destek adresleri, JSON-LD ve zaman aşımı. Nuxt’ın otomatik içe aktardığı `formatPrice` için `tests/setup.ts` yazıldı.
+- **Testin bulduğu hata:** `findCoupon(' muzik10 ')` boş dönüyordu; `toLocaleUpperCase('tr')` “i” harfini “İ” yaptığı için `MUZİK10` oluşuyor ve `MUZIK10` ile eşleşmiyordu. `utils/commerce.ts` içinde İ → I çevrilerek düzeltildi.
+- **Doğrulama:** 38 testin tamamı geçti; tür denetimi ve katman denetimi temiz.
+
 ---
 
 ## Yapay zekânın yetersiz kaldığı noktalar (kısa rapor için)

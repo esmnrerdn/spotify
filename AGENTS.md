@@ -79,6 +79,7 @@ Bağımlılık yönü yalnızca yukarı doğrudur: atom → molecule → organis
 ```bash
 npm run typecheck      # 0 hata olmalı
 npm run check:layers   # katman kuralları
+npm test               # Vitest birim testleri (tests/)
 npm run build          # hatasız derlenmeli
 npm run generate       # hatasız tamamlanmalı
 ```
