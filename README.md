@@ -2,7 +2,7 @@
 
 Web Programlama dersi dönem projesi. **Nuxt 3 · Vue 3 · TypeScript (strict) · Pinia · Express · Firebase · Atomic Design**
 
-> Bu proje yalnızca eğitim amaçlıdır; yayımlanmaz ve ticari olarak kullanılmaz. Ödeme adımları simülasyondur, hiçbir karttan ücret alınmaz.
+> Bu proje bir öğrenci ödevidir ve yalnızca eğitim amaçlıdır; Spotify ile bağlantılı veya Spotify tarafından onaylı değildir. Spotify adı, logosu, görselleri ve metinleri sahiplerine aittir. Ticari olarak kullanılmaz. Ödeme adımları simülasyondur, hiçbir karttan ücret alınmaz.
 
 ## Hedef site ve seçim gerekçesi
 
