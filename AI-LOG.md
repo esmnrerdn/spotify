@@ -21,7 +21,7 @@ Her kayıtta: kullanılan araç, istem (özet), üretilen çıktının değerlen
 
 ### 2. Gereksinim belgesinin analizi ve “Pinia ile Firebase çakışıyor mu?” sorusu
 - **Araç:** Claude
-- **İstem:** Gereksinim PDF’i ve sınıf grubundan gelen soru: “Sepet/favori/auth’ta Firebase ile Pinia, katalogda Pinia ile Express çakışıyor; hangisini seçelim?”
+- **İstem:** Gereksinim PDF’i ve bir mimari soru: “Sepet/favori/auth’ta Firebase ile Pinia, katalogda Pinia ile Express çakışıyor; hangisini seçelim?”
 - **Çıktı:** Çakışma olmadığı açıklandı: Firebase ve Express verinin **kaynağı**, Pinia ise uygulama içindeki **anlık durum**. Ayrıca mevcut sitenin gereksinimlerle karşılaştırma tablosu çıkarıldı.
 - **Değerlendirme:** Mimari, bu ayrıma göre kuruldu: bileşen → store → `$repo` (Firestore) / `useApi` (Express).
 
@@ -107,7 +107,7 @@ Her kayıtta: kullanılan araç, istem (özet), üretilen çıktının değerlen
 
 ### 15. Hoca netleştirmesi sonrası görsellerin eklenmesi
 - **Araç / model:** Claude (dosya ve tarayıcı araçlarıyla).
-- **Bağlam:** Hoca 21 Aralık’ta grupta, gereksinim raporundaki “ana siteden resim almayın” maddesinin kastedilen anlamı olmadığını, web sitesindeki resimlerin veya benzerlerinin kullanılması gerektiğini yazdı.
+- **Bağlam:** Hoca 21 Aralık’ta gereksinim raporundaki “ana siteden resim almayın” maddesinin kastedilen anlamı olmadığını, web sitesindeki resimlerin veya benzerlerinin kullanılması gerektiğini yazdı.
 - **İstek:** Öğrenci, ilk projedeki (spotify-vue) görsellerin yeni siteye eklenmesini istedi.
 - **Yapılan:** 22 tanıtım görseli `public/site/` altına kopyalandı; ana sayfa (telefon görseli, cihaz şeridi, ücretsiz bandı), plan sayfaları, indirme sayfası (mağaza rozetleri), hakkımızda ve logo bileşeni güncellendi. İlk projedeki gerçek sanatçı fotoğrafları ve albüm kapakları, kurgusal sanatçılarla çelişeceği için eklenmedi.
 
