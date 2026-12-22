@@ -158,9 +158,52 @@ const legal: FootLink[] = [
 ]
 
 const initials = (s: string): string => s.split(/[ ,(]+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join('').toUpperCase()
+// Arama: yazdıkça bu sayfadaki şarkı, sanatçı, albüm ve radyolarda süzer (Türkçe harf duyarlı)
+const q = computed(() => query.value.trim().toLocaleLowerCase('tr'))
+const has = (...xs: (string | undefined)[]): boolean => xs.some((x) => (x ?? '').toLocaleLowerCase('tr').includes(q.value))
+const foundSongs = computed(() => (q.value ? songs.filter((s) => has(s.title, s.artist)) : []))
+const foundArtists = computed(() => (q.value ? artists.filter((a) => has(a.name)) : []))
+const foundAlbums = computed(() => (q.value ? albums.filter((a) => has(a.title, a.artist)) : []))
+const foundRadios = computed(() => (q.value ? radios.filter((r) => has(r.name, r.with)) : []))
+const nothingFound = computed(() => !foundSongs.value.length && !foundArtists.value.length && !foundAlbums.value.length && !foundRadios.value.length)
 function search() {
-  void navigateTo({ path: '/search', query: query.value ? { q: query.value } : {} })
+  searchInput.value?.blur()
 }
+
+// Çalma listeleri: giriş yapan kullanıcı için tarayıcıda (localStorage) tutulur; misafir girişe yönlendirilir
+interface MyPlaylist {
+  id: string
+  name: string
+}
+const myLists = ref<MyPlaylist[]>([])
+const listKey = (): string => `wp-playlists:${auth.user?.uid ?? ''}`
+function loadLists() {
+  if (!import.meta.client || !auth.user) {
+    myLists.value = []
+    return
+  }
+  try {
+    const raw = localStorage.getItem(listKey())
+    const parsed: unknown = raw ? JSON.parse(raw) : []
+    myLists.value = Array.isArray(parsed) ? (parsed as MyPlaylist[]) : []
+  } catch {
+    myLists.value = []
+  }
+}
+function createPlaylist() {
+  if (!auth.user) {
+    void navigateTo({ path: '/giris', query: { yonlendir: '/web-player' } })
+    return
+  }
+  myLists.value = [...myLists.value, { id: String(Date.now()), name: `Çalma Listem #${myLists.value.length + 1}` }]
+  try {
+    localStorage.setItem(listKey(), JSON.stringify(myLists.value))
+  } catch {
+    // depolama kapalıysa liste yalnızca bu oturumda kalır
+  }
+}
+onMounted(loadLists)
+watch(() => auth.user?.uid, loadLists)
 function focusSearch() {
   searchInput.value?.focus()
 }
@@ -216,13 +259,19 @@ function scrollRow(e: Event, dir: number) {
       <aside class="lib panel">
         <div class="lib-head">
           <h2>Kitaplığın</h2>
-          <NuxtLink to="/giris" class="create" title="Çalma listesi veya klasör oluştur"><svg viewBox="0 0 16 16"><path d="M15.25 8a.75.75 0 0 1-.75.75H8.75v5.75a.75.75 0 0 1-1.5 0V8.75H1.5a.75.75 0 0 1 0-1.5h5.75V1.5a.75.75 0 0 1 1.5 0v5.75h5.75a.75.75 0 0 1 .75.75z"/></svg>Oluştur</NuxtLink>
+          <button type="button" class="create" title="Çalma listesi veya klasör oluştur" @click="createPlaylist"><svg viewBox="0 0 16 16"><path d="M15.25 8a.75.75 0 0 1-.75.75H8.75v5.75a.75.75 0 0 1-1.5 0V8.75H1.5a.75.75 0 0 1 0-1.5h5.75V1.5a.75.75 0 0 1 1.5 0v5.75h5.75a.75.75 0 0 1 .75.75z"/></svg>Oluştur</button>
         </div>
         <div class="lib-scroll">
-          <section class="promo">
+          <ul v-if="myLists.length" class="mylists">
+            <li v-for="l in myLists" :key="l.id">
+              <span class="ml-art"><svg viewBox="0 0 24 24"><path d="M6 3h15v15.167a3.5 3.5 0 1 1-3.5-3.5H19V5H8v13.167a3.5 3.5 0 1 1-3.5-3.5H6V3zm0 13.667H4.5a1.5 1.5 0 1 0 1.5 1.5v-1.5zm13 0h-1.5a1.5 1.5 0 1 0 1.5 1.5v-1.5z"/></svg></span>
+              <span class="ml-text"><span class="ml-name">{{ l.name }}</span><span class="ml-sub">Çalma listesi • {{ auth.user?.displayName }}</span></span>
+            </li>
+          </ul>
+          <section v-else class="promo">
             <h3>İlk çalma listeni oluştur</h3>
             <p>Çok kolay. Sana yardımcı olacağız</p>
-            <NuxtLink to="/giris" class="pill">Çalma listesi oluştur</NuxtLink>
+            <button type="button" class="pill" @click="createPlaylist">Çalma listesi oluştur</button>
           </section>
           <section class="promo">
             <h3>Takip etmek isteyeceğin podcast'ler bulalım</h3>
@@ -243,6 +292,50 @@ function scrollRow(e: Event, dir: number) {
       </aside>
 
       <main class="feed panel">
+        <template v-if="q">
+          <p v-if="nothingFound" class="noresult">“{{ query.trim() }}” için sonuç bulunamadı.<br /><span>Yazımı kontrol et veya başka bir arama yap.</span></p>
+          <section v-if="foundSongs.length" class="shelf">
+            <div class="shelf-head"><h2>Şarkılar</h2></div>
+            <div class="grid">
+              <div v-for="s in foundSongs" :key="s.title" class="card">
+                <div class="art" :style="{ background: s.bg }"><img v-if="s.img" class="cover" :src="s.img" alt="" loading="lazy" /><span v-else class="ini">{{ initials(s.title ?? "") }}</span></div>
+                <div class="title">{{ s.title }}</div>
+                <div class="sub"><span v-if="s.explicit" class="e">E</span>{{ s.artist }}</div>
+              </div>
+            </div>
+          </section>
+          <section v-if="foundArtists.length" class="shelf">
+            <div class="shelf-head"><h2>Sanatçılar</h2></div>
+            <div class="grid">
+              <div v-for="a in foundArtists" :key="a.name" class="card">
+                <div class="art round" :style="{ background: a.bg }"><img v-if="a.img" class="cover" :src="a.img" alt="" loading="lazy" /><span v-else class="ini">{{ initials(a.name ?? "") }}</span></div>
+                <div class="title">{{ a.name }}</div>
+                <div class="sub">Sanatçı</div>
+              </div>
+            </div>
+          </section>
+          <section v-if="foundAlbums.length" class="shelf">
+            <div class="shelf-head"><h2>Albümler</h2></div>
+            <div class="grid">
+              <div v-for="al in foundAlbums" :key="al.title" class="card">
+                <div class="art" :style="{ background: al.bg }"><img v-if="al.img" class="cover" :src="al.img" alt="" loading="lazy" /><span v-else class="ini">{{ initials(al.title ?? "") }}</span></div>
+                <div class="title">{{ al.title }}</div>
+                <div class="sub">{{ al.artist }}</div>
+              </div>
+            </div>
+          </section>
+          <section v-if="foundRadios.length" class="shelf">
+            <div class="shelf-head"><h2>Radyo</h2></div>
+            <div class="grid">
+              <div v-for="r in foundRadios" :key="r.name" class="card">
+                <div class="art" :style="{ background: r.c }"><img v-if="r.img" class="cover" :src="r.img" alt="" loading="lazy" /><span v-else class="ini">{{ initials(r.name) }}</span></div>
+                <div class="title">{{ r.name }} Radyo</div>
+                <div class="sub">{{ r.with }}</div>
+              </div>
+            </div>
+          </section>
+        </template>
+        <template v-else>
         <section class="shelf">
           <div class="shelf-head">
             <h2><NuxtLink to="/search">Popüler şarkılar</NuxtLink></h2>
@@ -319,6 +412,7 @@ function scrollRow(e: Event, dir: number) {
             </div>
           </div></div>
         </section>
+        </template>
         <footer class="ffoot">
           <div class="ff-top">
             <div class="ff-cols">
@@ -415,6 +509,18 @@ svg { fill: currentColor; }
 .promo p { font-size: 14px; margin: 8px 0 20px; color: #fff; line-height: 1.45; }
 .pill { display: inline-block; background: #fff; color: #000; font-weight: 700; font-size: 14px; padding: 8px 16px; border-radius: 500px; transition: transform .15s, background .15s; }
 .pill:hover { transform: scale(1.04); background: #f0f0f0; }
+button.pill, button.create { border: 0; font-family: inherit; cursor: pointer; }
+.mylists { list-style: none; margin: 0; padding: 0; }
+.mylists li { display: flex; align-items: center; gap: 12px; padding: 8px; border-radius: 6px; cursor: pointer; }
+.mylists li:hover { background: #1f1f1f; }
+.ml-art { width: 48px; height: 48px; flex-shrink: 0; border-radius: 4px; background: #282828; display: grid; place-items: center; }
+.ml-art svg { width: 24px; height: 24px; fill: #b3b3b3; }
+.ml-text { display: flex; flex-direction: column; min-width: 0; }
+.ml-name { font-size: 16px; color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ml-sub { font-size: 14px; color: #b3b3b3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); }
+.noresult { text-align: center; font-size: 24px; font-weight: 700; margin: 80px 16px; }
+.noresult span { display: inline-block; margin-top: 8px; font-size: 16px; font-weight: 400; color: #b3b3b3; }
 .legal { padding: 24px 24px 32px; }
 .legal-links { display: flex; flex-wrap: wrap; gap: 8px 16px; }
 .legal-links a, .cookies { font-size: 11px; color: #b3b3b3; }
