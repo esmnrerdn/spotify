@@ -48,8 +48,8 @@ const toggle = (i: number) => { open.value[i] = !open.value[i] }
 </script>
 
 <template>
-  <!-- Premium Aile sayfası. Duo sayfasıyla aynı bileşenler; vurgu rengi lila. -->
   <div class="legacy landing family">
+    <!-- Premium Aile sayfası. Duo sayfasıyla aynı bileşenler; vurgu rengi lila. -->
 
     <!-- 1. Hero -->
     <section class="lilac hero">
