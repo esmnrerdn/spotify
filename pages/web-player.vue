@@ -31,6 +31,7 @@ const artSezen = '/site/wp/art-sezen.jpg'
 const artDedubluman = '/site/wp/art-dedubluman.jpg'
 const artMabel = '/site/wp/art-mabel.jpg'
 const artGulsen = '/site/wp/art-gulsen.jpg'
+const auth = useAuthStore()
 const query = ref('')
 const searchInput = ref<HTMLInputElement | null>(null)
 
@@ -201,8 +202,12 @@ function scrollRow(e: Event, dir: number) {
           <svg viewBox="0 0 16 16"><path d="M4.995 8.745a.75.75 0 0 1 1.06 0L7.25 9.939V4a.75.75 0 0 1 1.5 0v5.94l1.195-1.195a.75.75 0 1 1 1.06 1.06L8 12.811l-.528-.528a.945.945 0 0 1-.005-.005L4.995 9.805a.75.75 0 0 1 0-1.06z"/><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13z"/></svg>
           Uygulamayı Yükle
         </NuxtLink>
-        <NuxtLink to="/kayit" class="signup">Kaydol</NuxtLink>
-        <NuxtLink to="/giris" class="login">Oturum aç</NuxtLink>
+        <!-- Giriş yapıldıysa hesap menüsü, yapılmadıysa Kaydol / Oturum aç -->
+        <OrganismsUserMenu v-if="auth.user" />
+        <template v-else>
+          <NuxtLink to="/kayit" class="signup">Kaydol</NuxtLink>
+          <NuxtLink to="/giris" class="login">Oturum aç</NuxtLink>
+        </template>
       </nav>
     </header>
 
@@ -345,7 +350,7 @@ function scrollRow(e: Event, dir: number) {
     </div>
 
     <!-- Alt önizleme bandı -->
-    <NuxtLink to="/kayit" class="banner">
+    <NuxtLink v-if="!auth.user" to="/kayit" class="banner">
       <div>
         <div class="b-title">Spotify Önizlemesi</div>
         <div class="b-text">Şarkı ve podcast'lere sınırsız erişim ve aralarda çıkan reklamlar için kaydol. Kredi kartına gerek yok.</div>
