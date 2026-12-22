@@ -22,7 +22,10 @@ export function useFormValidation<T extends Record<string, FieldValue>>(initial:
     return message === null
   }
 
+  // Hiç doldurulmamış bir alandan çıkınca hata gösterilmez (gönderince gösterilir).
+  // Aksi hâlde beliren hata satırı düğmeyi aşağı iter ve ilk tıklama boşa gider.
   function touch(name: keyof T) {
+    if (values[name] === '' && !errors[name]) return
     touched.add(name)
     validateField(name)
   }
