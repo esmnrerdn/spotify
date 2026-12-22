@@ -21,6 +21,8 @@ onBeforeUnmount(() => {
   document.removeEventListener('keydown', onKey)
 })
 watch(() => route.fullPath, () => (open.value = false))
+// Spotify menüsündeki dışa açılan bağlantı simgesi (sabit SVG)
+const extIcon = '<svg viewBox="0 0 16 16" width="16" height="16" fill="currentColor"><path d="M1 2.75A.75.75 0 0 1 1.75 2H7v1.5H2.5v11h10.219V9h1.5v6.25a.75.75 0 0 1-.75.75H1.75a.75.75 0 0 1-.75-.75V2.75z"/><path d="M15 1v4.993a.75.75 0 1 1-1.5 0V3.56L8.78 8.28a.75.75 0 0 1-1.06-1.06l4.72-4.72h-2.433a.75.75 0 0 1 0-1.5H15z"/></svg>'
 const loginHref = computed(() => (route.path === '/' || route.path.startsWith('/giris') ? '/giris' : `/giris?yonlendir=${encodeURIComponent(route.fullPath)}`))
 </script>
 
@@ -37,12 +39,12 @@ const loginHref = computed(() => (route.path === '/' || route.path.startsWith('/
       </button>
       <Transition name="fade">
         <ul v-if="open" class="um__menu" role="menu">
-          <li class="um__who">
-            <strong>{{ auth.user.displayName }}</strong>
-            <span>{{ auth.user.email }}</span>
-          </li>
-          <li role="none"><NuxtLink role="menuitem" to="/hesabim">Hesabım</NuxtLink></li>
-          <li role="none"><NuxtLink role="menuitem" to="/hesabim/siparisler">Siparişlerim</NuxtLink></li>
+          <li role="none"><NuxtLink role="menuitem" to="/hesabim">Hesap<span class="um__ext" aria-hidden="true" v-html="extIcon" /></NuxtLink></li>
+          <li role="none"><NuxtLink role="menuitem" to="/hesabim">Profil</NuxtLink></li>
+          <li role="none"><NuxtLink role="menuitem" to="/premium/bireysel">Premium'a yükselt<span class="um__ext" aria-hidden="true" v-html="extIcon" /></NuxtLink></li>
+          <li role="none"><NuxtLink role="menuitem" to="/destek">Destek<span class="um__ext" aria-hidden="true" v-html="extIcon" /></NuxtLink></li>
+          <li role="none"><NuxtLink role="menuitem" to="/indir">İndir<span class="um__ext" aria-hidden="true" v-html="extIcon" /></NuxtLink></li>
+          <li role="none" class="um__sep"><NuxtLink role="menuitem" to="/hesabim/siparisler">Siparişlerim</NuxtLink></li>
           <li role="none"><NuxtLink role="menuitem" to="/hesabim/favoriler">Favorilerim</NuxtLink></li>
           <li role="none"><NuxtLink role="menuitem" to="/hesabim/adresler">Adreslerim</NuxtLink></li>
           <li role="none" class="um__sep"><button type="button" role="menuitem" @click="logout">Oturumu kapat</button></li>
@@ -95,7 +97,10 @@ const loginHref = computed(() => (route.path === '/' || route.path.startsWith('/
 }
 .um__menu a,
 .um__menu button {
-  display: block;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
   width: 100%;
   text-align: left;
   padding: 12px 12px;
@@ -120,6 +125,10 @@ const loginHref = computed(() => (route.path === '/' || route.path.startsWith('/
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+}
+.um__ext {
+  display: inline-flex;
+  color: #fff;
 }
 .um__sep {
   border-top: 1px solid #3e3e3e;
