@@ -1,0 +1,28 @@
+# Nuxt
+.nuxt
+.output
+.data
+.nitro
+.cache
+dist
+
+# Bağımlılıklar
+node_modules
+
+# Loglar
+logs
+*.log
+
+# Gizli ayarlar — repoya konmaz (.env.example konur)
+.env
+.env.*
+!.env.example
+
+# Sistem
+.DS_Store
+.idea
+.vscode/*
+!.vscode/extensions.json
+
+.nuxt_eski*
+_to_delete/
