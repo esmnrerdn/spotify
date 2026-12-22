@@ -56,7 +56,7 @@ onBeforeUnmount(() => {
   display: flex;
   flex-direction: column;
   background: var(--bg-base);
-  color: #fff;
+  color: var(--text);
   box-shadow: var(--shadow-lg);
 }
 .drawer__head {
@@ -77,7 +77,7 @@ onBeforeUnmount(() => {
   color: var(--text-sub);
 }
 .drawer__close:hover {
-  color: #fff;
+  color: var(--text);
   background: var(--bg-highlight);
 }
 .drawer__body {

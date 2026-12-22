@@ -58,9 +58,14 @@ onBeforeUnmount(() => clearInterval(timer))
 <style scoped>
 .hero {
   position: relative;
+  color: #fff; /* görselin üstünde: temadan bağımsız beyaz */
   overflow: hidden;
   border-radius: var(--radius);
   margin: 0 12px 32px;
+}
+.hero :deep(.btn--white) {
+  background: #fff;
+  color: #000;
 }
 .hero__track {
   display: flex;

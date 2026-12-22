@@ -103,8 +103,30 @@ ol {
   padding: 0;
 }
 
+/* Açık tema: yalnızca Mağaza ve Hesabım düzenlerinde etkinleşir (plugins/theme.client.ts).
+   Spotify sayfaları (.legacy) koyu kalır. */
+:root[data-theme='light'] {
+  color-scheme: light;
+  --bg: #f2f2f2;
+  --bg-base: #ffffff;
+  --bg-elevated: #ebebeb;
+  --bg-highlight: #dedede;
+  --bg-press: #e4e4e4;
+  --line: #d9d9d9;
+  --line-strong: #8a8a8a;
+  --text: #000;
+  --text-sub: #535353;
+  --text-muted: #6a6a6a;
+  --green-text: #0d6b2f;
+  --error: #c4101f;
+  --shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  --shadow-lg: 0 16px 48px rgba(0, 0, 0, 0.18);
+}
+:root[data-theme='light'] .am__demo {
+  color: #1a5fb4;
+}
 :focus-visible {
-  outline: 2px solid #fff;
+  outline: 2px solid var(--text);
   outline-offset: 2px;
 }
 

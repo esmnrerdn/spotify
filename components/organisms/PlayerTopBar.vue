@@ -82,6 +82,7 @@ function onBlur() {
         <NuxtLink to="/indir">İndir</NuxtLink>
       </div>
       <AtomsDivider vertical class="tb__div" />
+      <OrganismsThemeToggle />
       <OrganismsCartButton />
       <OrganismsUserMenu />
     </nav>
@@ -137,7 +138,7 @@ function onBlur() {
   list-style: none;
   padding: 8px;
   border-radius: var(--radius);
-  background: #282828;
+  background: var(--bg-elevated);
   box-shadow: var(--shadow-lg);
 }
 .tb__sitem {
@@ -149,7 +150,7 @@ function onBlur() {
 }
 .tb__sitem:hover,
 .tb__sitem.is-active {
-  background: #3e3e3e;
+  background: var(--bg-highlight);
 }
 .tb__sthumb {
   width: 44px;
@@ -159,7 +160,7 @@ function onBlur() {
   overflow: hidden;
   display: grid;
   place-items: center;
-  background: #3e3e3e;
+  background: var(--bg-highlight);
 }
 .tb__sthumb.round {
   border-radius: 50%;

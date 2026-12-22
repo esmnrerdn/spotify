@@ -92,7 +92,7 @@ const chips = [
 <style scoped>
 .store {
   padding: 16px 12px 0;
-  background: linear-gradient(#1f1f1f 0, #121212 260px);
+  background: linear-gradient(var(--bg-elevated) 0, var(--bg-base) 260px);
   min-height: 100%;
 }
 .store__chips {

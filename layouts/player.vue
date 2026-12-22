@@ -29,7 +29,7 @@ watch(() => route.path, () => main.value?.scrollTo({ top: 0 }))
   display: grid;
   grid-template-rows: auto minmax(0, 1fr) auto auto;
   grid-template-columns: minmax(0, 1fr); /* içerik ekranı genişletmesin */
-  background: #000;
+  background: var(--bg);
 }
 .player__body {
   display: grid;

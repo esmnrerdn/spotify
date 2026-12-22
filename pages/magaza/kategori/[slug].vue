@@ -73,7 +73,7 @@ function goPage(page: number) {
 <style scoped>
 .cat__hero {
   padding: 32px 24px 28px;
-  background: linear-gradient(var(--c), color-mix(in srgb, var(--c) 35%, #121212));
+  background: linear-gradient(var(--c), color-mix(in srgb, var(--c) 35%, var(--bg-base)));
   display: flex;
   flex-direction: column;
   gap: 10px;

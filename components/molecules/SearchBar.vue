@@ -52,10 +52,10 @@ defineExpose({ focus: () => input.value?.focus() })
 }
 .search:hover {
   background: var(--bg-highlight);
-  border-color: #333;
+  border-color: var(--line);
 }
 .search:focus-within {
-  border: 2px solid #fff;
+  border: 2px solid var(--text);
 }
 .search__icon {
   color: var(--text-sub);

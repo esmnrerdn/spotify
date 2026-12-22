@@ -3,6 +3,7 @@
 const auth = useAuthStore()
 const { logout } = useAuth()
 const { $dataMode } = useNuxtApp()
+const { theme, toggleTheme } = useTheme()
 const links = [
   { to: '/hesabim', label: 'Profilim', icon: 'user' as const, exact: true },
   { to: '/hesabim/siparisler', label: 'Siparişlerim', icon: 'box' as const, exact: false },
@@ -31,6 +32,7 @@ const links = [
     >
       <AtomsIcon :name="l.icon" :size="20" />{{ l.label }}
     </NuxtLink>
+    <button type="button" class="am__link" @click="toggleTheme"><AtomsIcon name="eye" :size="20" />{{ theme === 'dark' ? 'Açık tema' : 'Koyu tema' }}</button>
     <button type="button" class="am__link" @click="logout"><AtomsIcon name="logout" :size="20" />Oturumu kapat</button>
     <p v-if="$dataMode === 'demo'" class="am__demo">
       <AtomsIcon name="info" :size="16" />

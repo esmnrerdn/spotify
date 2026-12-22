@@ -30,7 +30,7 @@ const links = [
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     padding: 8px 0 calc(8px + env(safe-area-inset-bottom));
-    background: linear-gradient(transparent, #000 30%);
+    background: linear-gradient(transparent, var(--bg) 30%);
   }
   .mn__link {
     display: flex;

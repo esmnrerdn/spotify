@@ -20,7 +20,7 @@
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  background: linear-gradient(#1f1f1f, #121212 360px) #121212;
+  background: linear-gradient(var(--bg-elevated), var(--bg-base) 360px) var(--bg-base);
 }
 .acc__body {
   flex: 1;

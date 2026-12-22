@@ -76,7 +76,7 @@ onMounted(() => catalog.addRecentlyViewed(id))
 <style scoped>
 .pd {
   padding: 20px 24px 0;
-  background: linear-gradient(#262626, #121212 420px);
+  background: linear-gradient(var(--bg-highlight), var(--bg-base) 420px);
 }
 .pd__crumbs {
   margin-bottom: 20px;

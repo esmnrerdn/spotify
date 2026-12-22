@@ -114,6 +114,7 @@ const countries = [
 }
 .card--premium {
   background: linear-gradient(135deg, #af2896, #509bf5);
+  color: #fff;
 }
 .pf {
   display: flex;

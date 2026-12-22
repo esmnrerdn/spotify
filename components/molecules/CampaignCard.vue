@@ -23,6 +23,7 @@ defineProps<{ campaign: Campaign }>()
   min-height: 200px;
   padding: 20px;
   border-radius: var(--radius);
+  color: #fff;
   transition: transform 0.15s;
 }
 .kc:hover {

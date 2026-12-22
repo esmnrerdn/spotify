@@ -64,8 +64,8 @@ onBeforeUnmount(() => {
   max-height: calc(100vh - 32px);
   overflow: auto;
   border-radius: var(--radius-lg);
-  background: #282828;
-  color: #fff;
+  background: var(--bg-elevated);
+  color: var(--text);
   box-shadow: var(--shadow-lg);
 }
 .modal__panel--sm {
@@ -86,7 +86,7 @@ onBeforeUnmount(() => {
   justify-content: space-between;
   gap: 16px;
   padding: 20px 24px 12px;
-  background: #282828;
+  background: var(--bg-elevated);
 }
 .modal__head h2 {
   font-size: 22px;
@@ -101,7 +101,7 @@ onBeforeUnmount(() => {
   color: var(--text-sub);
 }
 .modal__close:hover {
-  color: #fff;
+  color: var(--text);
   background: rgba(255, 255, 255, 0.1);
 }
 .modal__body {

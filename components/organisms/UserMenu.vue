@@ -64,7 +64,7 @@ const loginHref = computed(() => (route.path === '/' || route.path.startsWith('/
   gap: 8px;
 }
 .um__signup {
-  color: #fff;
+  color: var(--text);
   font-weight: 700;
   padding: 8px 24px 8px 8px;
   transition: color 0.15s, transform 0.15s;
@@ -94,7 +94,7 @@ const loginHref = computed(() => (route.path === '/' || route.path.startsWith('/
   list-style: none;
   padding: 4px;
   border-radius: var(--radius-xs);
-  background: #282828;
+  background: var(--bg-elevated);
   box-shadow: var(--shadow);
 }
 .um__menu a,
@@ -108,18 +108,18 @@ const loginHref = computed(() => (route.path === '/' || route.path.startsWith('/
   padding: 12px 12px;
   font-size: 14px;
   border-radius: 2px;
-  color: #fff;
+  color: var(--text);
 }
 .um__menu a:hover,
 .um__menu button:hover {
-  background: #3e3e3e;
+  background: var(--bg-highlight);
 }
 .um__who {
   display: flex;
   flex-direction: column;
   padding: 10px 12px;
   font-size: 13px;
-  border-bottom: 1px solid #3e3e3e;
+  border-bottom: 1px solid var(--line);
   margin-bottom: 4px;
 }
 .um__who span {
@@ -130,10 +130,10 @@ const loginHref = computed(() => (route.path === '/' || route.path.startsWith('/
 }
 .um__ext {
   display: inline-flex;
-  color: #fff;
+  color: var(--text);
 }
 .um__sep {
-  border-top: 1px solid #3e3e3e;
+  border-top: 1px solid var(--line);
   margin-top: 4px;
 }
 .fade-enter-active,
