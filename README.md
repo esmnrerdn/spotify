@@ -216,7 +216,7 @@ Tüm yanıtlar `{ success: true, data }` ya da `{ success: false, error: { code,
 - Web çalar sayfalarının telefon görünümü ilk projeden farklıdır: ilk projede dar ekranda içerik sıkıştığı için kenar çubuğu mobilde gizlendi.
 - Destek sayfasındaki “Soru sor veya istek yap” kutusu yapay zekâ değildir; makale başlıklarında kelime araması yapar (yazısı orijinal siteyle aynı kalsın diye “Yapay zeka destekli” notu korundu).
 - Birim testleri (Vitest) ve i18n eklenmedi (bonus maddeler). ESLint projeye bağımlılık olarak eklenmedi.
-- **Firebase gerçek projeyle denenmedi.** Authentication (kayıt, giriş, yanlış şifre) yalnızca yerel Firebase emülatöründe sınandı; Firestore okuma/yazma ve `firestore.rules` henüz hiç çalıştırılmadı.
+- **Firebase gerçek projede kısmen denendi (22 Aralık).** Öğrenci kendi Firebase projesini kurdu, `firestore.rules` dosyasını yayımladı ve anahtarları yalnızca kendi `.env` dosyasına yazdı. Gerçek modda kayıt, yanlış şifre uyarısı, adres ekleme, sepet ve ödeme denendi; Firestore’da `users`, `addresses`, `carts` ve `orders` koleksiyonları oluştu. Favori ve yorum yazma ile güvenlik kurallarının başka kullanıcının verisini engellediği ayrıca sınanmadı.
 - `npm audit` bağımlılıklarda (çoğu Nuxt ve Firebase’in alt paketleri) açık bildiriyor; sürümler teslim öncesi bilerek değiştirilmedi.
 - **Commit geçmişi:** Kod geliştirilirken Git kullanılmadı. Depo 22 Aralık 2026’da oluşturuldu ve mevcut kod konu konu commit’lere ayrıldı; bu yüzden commit tarihleri geliştirme sürecini yansıtmaz. Geliştirme sırası `AI-LOG.md` dosyasındadır.
 - Firestore sorgularında bileşik indeks gerekmesin diye sıralama istemcide yapılır.

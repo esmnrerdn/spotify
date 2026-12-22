@@ -35,7 +35,7 @@ Benim rolüm hedefleri ve kararları belirlemek, siteyi tarayıcıda gezip farkl
 - **Görsel farkları tek başına görmedi.** Metin karşılaştırması temiz çıktığı hâlde sayfalar farklı görünüyordu; fark ancak ekran görüntüsü karşılaştırmasıyla ortaya çıktı.
 - **Elle denenmeyen hatalar kaldı.** Teslim öncesi denetimde üç hata daha bulundu: adres penceresinde boş alandan çıkınca ilk “Kaydet” tıklaması boşa gidiyordu, girişten sonra Web Çalar hâlâ “Oturum aç” gösteriyordu ve Firestore’a ulaşılamadığında kayıt ekranı sonsuza kadar bekliyordu.
 - **Kendi hataları oldu.** Veri dönüştürürken yazdığı bir düzenli ifade JSON’u bozabiliyordu, bir `sed` komutu fazladan bir satır sildi. İkisi de tip denetimi ve testlerde yakalandı.
-- **Erişimi sınırlıydı.** VS Code’a yazamadığı için sunucuları ben yeniden başlattım. Firebase’i gerçek anahtarlarla deneyemedi: yalnızca Authentication yerel emülatörde denendi, Firestore ve güvenlik kuralları test edilmedi; bu testi ben yapmalıyım.
+- **Erişimi sınırlıydı.** VS Code’a yazamadığı için sunucuları ben yeniden başlattım. Firebase’i gerçek anahtarlarla deneyemedi; Firebase projesini ben kurdum, anahtarları kendi `.env` dosyama yazdım ve kayıt, adres, sepet ve siparişin Firestore’a yazıldığını gerçek modda denedim.
 
 ## Sonuç
 
