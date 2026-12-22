@@ -80,7 +80,7 @@ Tek komutla ikisini birlikte başlatmak için: `npm run dev:all`
 ├── layouts/          6 template: default, player, musicapp, auth, checkout, account
 ├── pages/            42 sayfa (dinamik ve iç içe rotalar dahil)
 ├── stores/           7 Pinia store: auth, cart, favorites, catalog, ui, checkout, player
-├── composables/      18 composable
+├── composables/      19 composable
 ├── middleware/       4 route middleware: auth, guest, cart-not-empty, checkout-step
 ├── plugins/          firebase.client.ts, session.client.ts, theme.client.ts
 ├── services/         Firebase uygulamaları (yalnızca Firebase modunda dinamik yüklenir)
@@ -143,7 +143,7 @@ Tek komutla ikisini birlikte başlatmak için: `npm run dev:all`
 | Template / layout | 4 | 6 |
 | Atom / Molecule / Organism | 15 / 12 / 8 | 22 / 37 / 47 |
 | Pinia store | 5 | 7 |
-| Composable | 6 | 18 |
+| Composable | 6 | 19 |
 | Route middleware | 3 | 4 |
 | Dinamik / iç içe rota | 4 | 8 dinamik + 2 iç içe yapı (`/hesabim/**`, `/odeme/**`) |
 | Express endpoint | 12 | 22 (`/api/products` ve `/api/search` filtre/sıralama/sayfalama destekli) |
