@@ -1,0 +1,42 @@
+{
+  "name": "spotify-nuxt",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Web Programlama dönem projesi: Spotify ön yüz klonu (Spotify Mağaza uyarlaması) — Nuxt 3, TypeScript, Pinia, Express, Firebase",
+  "scripts": {
+    "dev": "nuxt dev",
+    "api": "tsx server-api/index.ts",
+    "api:watch": "tsx watch server-api/index.ts",
+    "dev:all": "concurrently -k -n api,web -c green,cyan \"npm:api\" \"npm:dev\"",
+    "build": "nuxt build",
+    "generate": "node scripts/with-api.mjs nuxt generate",
+    "preview": "nuxt preview",
+    "typecheck": "nuxt typecheck",
+    "check:layers": "node scripts/check-layers.mjs",
+    "data": "node scripts/generate-data.mjs",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@pinia/nuxt": "^0.11.3",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "firebase": "^12.19.0",
+    "nuxt": "^3.21.11",
+    "pinia": "^3.0.4",
+    "vue": "^3.5.40",
+    "vue-router": "^4.6.4"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^22.10.0",
+    "concurrently": "^9.2.1",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vue-tsc": "^3.4.3"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  }
+}
