@@ -1,5 +1,6 @@
 <script setup lang="ts">
 // Template (layout): spotify.com tarzı sayfalar — üst menü + içerik + alt bilgi. Veri içermez.
+useSiteFonts()
 const route = useRoute()
 const footerVariant = computed(() => (route.path.startsWith('/destek') ? 'support' : 'landing'))
 // İlk projedeki gibi: Bireysel sayfasında tam genişlik başlık + "Premium'u edin" butonu;

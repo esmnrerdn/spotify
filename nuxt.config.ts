@@ -32,11 +32,8 @@ export default defineNuxtConfig({
       link: [
         { rel: 'icon', type: 'image/png', href: '/site/spotify-icon.png' },
         { rel: 'apple-touch-icon', href: '/site/spotify-icon.png' },
-        // İlk projedeki yazı tipleri (destek sayfaları Figtree, Bireysel başlıkları Archivo)
-        { rel: 'preconnect', href: 'https://fonts.googleapis.com' },
-        { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' },
-        { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap' },
-        { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,125,900;1,125,900&display=swap' },
+        // Figtree ve Archivo yazı tipleri yalnızca onları kullanan düzenlerde yüklenir (composables/useSiteFonts.ts);
+        // Mağaza (player) düzeni ve Web Player bu dış CSS'i beklemeden açılır.
       ],
     },
     pageTransition: { name: 'page', mode: 'out-in' },
@@ -107,6 +104,18 @@ export default defineNuxtConfig({
       // En büyük parça Firestore SDK'sıdır (~560 kB) ve yalnızca Firebase yapılandırıldığında
       // dinamik olarak yüklenir (plugins/firebase.client.ts). Bu yüzden uyarı sınırı biraz yükseltildi.
       chunkSizeWarningLimit: 650,
+    },
+  },
+  hooks: {
+    // Firebase SDK (~700 KB) yalnızca .env doluysa dinamik yüklenir. Nuxt varsayılan olarak tüm dinamik parçaları
+    // <link rel="prefetch"> ile önceden indirir; bu, demo modunda gereksiz indirme yapıp ilk açılışı yavaşlatıyordu.
+    'build:manifest'(manifest) {
+      for (const [key, chunk] of Object.entries(manifest)) {
+        if (/firebase|services\//.test(key)) {
+          chunk.prefetch = false
+          chunk.preload = false
+        }
+      }
     },
   },
 })

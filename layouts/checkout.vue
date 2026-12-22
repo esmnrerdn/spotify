@@ -1,6 +1,7 @@
 <script setup lang="ts">
 // Template (layout): ödeme akışı — açık tema, sade başlık ve adım göstergesi.
 // Adım göstergesi yalnızca adrese (route) göre çalışır; veri çekmez.
+useSiteFonts()
 import type { StepItem } from '~/types'
 
 const route = useRoute()

@@ -1,5 +1,6 @@
 <script setup lang="ts">
 // Template (layout): hesap sayfaları — üst menü + yan menü + içerik + alt bilgi.
+useSiteFonts()
 </script>
 
 <template>
