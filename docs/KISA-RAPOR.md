@@ -10,7 +10,7 @@ Bu yüzden Spotify sayfalarının (Premium planları, Destek, Web Player, giriş
 
 ## Karşılaşılan zorluklar
 
-- **Hedef sitenin e-ticaret sitesi olmaması.** Spotify’da 100 ürünlük katalog, sepet ve ödeme yok. Hocaya danıştım; “yapay ürün ekle” yanıtı üzerine Mağaza’yı ayrı bir bölüm olarak tuttum ve Spotify sayfalarına gerçekte olmayan bir şey eklemedim. Premium planlarını mağazaya bağladım: Bireysel sayfasındaki plan kartları planı sepete ekliyor.
+- **Hedef sitenin e-ticaret sitesi olmaması.** Spotify’da 100 ürünlük katalog, sepet ve ödeme yok. Bu yüzden yapay ürünlerle Mağaza’yı ayrı bir bölüm olarak tuttum ve Spotify sayfalarına gerçekte olmayan bir şey eklemedim. Premium planlarını mağazaya bağladım: Bireysel sayfasındaki plan kartları planı sepete ekliyor.
 - **SSR ve hidrasyon uyuşmazlıkları.** Oturum bilgisi sunucuda bilinmediği için sunucu ve tarayıcının ilk çizimi farklı çıkıyordu; oturum kontrolü hidrasyondan sonra (`onNuxtReady`) başlatıldı. Bireysel sayfasındaki bir SVG’de `Math.sin` sonucu iki tarafta son basamakta farklıydı; değerler yuvarlanarak çözüldü.
 - **Temiz kurulum şartı.** Proje `npm install` sonrası anahtarsız da çalışmalıydı. Firebase ayarı yoksa verileri tarayıcıda tutan bir demo modu yazıldı; Firebase anahtarlarını yapay zekâya hiç vermedim.
 

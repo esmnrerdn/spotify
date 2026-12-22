@@ -28,7 +28,7 @@ Her kayıtta: kullanılan araç, istem (özet), üretilen çıktının değerlen
 ### 3. Mimari kararlar
 - **Araç:** Claude (seçenekli sorular)
 - **İstem:** “Projenin gereksinimlerinin hepsini karşıla.”
-- **Kararlar (öğrencinin seçimleri):** Hoca Spotify’ı onayladığı için Spotify ile devam; Nuxt projesi yeni bir klasörde kurulacak; kopyalanan içerik özgün içerikle değiştirilecek.
+- **Kararlar (öğrencinin seçimleri):** Spotify ile devam; Nuxt projesi yeni bir klasörde kurulacak; kopyalanan içerik özgün içerikle değiştirilecek.
 - **Ajanın önerisi:** E-ticaret gereksinimleri “Spotify Mağaza” uyarlamasıyla karşılanacak: plak, merch, sesli kitap, konser bileti, hediye kartı ve Premium planları satılacak; sanatçı sayfaları marka sayfası olacak.
 
 ### 4. Nuxt 3 + TypeScript iskeleti ve paket sürümleri
@@ -105,9 +105,9 @@ Her kayıtta: kullanılan araç, istem (özet), üretilen çıktının değerlen
 - Firebase projesinin oluşturulması ve anahtarların `.env`’e yazılması öğrenci tarafından yapılmalı (belge anahtarların ajana verilmesini yasaklıyor).
 - Ajanın ilk yazdığı kodda hidrasyon, mobil taşma ve tip hataları vardı; bunlar ancak otomatik testlerle yakalandı. Testsiz kabul edilseydi teslimde sorun çıkardı.
 
-### 15. Hoca netleştirmesi sonrası görsellerin eklenmesi
+### 15. Görsellerin eklenmesi
 - **Araç / model:** Claude (dosya ve tarayıcı araçlarıyla).
-- **Bağlam:** Hoca 21 Aralık’ta gereksinim raporundaki “ana siteden resim almayın” maddesinin kastedilen anlamı olmadığını, web sitesindeki resimlerin veya benzerlerinin kullanılması gerektiğini yazdı.
+- **Bağlam:** Öğrenci, ilk projedeki (orijinal sitedeki) görsellerin yeni projede de kullanılmasını istedi.
 - **İstek:** Öğrenci, ilk projedeki (spotify-vue) görsellerin yeni siteye eklenmesini istedi.
 - **Yapılan:** 22 tanıtım görseli `public/site/` altına kopyalandı; ana sayfa (telefon görseli, cihaz şeridi, ücretsiz bandı), plan sayfaları, indirme sayfası (mağaza rozetleri), hakkımızda ve logo bileşeni güncellendi. İlk projedeki gerçek sanatçı fotoğrafları ve albüm kapakları, kurgusal sanatçılarla çelişeceği için eklenmedi.
 
@@ -115,7 +115,7 @@ Her kayıtta: kullanılan araç, istem (özet), üretilen çıktının değerlen
 - **Araç / model:** Claude (dosya, tarayıcı ve Playwright ekran görüntüsü karşılaştırması).
 - **İstek:** Öğrenci, yeni sitenin ilk projedeki (spotify-vue) sayfalarla birebir aynı görünmesini istedi.
 - **Yapılan:** Ana sayfa (Duo), Aile, Öğrenci ve Bireysel plan sayfaları, indirme, ücretsiz (`/ucretsiz`), destek, giriş ve kayıt sayfalarının düzeni, renkleri ve görselleri ilk projeyle eşleştirildi. Üst mavi dil bandı, “Premium planları” açılır menüsü ve altbilgi güncellendi. Plan sayfaları tek bir içerik odaklı organizmadan (`LandingPlanPage` + `utils/plan-landing.ts`) üretiliyor; Bireysel sayfa kaydırmaya duyarlı bölümleriyle `Bi*` organizmalarına ayrıldı.
-- **Metinler:** İlk yanıtımda metinleri raporun “metinler doğrudan kopyalanmaz” kuralı yüzünden yeniden yazmıştım; öğrenci, metinlerin de ilk projeyle aynı olmasını istedi ve ilk projedeki metinler geri alındı. Bu, rapor kuralı açısından öğrencinin üstlendiği bir risktir (hocanın netleştirmesi yalnızca görseller içindi).
+- **Metinler:** İlk yanıtımda metinleri raporun “metinler doğrudan kopyalanmaz” kuralı yüzünden yeniden yazmıştım; öğrenci, metinlerin de ilk projeyle aynı olmasını istedi ve ilk projedeki metinler geri alındı. Bu, rapor kuralı açısından öğrencinin üstlendiği bir risktir.
 - **Bilinçli farklar:** Fiyatlar ve deneme süresi sabit yazılmadı, API’den (`/api/plans`) geliyor. Destek sayfası bu mağazanın kendi yardım makalelerini gösteriyor. Giriş ve kayıtta Google/Apple düğmeleri yok (gerçek bir sağlayıcıya bağlı olmayan düğme yanıltıcı olurdu). “Güvenlik ve Gizlilik Merkezi” sayfası taşınmadı; mevcut `/gizlilik` sayfası kullanılıyor.
 - **Doğrulama:** Tür denetimi, katman denetimi, derleme ve 390/768/1280 piksel genişliklerinde yatay taşma testi temiz. `/sss` sayfasındaki aşırı boşluk, bileşen sınıf adı çakışması düzeltilerek giderildi.
 
@@ -128,13 +128,13 @@ Her kayıtta: kullanılan araç, istem (özet), üretilen çıktının değerlen
 
 ### 18. Altbilgi, Güvenlik ve Gizlilik Merkezi, Web Çalar ve müzik uygulaması sayfalarının taşınması
 - **Araç / model:** Claude (dosya işleme, Playwright ile tarama).
-- **İstek:** Öğrenci, ilk projedeki her sayfanın yazı ve fotoğraflarının aynı olmasını, “Hakkında” gibi altbilgi bağlantılarının da ilk projedeki gibi çalışmasını istedi (ders hocası benzerliğe bakıyor).
+- **İstek:** Öğrenci, ilk projedeki her sayfanın yazı ve fotoğraflarının aynı olmasını, “Hakkında” gibi altbilgi bağlantılarının da ilk projedeki gibi çalışmasını istedi.
 - **Yapılan:** Altbilgi (Şirket, Topluluklar, Kullanışlı bağlantılar, Spotify Planları, yasal satır, “Türkiye”, © 2026 Spotify AB) ve destek sayfalarının üst menüsü ilk projedeki gibi yapıldı; “Hakkında”, “Kariyer”, “For the Record” gibi bağlantılar ilk projede olduğu gibi spotify.com sayfalarına gidiyor. Yeni sayfalar: `/guvenlik-ve-gizlilik`, `/web-player` (26 sanatçı/albüm fotoğrafı `public/site/wp/` altında), `/app`, `/search`, `/library`, `/playlist/[id]` (örnek müzik verisi `/api/music` uçlarından, çalma durumu `stores/player.ts` içinde).
-- **Not:** Metin ve fotoğrafların ilk projeden aynen alınması raporun “doğrudan kopyalanmaz” kuralıyla çelişebilir; ders hocası yalnızca görseller için izin verdi. Risk öğrencidedir.
+- **Not:** Metin ve fotoğrafların ilk projeden aynen alınması raporun “doğrudan kopyalanmaz” kuralıyla çelişebilir; bu öğrencinin kararıdır.
 
 ### 19. Orijinal siteyle birebir karşılaştırma ve farkların kapatılması
 - **Araç / model:** Claude (Playwright ile metin, bağlantı ve piksel karşılaştırması; dosya işleme).
-- **İstek:** Öğrenci, ilk projeyle (orijinal Spotify sayfalarının kopyası) yeni sitenin her şeyinin tek tek karşılaştırılmasını; yazıların ve sayıların birebir aynı olmasını istedi. Ders hocası, Spotify ile devam edilebileceğini ve yapay (örnek) ürünlerin eklenmesini yazdı; bu yüzden Mağaza bölümü kaldı.
+- **İstek:** Öğrenci, ilk projeyle (orijinal Spotify sayfalarının kopyası) yeni sitenin her şeyinin tek tek karşılaştırılmasını; yazıların ve sayıların birebir aynı olmasını istedi. E-ticaret gereksinimleri için Mağaza bölümü korundu.
 - **Yöntem:** İki site yan yana çalıştırıldı. 14 ana sayfa, 181 destek makalesi ve 6 çalma listesi için sayfa metni satır satır, bağlantılar tek tek ve tam sayfa ekran görüntüleri piksel piksel (1280, 820 ve 390 px) karşılaştırıldı.
 - **Bulunan ve düzeltilen farklar:**
   - Üst bant “Turkey (English)” ve ✕, üst menü (Bireysel sayfasında tam genişlik + “Premium'u edin”), Güvenlik merkezinin kendi sade başlığı ilk projedeki gibi yapıldı. Menüde yalnızca “Mağaza” bağlantısı fazladan var; sepet simgesi yalnızca sepette ürün varken görünüyor.

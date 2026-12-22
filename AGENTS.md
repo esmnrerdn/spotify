@@ -49,7 +49,7 @@ Bağımlılık yönü yalnızca yukarı doğrudur: atom → molecule → organis
 
 ## Spotify sayfaları (ilk projeden aktarılanlar)
 
-- Bu sayfalar öğrencinin önceki birebir Spotify kopyasından (spotify-vue) aktarıldı; metin, sayı ve görseller orijinal siteyle aynı tutulur (öğrencinin kararı; hocanın 21 Aralık netleştirmesi görseller içindir).
+- Bu sayfalar öğrencinin önceki birebir Spotify kopyasından (spotify-vue) aktarıldı; metin, sayı ve görseller orijinal siteyle aynı tutulur (öğrencinin kararı).
 - Kök öğelerinde `legacy` sınıfı bulunur; ilk projenin temel stilleri (`* { margin: 0 }`, `line-height: normal`, `h1/h2`) `assets/css/main.css` içinde `:where(.legacy)` ile yalnızca onlara uygulanır. Yeni mağaza bileşenlerine `legacy` eklenmez.
 - Fiyat ve deneme süresi sabit yazılmaz; `/api/plans`’tan gelir, kuruşsuz fiyat için `formatPlanPrice()` kullanılır.
 - Görünüm değiştiğinde ilk projeyle (ya da spotify.com ile) yan yana ekran görüntüsü karşılaştırması yapılır.

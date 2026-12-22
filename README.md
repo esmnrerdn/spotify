@@ -6,7 +6,7 @@ Web Programlama dersi dönem projesi. **Nuxt 3 · Vue 3 · TypeScript (strict) �
 
 ## Hedef site ve seçim gerekçesi
 
-Hedef site **Spotify**’dır (spotify.com, support.spotify.com ve web oynatıcı open.spotify.com). Öğretim üyesi 21 Aralık’ta Spotify ile devam edilmesini onayladı ve e-ticaret kısmı için yapay (örnek) ürünler eklenmesini istedi.
+Hedef site **Spotify**’dır (spotify.com, support.spotify.com ve web oynatıcı open.spotify.com).
 
 **Neden Spotify:** Herkesin her gün kullandığı, tasarım dili güçlü ve tutarlı bir site. Tanıtım sayfaları (Premium planları, indirme, destek merkezi) SSR/SSG için, web oynatıcı ve hesap sayfaları CSR için doğal örnekler sunuyor. Premium planları gerçek sitede de satın alınabildiği için e-ticaret akışına bağlanabiliyor.
 
@@ -19,9 +19,9 @@ Spotify bir müzik platformu olduğu için 100 ürün / 10 kategori / sepet / ö
 | Kampanya sayfası | Yılbaşı İndirimi, Plak Günleri, Sesli Kitap Haftası, Konser Sezonu |
 | Görsel dil | Mağaza sayfaları web oynatıcı düzeninde, hesap/ödeme sayfaları Spotify’ın hesap ve satın alma sayfalarına benzer |
 
-**Görseller, metinler ve telif:** Gereksinim raporu hedef sitenin görsellerinin ve metinlerinin doğrudan alınmasını yasaklıyordu. Ders hocası 21 Aralık’ta grupta görseller için bunu netleştirdi: web sitesindeki resimler veya benzerleri kullanılabilir.
+**Görseller, metinler ve telif:** Gereksinim raporu hedef sitenin görsellerinin ve metinlerinin doğrudan alınmasını yasaklıyordu; bu projede Spotify sayfalarının görsel ve metinleri orijinal siteyle aynı tutuldu (öğrencinin kararı).
 
-- **Spotify sayfaları** (ana sayfa/Duo, Bireysel, Aile, Öğrenci, Ücretsiz, İndir, Güvenlik ve Gizlilik Merkezi, Destek ve 181 destek makalesi, Web Player, giriş/kayıt): Öğrencinin daha önce hazırladığı birebir Spotify kopyasından (spotify-vue) aktarıldı. Görseller (`public/site/`, Web Player’daki sanatçı/albüm fotoğrafları `public/site/wp/`) ve **metinler** orijinal siteyle aynıdır. Metinlerin aynen alınması öğrencinin kararıdır; hocanın netleştirmesi yalnızca görseller içindi (bkz. AI-LOG 16–19).
+- **Spotify sayfaları** (ana sayfa/Duo, Bireysel, Aile, Öğrenci, Ücretsiz, İndir, Güvenlik ve Gizlilik Merkezi, Destek ve 181 destek makalesi, Web Player, giriş/kayıt): Öğrencinin daha önce hazırladığı birebir Spotify kopyasından (spotify-vue) aktarıldı. Görseller (`public/site/`, Web Player’daki sanatçı/albüm fotoğrafları `public/site/wp/`) ve **metinler** orijinal siteyle aynıdır. Metin ve görsellerin aynen alınması öğrencinin kararıdır (bkz. AI-LOG 15–19).
 - **Fiyatlar** spotify.com/tr/premium ile aynıdır (Bireysel ₺115, Duo ₺159, Aile ₺199, Öğrenci ₺60) ve sayfalara Express API’den (`/api/plans`) gelir.
 - **Mağaza** (ürünler, sanatçılar, kampanyalar, ürün yorumları) tamamen kurgusaldır; ürün görselleri Express sunucusunda kodla üretilen özgün SVG’lerdir (`server-api/lib/art.ts`).
 
