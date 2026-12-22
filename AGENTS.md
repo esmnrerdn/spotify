@@ -47,16 +47,25 @@ Bağımlılık yönü yalnızca yukarı doğrudur: atom → molecule → organis
 - Prop’lar `defineProps<{...}>()`, emit’ler `defineEmits<{...}>()` ile tiplenir.
 - Yeni bir alan eklerken hem `types/` hem `server-api` hem `scripts/generate-data.mjs` güncellenir.
 
+## Spotify sayfaları (ilk projeden aktarılanlar)
+
+- Bu sayfalar öğrencinin önceki birebir Spotify kopyasından (spotify-vue) aktarıldı; metin, sayı ve görseller orijinal siteyle aynı tutulur (öğrencinin kararı; hocanın 21 Aralık netleştirmesi görseller içindir).
+- Kök öğelerinde `legacy` sınıfı bulunur; ilk projenin temel stilleri (`* { margin: 0 }`, `line-height: normal`, `h1/h2`) `assets/css/main.css` içinde `:where(.legacy)` ile yalnızca onlara uygulanır. Yeni mağaza bileşenlerine `legacy` eklenmez.
+- Fiyat ve deneme süresi sabit yazılmaz; `/api/plans`’tan gelir, kuruşsuz fiyat için `formatPlanPrice()` kullanılır.
+- Görünüm değiştiğinde ilk projeyle (ya da spotify.com ile) yan yana ekran görüntüsü karşılaştırması yapılır.
+
 ## SSR / hidrasyon kuralları
 
 - Render sırasında `Date.now()`, `Math.random()`, `window`, `localStorage` kullanma. Bunlar `onMounted` içinde kullanılır.
+- SVG koordinatı gibi `Math.sin` vb. ile hesaplanan sayıları `toFixed()` ile yuvarla; sunucu ve tarayıcıda son basamaklar farklı çıkıp hidrasyon uyuşmazlığına yol açabilir.
 - Oturuma bağlı durum (kullanıcı, sepet) hidrasyondan sonra yüklenir (`onNuxtReady`). SSR şablonunda bu durumun ilk değeri sunucuyla aynı olmalıdır.
 - Her veri çeken sayfada **yükleniyor** (Skeleton/Spinner), **hata** (`MoleculesErrorState`) ve **boş** (`MoleculesEmptyState`) durumları bulunur.
 - Herkese açık sayfalarda `usePageSeo()` ile başlık, açıklama ve Open Graph etiketleri tanımlanır.
 
 ## Yapılmaması gerekenler
 
-- ❌ Spotify’ın metinlerini kopyalamak; metinler özgün yazılır. Tanıtım görselleri (`public/site/`) hocanın 21 Aralık onayıyla kullanılır; gerçek sanatçı fotoğrafı / albüm kapağı eklenmez. Ürün görselleri `server-api/lib/art.ts` ile üretilir.
+- ❌ Mağaza bölümüne (ürünler, sanatçılar, kampanyalar) gerçek ürün fotoğrafı veya Spotify’dan metin koymak; mağaza içeriği kurgusaldır, ürün görselleri `server-api/lib/art.ts` ile üretilir.
+- ❌ Spotify sayfalarına (ana sayfa, Premium planları, Ücretsiz, İndir, Destek, Web Player, giriş/kayıt) gerçek sitede olmayan bölüm eklemek. Tek istisna üst menüdeki “Mağaza” bağlantısıdır.
 - ❌ Spotify’ın gerçek API’lerine istek atmak (scraping).
 - ❌ API anahtarlarını, `.env` içeriğini veya kişisel verileri koda, commit’e ya da ajana vermek.
 - ❌ Bileşenden doğrudan `firebase/*` içe aktarmak (yalnızca `services/` ve plugin).
