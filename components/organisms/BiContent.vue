@@ -23,8 +23,8 @@
           <div v-for="n in 5" :key="n" :class="['tile', 'p' + n]">
             <svg viewBox="0 0 100 40" preserveAspectRatio="none">
               <rect v-for="k in 24" :key="k" :x="k * 4 - 2" :width="1.6"
-                    :y="20 - (6 + 14 * Math.abs(Math.sin(k * (n + 1) * 0.7)))"
-                    :height="2 * (6 + 14 * Math.abs(Math.sin(k * (n + 1) * 0.7)))" />
+                    :y="(20 - (6 + 14 * Math.abs(Math.sin(k * (n + 1) * 0.7)))).toFixed(3)"
+                    :height="(2 * (6 + 14 * Math.abs(Math.sin(k * (n + 1) * 0.7)))).toFixed(3)" />
             </svg>
           </div>
         </div>
