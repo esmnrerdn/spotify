@@ -97,6 +97,13 @@ Her kayıtta: kullanılan araç, istem (özet), üretilen çıktının değerlen
 - **Düzeltme:** `nuxt.config.ts` dosyasına `telemetry: false` eklendi. npm'in bağımlılık kurulum betiklerini atladığını bildiren uyarı README'ye not edildi; proje bu betikler olmadan çalışıyor.
 - **Sonuç:** Kurulum hatasız bitti. API (3001) ve Nuxt (3000) birlikte açıldı; ana sayfa ve Mağaza konsolda hata ya da hidrasyon uyarısı olmadan yüklendi.
 
+### 22. Teslim öncesi istekler: Web Çalar, kullanıcı menüsü ve açık/koyu tema
+- **Araç / model:** Claude (dosya, terminal, Playwright).
+- **İstek:** Öğrenci siteyi gezerken şunları bildirdi: Web Çalar’daki “Çalma listesi oluştur” girişliyken hesap sayfasına gidiyordu; arama kutusuna yazılan şarkı bulunamıyordu; kullanıcı menüsü gerçek Spotify’daki gibi değildi; sekme simgesi verdiği logo değildi. Ardından bonus olarak karanlık tema istedi.
+- **Yapılan:** Web Çalar araması sonuçları sayfanın içinde gösteriyor; çalma listesi oluşturma girişli kullanıcı için kitaplığa liste ekliyor (tarayıcıda saklanır). Kullanıcı menüsü Spotify’daki sıraya getirildi (Hesap, Profil, Son çalınanlar, Premium’a yükselt, Destek, İndir, Ayarlar), mağaza bağlantıları altta kaldı. Sekme simgesi `spotify-icon.png` oldu. Mağaza ve Hesabım sayfalarına açık/koyu tema geçişi eklendi (`useTheme`, `theme.client.ts`, `ThemeToggle`); Spotify sayfaları her zaman koyu.
+- **Doğrulama:** Tür denetimi, katman denetimi, `build`, `generate`; demo hesabıyla arama, liste oluşturma, menü ve tema geçişi masaüstü ve mobilde otomatik tarayıcıyla denendi, hidrasyon uyarısı görülmedi.
+- **Bilerek yapılmayan:** Canlı yayın (deploy). Spotify’ın görünümünü, giriş ve ödeme ekranlarını birebir taşıyan bir sitenin herkese açık yayımlanması gerçek siteyle karıştırılabileceği için ajan bunu yapmadı.
+
 ---
 
 ## Yapay zekânın yetersiz kaldığı noktalar (kısa rapor için)

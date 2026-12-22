@@ -6,7 +6,7 @@ Web Programlama dönem projesi · Esmanur Erden 230101047
 
 Bu projede Spotify’ın ön yüzünü Nuxt 3, Vue 3, TypeScript (strict), Pinia, Express ve Firebase ile yeniden oluşturdum; kodun büyük kısmını yapay zekâyla yazdım .
 
-Bu yüzden Spotify sayfalarının (Premium planları, Destek, Web Player, giriş ve kayıt) yanına üst menüden açılan bir **Mağaza** bölümü ekledim: 108 kurgusal ürün, 11 kategori, sepet, üç adımlı ödeme ve sipariş geçmişi. Proje 42 sayfa, 6 layout, 22 atom / 37 molecule / 46 organism, 7 Pinia store ve 22 Express ucundan oluşuyor.
+Bu yüzden Spotify sayfalarının (Premium planları, Destek, Web Player, giriş ve kayıt) yanına üst menüden açılan bir **Mağaza** bölümü ekledim: 108 kurgusal ürün, 11 kategori, sepet, üç adımlı ödeme ve sipariş geçmişi. Proje 42 sayfa, 6 layout, 22 atom / 37 molecule / 47 organism, 7 Pinia store ve 22 Express ucundan oluşuyor.
 
 ## Karşılaşılan zorluklar
 

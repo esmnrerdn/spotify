@@ -76,13 +76,13 @@ Tek komutla ikisini birlikte başlatmak için: `npm run dev:all`
 ├── components/
 │   ├── atoms/        22 atom    (Button, Icon, Input, Price, Rating, Tag, Spinner, WaveBackdrop…)
 │   ├── molecules/    37 molecule (SearchBar, ProductCard, CartItem, FormField, Modal, Drawer, SupportAskBox…)
-│   └── organisms/    46 organism (SiteHeader, SiteFooter, DuoLanding, BiPlans, ProductGrid, MiniCart, MusicPlayerBar…)
+│   └── organisms/    47 organism (SiteHeader, SiteFooter, DuoLanding, BiPlans, ProductGrid, MiniCart, MusicPlayerBar…)
 ├── layouts/          6 template: default, player, musicapp, auth, checkout, account
 ├── pages/            42 sayfa (dinamik ve iç içe rotalar dahil)
 ├── stores/           7 Pinia store: auth, cart, favorites, catalog, ui, checkout, player
-├── composables/      17 composable
+├── composables/      18 composable
 ├── middleware/       4 route middleware: auth, guest, cart-not-empty, checkout-step
-├── plugins/          firebase.client.ts, session.client.ts
+├── plugins/          firebase.client.ts, session.client.ts, theme.client.ts
 ├── services/         Firebase uygulamaları (yalnızca Firebase modunda dinamik yüklenir)
 ├── types/            Merkezî TypeScript tipleri (ön yüz ve API ortak kullanır)
 ├── utils/            Biçimlendirme, doğrulama kuralları, demo deposu, destek makalesi biçimlendirme
@@ -141,9 +141,9 @@ Tek komutla ikisini birlikte başlatmak için: `npm run dev:all`
 |---|---|---|
 | Sayfa (`pages/`) | 15 | 42 |
 | Template / layout | 4 | 6 |
-| Atom / Molecule / Organism | 15 / 12 / 8 | 22 / 37 / 46 |
+| Atom / Molecule / Organism | 15 / 12 / 8 | 22 / 37 / 47 |
 | Pinia store | 5 | 7 |
-| Composable | 6 | 17 |
+| Composable | 6 | 18 |
 | Route middleware | 3 | 4 |
 | Dinamik / iç içe rota | 4 | 8 dinamik + 2 iç içe yapı (`/hesabim/**`, `/odeme/**`) |
 | Express endpoint | 12 | 22 (`/api/products` ve `/api/search` filtre/sıralama/sayfalama destekli) |
@@ -215,7 +215,11 @@ Tüm yanıtlar `{ success: true, data }` ya da `{ success: false, error: { code,
 - Web çalar (`/app`, `/playlist/[id]`) gerçek ses çalmaz; çalma süresi zamanlayıcıyla benzetilir, beğenilen şarkılar `localStorage`’da tutulur.
 - Web çalar sayfalarının telefon görünümü ilk projeden farklıdır: ilk projede dar ekranda içerik sıkıştığı için kenar çubuğu mobilde gizlendi.
 - Destek sayfasındaki “Soru sor veya istek yap” kutusu yapay zekâ değildir; makale başlıklarında kelime araması yapar (yazısı orijinal siteyle aynı kalsın diye “Yapay zeka destekli” notu korundu).
-- Birim testleri (Vitest) ve i18n eklenmedi (bonus maddeler). ESLint projeye bağımlılık olarak eklenmedi.
+- Birim testleri (Vitest), çoklu dil (i18n) ve canlı yayın (deploy) eklenmedi (bonus maddeler). ESLint projeye bağımlılık olarak eklenmedi.
+
+## Bonus: karanlık / açık tema
+
+Site varsayılan olarak koyu temadadır. Mağaza sayfalarında üst çubuktaki ☀ / 🌙 düğmesiyle, Hesabım sayfalarında yan menüdeki “Açık tema / Koyu tema” satırıyla açık temaya geçilebilir; seçim tarayıcıda (`localStorage`, `tema` anahtarı) saklanır. Renkler `assets/css/main.css` içindeki tasarım belirteçlerinden gelir; açık tema `:root[data-theme='light']` ile bu değişkenleri değiştirir. Spotify’ın kendi sayfaları (ana sayfa, Premium, Destek, Web Player) orijinal sitede açık tema olmadığı için her zaman koyudur. İlgili dosyalar: `composables/useTheme.ts`, `plugins/theme.client.ts`, `components/organisms/ThemeToggle.vue`.
 - **Firebase gerçek projede kısmen denendi (22 Aralık).** Öğrenci kendi Firebase projesini kurdu, `firestore.rules` dosyasını yayımladı ve anahtarları yalnızca kendi `.env` dosyasına yazdı. Gerçek modda kayıt, yanlış şifre uyarısı, adres ekleme, sepet ve ödeme denendi; Firestore’da `users`, `addresses`, `carts` ve `orders` koleksiyonları oluştu. Favori ve yorum yazma ile güvenlik kurallarının başka kullanıcının verisini engellediği ayrıca sınanmadı.
 - `npm audit` bağımlılıklarda (çoğu Nuxt ve Firebase’in alt paketleri) açık bildiriyor; sürümler teslim öncesi bilerek değiştirilmedi.
 - **Commit geçmişi:** Kod geliştirilirken Git kullanılmadı. Depo 22 Aralık 2026’da oluşturuldu ve mevcut kod konu konu commit’lere ayrıldı; bu yüzden commit tarihleri geliştirme sürecini yansıtmaz. Geliştirme sırası `AI-LOG.md` dosyasındadır.
