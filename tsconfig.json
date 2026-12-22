@@ -1,0 +1,8 @@
+{
+  // Nuxt'un ürettiği ayarları kullanır (strict: true nuxt.config.ts içinde)
+  "extends": "./.nuxt/tsconfig.json",
+  "compilerOptions": {
+    "noImplicitAny": true,
+    "noUncheckedIndexedAccess": false
+  }
+}
