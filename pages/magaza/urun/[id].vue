@@ -24,7 +24,7 @@ useHead(() => ({
   script: product.value
     ? [{
         type: 'application/ld+json',
-        innerHTML: JSON.stringify({
+        innerHTML: toSafeJson({
           '@context': 'https://schema.org',
           '@type': 'Product',
           name: product.value.title,
