@@ -50,7 +50,12 @@ export const useAuthStore = defineStore('auth', () => {
       uid: created.uid, email: created.email, displayName: displayName.trim(), phone: '', birthDate, country: 'TR',
       marketing, createdAt: new Date().toISOString(),
     }
-    await $repo.saveProfile(profile)
+    // Firestore'a ulaşılamazsa setDoc hiç sonuçlanmaz; kayıt ekranı sonsuza kadar beklemesin
+    try {
+      await withTimeout($repo.saveProfile(profile))
+    } catch {
+      useUiStore().pushToast({ type: 'error', message: 'Hesabın açıldı ama profil bilgilerin kaydedilemedi.' })
+    }
   }
 
   async function logout() {
