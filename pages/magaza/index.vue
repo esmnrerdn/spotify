@@ -59,6 +59,7 @@ const chips = [
       <OrganismsProductShelf title="Çok satanlar" :products="[]" loading />
     </template>
 
+    <!-- Ekranın altındaki raflar görünür olunca etkinleşir (hydrate-on-visible): ilk açılışta daha az JavaScript çalışır -->
     <template v-else-if="data">
       <h1 class="sr-only">Spotify Mağaza</h1>
       <OrganismsHeroCarousel :banners="data.banners" />
@@ -67,13 +68,13 @@ const chips = [
         <MoleculesCampaignCard v-for="k in data.campaigns" :key="k.id" :campaign="k" />
       </OrganismsShelf>
 
-      <OrganismsProductShelf title="Yeni çıkanlar" to="/ara?sirala=yeni" :products="data.newest" />
+      <LazyOrganismsProductShelf hydrate-on-visible title="Yeni çıkanlar" to="/ara?sirala=yeni" :products="data.newest" />
 
-      <OrganismsShelf title="Sanatçı mağazaları" subtitle="Sevdiğin sanatçıların resmî ürünleri">
+      <LazyOrganismsShelf hydrate-on-visible title="Sanatçı mağazaları" subtitle="Sevdiğin sanatçıların resmî ürünleri">
         <MoleculesBrandCard v-for="b in data.artists" :key="b.id" :brand="b" />
-      </OrganismsShelf>
+      </LazyOrganismsShelf>
 
-      <OrganismsProductShelf title="Çok satanlar" to="/ara?sirala=cok-satan" :products="data.bestsellers" />
+      <LazyOrganismsProductShelf hydrate-on-visible title="Çok satanlar" to="/ara?sirala=cok-satan" :products="data.bestsellers" />
 
       <section class="store__browse">
         <MoleculesShelfHeader title="Kategorilere göz at" to="/ara" link-text="Tümünü göster" />
@@ -82,8 +83,8 @@ const chips = [
         </div>
       </section>
 
-      <OrganismsProductShelf title="Sesli kitaplar" to="/magaza/kategori/sesli-kitap" :products="data.audiobooks" />
-      <OrganismsProductShelf title="Senin için seçtiklerimiz" subtitle="Puanı yüksek ve çok sevilenler" :products="data.picks" />
+      <LazyOrganismsProductShelf hydrate-on-visible title="Sesli kitaplar" to="/magaza/kategori/sesli-kitap" :products="data.audiobooks" />
+      <LazyOrganismsProductShelf hydrate-on-visible title="Senin için seçtiklerimiz" subtitle="Puanı yüksek ve çok sevilenler" :products="data.picks" />
       <OrganismsProductShelf v-if="recentItems.length" title="Son baktıkların" :products="recentItems" />
     </template>
   </div>

@@ -342,8 +342,8 @@ function scrollRow(e: Event, dir: number) {
             <NuxtLink to="/search" class="all">Tümünü göster</NuxtLink>
           </div>
           <div class="rowwrap"><button class="arr l" aria-label="Geri" @click="scrollRow($event, -1)"><svg viewBox="0 0 16 16"><path d="M11.03.47a.75.75 0 0 1 0 1.06L4.56 8l6.47 6.47a.75.75 0 1 1-1.06 1.06L2.44 8 9.97.47a.75.75 0 0 1 1.06 0z"/></svg></button><button class="arr r" aria-label="İleri" @click="scrollRow($event, 1)"><svg viewBox="0 0 16 16"><path d="M4.97.47a.75.75 0 0 0 0 1.06L11.44 8l-6.47 6.47a.75.75 0 1 0 1.06 1.06L13.56 8 6.03.47a.75.75 0 0 0-1.06 0z"/></svg></button><div class="row">
-            <div v-for="s in songs" :key="s.title" class="card">
-              <div class="art" :style="{ background: s.bg }"><img v-if="s.img" class="cover" :src="s.img" alt="" loading="lazy" /><span v-else class="ini">{{ initials(s.title ?? "") }}</span><NuxtLink to="/giris" class="play" aria-label="Çal"><svg viewBox="0 0 24 24"><path d="m7.05 3.606 13.49 7.788a.7.7 0 0 1 0 1.212L7.05 20.394A.7.7 0 0 1 6 19.788V4.212a.7.7 0 0 1 1.05-.606z"/></svg></NuxtLink></div>
+            <div v-for="(s, i) in songs" :key="s.title" class="card">
+              <div class="art" :style="{ background: s.bg }"><img v-if="s.img" class="cover" :src="s.img" alt="" :loading="i < 6 ? 'eager' : 'lazy'" :fetchpriority="i === 0 ? 'high' : undefined" /><span v-else class="ini">{{ initials(s.title ?? "") }}</span><NuxtLink to="/giris" class="play" aria-label="Çal"><svg viewBox="0 0 24 24"><path d="m7.05 3.606 13.49 7.788a.7.7 0 0 1 0 1.212L7.05 20.394A.7.7 0 0 1 6 19.788V4.212a.7.7 0 0 1 1.05-.606z"/></svg></NuxtLink></div>
               <div class="title">{{ s.title }}</div>
               <div class="sub"><span v-if="s.explicit" class="e">E</span>{{ s.artist }}</div>
             </div>
@@ -417,7 +417,7 @@ function scrollRow(e: Event, dir: number) {
           <div class="ff-top">
             <div class="ff-cols">
               <div v-for="col in footCols" :key="col.h" class="ff-col">
-                <h4>{{ col.h }}</h4>
+                <h3>{{ col.h }}</h3>
                 <template v-for="l in col.l" :key="l.t"><NuxtLink v-if="l.to" :to="l.to">{{ l.t }}</NuxtLink><a v-else :href="l.u" target="_blank" rel="noopener">{{ l.t }}</a></template>
               </div>
             </div>
@@ -596,7 +596,7 @@ button.pill, button.create { border: 0; font-family: inherit; cursor: pointer; }
 .ff-top { display: flex; justify-content: space-between; gap: 24px; }
 .ff-cols { display: flex; flex-wrap: wrap; gap: 24px 40px; }
 .ff-col { display: flex; flex-direction: column; gap: 8px; min-width: 130px; }
-.ff-col h4 { font-size: 16px; font-weight: 700; margin: 0 0 4px; }
+.ff-col h3 { font-size: 16px; font-weight: 700; margin: 0 0 4px; }
 .ff-col a { color: #b3b3b3; font-size: 16px; line-height: 1.5; }
 .ff-col a:hover { color: #fff; text-decoration: underline; }
 .ff-social { display: flex; gap: 16px; align-self: flex-start; }
