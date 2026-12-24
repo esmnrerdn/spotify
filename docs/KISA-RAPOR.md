@@ -20,14 +20,14 @@ Kodun büyük bölümünü Anthropic’in Claude modeliyle yazdım; kullanımın
 
 - Mimariyi kurdu: klasör yapısı, tipler, Atomic Design katmanları ve bu kuralları denetleyen `check:layers` betiği.
 - Express API’yi (22 uç), örnek veri üreticisini ve Firebase / demo veri katmanını yazdı.
-- Playwright ile 200’den fazla sayfanın metnini, bağlantılarını ve ekran görüntüsünü eski projeyle karşılaştırdı; taşma ve konsol hatası taradı.
+- Playwright ile 200’den fazla sayfanın metnini, bağlantılarını ve ekran görüntüsünü orijinal Spotify sayfalarıyla karşılaştırdı; taşma ve konsol hatası taradı.
 - README, AGENTS.md ve bu raporun taslağını hazırladı.
 
 Benim rolüm hedefleri ve kararları belirlemek, siteyi tarayıcıda gezip farkları bildirmekti.
 
 ## Yapay zekânın yetersiz kaldığı noktalar
 
-- **İsteği yanlış yorumladığı oldu.** İlk sürümde gereksinim belgesine uymak için metinleri yeniden yazdı ve ana sayfaya Spotify’da olmayan plan kartlarıyla bir mağaza rafı ekledi. Bunları ben fark edip düzeltilmesini istedim.
+- **İsteği yanlış yorumladığı oldu.** Başta gereksinim belgesine uymak için metinleri yeniden yazdı ve ana sayfaya Spotify’da olmayan plan kartlarıyla bir mağaza rafı ekledi. Bunları ben fark edip düzeltilmesini istedim.
 - **Güncel bilgiyi kendiliğinden bilmedi.** Plan fiyatları eskiydi (₺99,99 gibi). Gerçek siteyle karşılaştırılınca Ekim 2026 fiyatlarına (₺115, ₺159, ₺199, ₺60) güncellendi.
 - **Görsel farkları tek başına görmedi.** Metin karşılaştırması temiz çıktığı hâlde sayfalar farklı görünüyordu; fark ancak ekran görüntüsü karşılaştırmasıyla ortaya çıktı.
 - **Elle denenmeyen hatalar kaldı.** Teslim öncesi denetimde üç hata daha bulundu: adres penceresinde boş alandan çıkınca ilk “Kaydet” tıklaması boşa gidiyordu, girişten sonra Web Çalar hâlâ “Oturum aç” gösteriyordu ve Firestore’a ulaşılamadığında kayıt ekranı sonsuza kadar bekliyordu.

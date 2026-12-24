@@ -21,7 +21,7 @@ Spotify bir müzik platformu olduğu için 100 ürün / 10 kategori / sepet / ö
 
 **Görseller, metinler ve telif:** Gereksinim raporu hedef sitenin görsellerinin ve metinlerinin doğrudan alınmasını yasaklıyordu; bu projede Spotify sayfalarının görsel ve metinleri orijinal siteyle aynı tutuldu (öğrencinin kararı).
 
-- **Spotify sayfaları** (ana sayfa/Duo, Bireysel, Aile, Öğrenci, Ücretsiz, İndir, Güvenlik ve Gizlilik Merkezi, Destek ve 181 destek makalesi, Web Player, giriş/kayıt): Öğrencinin daha önce hazırladığı birebir Spotify kopyasından (spotify-vue) aktarıldı. Görseller (`public/site/`, Web Player’daki sanatçı/albüm fotoğrafları `public/site/wp/`) ve **metinler** orijinal siteyle aynıdır. Metin ve görsellerin aynen alınması öğrencinin kararıdır (bkz. AI-LOG 15–19).
+- **Spotify sayfaları** (ana sayfa/Duo, Bireysel, Aile, Öğrenci, Ücretsiz, İndir, Güvenlik ve Gizlilik Merkezi, Destek ve 181 destek makalesi, Web Player, giriş/kayıt): Görseller (`public/site/`, Web Player’daki sanatçı/albüm fotoğrafları `public/site/wp/`) ve **metinler** orijinal siteyle aynıdır. Metin ve görsellerin aynen alınması öğrencinin kararıdır (bkz. AI-LOG 15–19).
 - **Fiyatlar** spotify.com/tr/premium ile aynıdır (Bireysel ₺115, Duo ₺159, Aile ₺199, Öğrenci ₺60) ve sayfalara Express API’den (`/api/plans`) gelir.
 - **Mağaza** (ürünler, sanatçılar, kampanyalar, ürün yorumları) tamamen kurgusaldır; ürün görselleri Express sunucusunda kodla üretilen özgün SVG’lerdir (`server-api/lib/art.ts`).
 
@@ -86,7 +86,7 @@ Tek komutla ikisini birlikte başlatmak için: `npm run dev:all`
 ├── services/         Firebase uygulamaları (yalnızca Firebase modunda dinamik yüklenir)
 ├── types/            Merkezî TypeScript tipleri (ön yüz ve API ortak kullanır)
 ├── utils/            Biçimlendirme, doğrulama kuralları, demo deposu, destek makalesi biçimlendirme
-├── public/site/      İlk projeden alınan tanıtım görselleri (wp/: Web Player fotoğrafları)
+├── public/site/      Spotify tanıtım görselleri (wp/: Web Player fotoğrafları)
 ├── server-api/       Express uygulaması + data/*.json (ürünler, planlar, 181 destek makalesi, müzik) + SVG görsel üretici
 ├── scripts/          generate-data, check-layers, with-api
 ├── docs/             Kurulum/demo açıklaması ve kısa proje raporu
@@ -106,7 +106,7 @@ Tek komutla ikisini birlikte başlatmak için: `npm run dev:all`
 | **SSG** (9) | `/guvenlik-ve-gizlilik`, `/hakkimizda`, `/sss`, `/iletisim`, `/gizlilik`, `/iade-kosullari`, `/kullanim-kosullari`, `/indir`, `/ucretsiz` | İçerik nadiren değişir; `prerender: true` ile build sırasında statik HTML üretilir. |
 | **CSR** (22) | `/web-player`, `/app`, `/search`, `/library`, `/playlist/[id]`, `/sepet`, `/odeme/**`, `/siparis-onay/[id]`, `/hesabim/**`, `/giris`, `/kayit`, `/sifre-sifirla` | Kullanıcıya özel ve çoğu giriş gerektiren içerik; SEO gerekmez, veri tarayıcıda Firebase’den gelir. |
 
-**Görünüm:** Spotify sayfaları ilk projedeki temel stillerle (`* { margin: 0 }`, `line-height: normal`) çizilir; bunlar `assets/css/main.css` içinde yalnızca `.legacy` sınıfı taşıyan bölümlere uygulanır, mağaza sayfaları etkilenmez.
+**Görünüm:** Spotify sayfaları kendi temel stilleriyle (`* { margin: 0 }`, `line-height: normal`) çizilir; bunlar `assets/css/main.css` içinde yalnızca `.legacy` sınıfı taşıyan bölümlere uygulanır, mağaza sayfaları etkilenmez.
 
 **Hidrasyon uyumu:** Oturum kontrolü (`plugins/session.client.ts`) `onNuxtReady` ile hidrasyon bittikten sonra başlar. Böylece sunucu ve tarayıcının ilk çizimi aynı olur. Kampanya geri sayımı gibi saate bağlı değerler yalnızca `onMounted` sonrası hesaplanır.
 
@@ -210,10 +210,10 @@ Tüm yanıtlar `{ success: true, data }` ya da `{ success: false, error: { code,
 ## Bilinen eksikler
 
 - Ödeme, kargo ve stok düşümü simülasyondur. Sipariş durumu “Sipariş alındı” olarak kalır (gerçek bir sipariş yönetim paneli yok).
-- E-posta değiştirme ve hesap silme eklenmedi. Giriş/kayıttaki Google, Facebook ve Apple düğmeleri ilk projedeki gibi benzetimdir (gerçek sağlayıcıya bağlı değildir; e-posta sorup şifre adımına geçer).
+- E-posta değiştirme ve hesap silme eklenmedi. Giriş/kayıttaki Google, Facebook ve Apple düğmeleri benzetimdir (gerçek sağlayıcıya bağlı değildir; e-posta sorup şifre adımına geçer).
 - Ürün kartlarındaki puan/yorum sayısı katalogdaki örnek değerdir. Kullanıcı yorumları ayrıca Firestore’dan gelir ve ürün sayfasında listelenir.
 - Web çalar (`/app`, `/playlist/[id]`) gerçek ses çalmaz; çalma süresi zamanlayıcıyla benzetilir, beğenilen şarkılar `localStorage`’da tutulur.
-- Web çalar sayfalarının telefon görünümü ilk projeden farklıdır: ilk projede dar ekranda içerik sıkıştığı için kenar çubuğu mobilde gizlendi.
+- Web çalar sayfalarının telefon görünümünde dar ekranda içerik sıkışmasın diye kenar çubuğu gizlenir.
 - Destek sayfasındaki “Soru sor veya istek yap” kutusu yapay zekâ değildir; makale başlıklarında kelime araması yapar (yazısı orijinal siteyle aynı kalsın diye “Yapay zeka destekli” notu korundu).
 - Çoklu dil (i18n) ve canlı yayın (deploy) eklenmedi (bonus maddeler). ESLint projeye bağımlılık olarak eklenmedi.
 

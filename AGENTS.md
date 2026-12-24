@@ -47,12 +47,12 @@ Bağımlılık yönü yalnızca yukarı doğrudur: atom → molecule → organis
 - Prop’lar `defineProps<{...}>()`, emit’ler `defineEmits<{...}>()` ile tiplenir.
 - Yeni bir alan eklerken hem `types/` hem `server-api` hem `scripts/generate-data.mjs` güncellenir.
 
-## Spotify sayfaları (ilk projeden aktarılanlar)
+## Spotify sayfaları
 
-- Bu sayfalar öğrencinin önceki birebir Spotify kopyasından (spotify-vue) aktarıldı; metin, sayı ve görseller orijinal siteyle aynı tutulur (öğrencinin kararı).
-- Kök öğelerinde `legacy` sınıfı bulunur; ilk projenin temel stilleri (`* { margin: 0 }`, `line-height: normal`, `h1/h2`) `assets/css/main.css` içinde `:where(.legacy)` ile yalnızca onlara uygulanır. Yeni mağaza bileşenlerine `legacy` eklenmez.
+- Bu sayfaların metin, sayı ve görselleri orijinal siteyle aynı tutulur (öğrencinin kararı).
+- Kök öğelerinde `legacy` sınıfı bulunur; Spotify sayfalarının temel stilleri (`* { margin: 0 }`, `line-height: normal`, `h1/h2`) `assets/css/main.css` içinde `:where(.legacy)` ile yalnızca onlara uygulanır. Yeni mağaza bileşenlerine `legacy` eklenmez.
 - Fiyat ve deneme süresi sabit yazılmaz; `/api/plans`’tan gelir, kuruşsuz fiyat için `formatPlanPrice()` kullanılır.
-- Görünüm değiştiğinde ilk projeyle (ya da spotify.com ile) yan yana ekran görüntüsü karşılaştırması yapılır.
+- Görünüm değiştiğinde spotify.com ile yan yana ekran görüntüsü karşılaştırması yapılır.
 
 ## SSR / hidrasyon kuralları
 
