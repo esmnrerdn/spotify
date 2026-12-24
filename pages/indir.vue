@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Uygulamayı indir (SSG — statik) — ilk projedeki sayfanın aynısı.
+// Uygulamayı indir (SSG — statik) — spotify.com'daki gibi.
 usePageSeo({ title: 'Uygulamayı indir', description: "Spotify'ı telefonuna, tabletine ve bilgisayarına indir." })
 </script>
 

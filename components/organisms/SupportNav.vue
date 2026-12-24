@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Organizma: destek sayfalarının üst menüsü (ilk projedeki SupportNav).
+// Organizma: destek sayfalarının üst menüsü (spotify.com destek merkezindeki gibi).
 const menuOpen = ref(false)
 const ddOpen = ref(false) // "Premium'u keşfet" açılır menüsü
 const dd = ref<HTMLElement | null>(null)
@@ -60,7 +60,7 @@ onBeforeUnmount(() => {
 </template>
 
 <style scoped>
-/* ilk projedeki SiteLogo */
+/* logo */
 .slogo { display: inline-flex; align-items: center; gap: 0.3em; color: #fff; font-weight: 800; letter-spacing: -0.04em; }
 .slogo .dot { width: 1.2em; height: 1.2em; border-radius: 50%; display: inline-block; }
 .nav { position: sticky; top: 0; z-index: 10; height: 72px; background: #0b0b0b; display: flex; align-items: center; justify-content: space-between; padding: 0 clamp(14px, 3.4vw, 50px); }

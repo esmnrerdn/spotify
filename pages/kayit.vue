@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Kayıt (CSR) — ilk projedeki SignupView'in aynısı: e-posta → şifre → bilgiler → koşullar.
+// Kayıt (CSR) — spotify.com'daki gibi e-posta → şifre → bilgiler → koşullar.
 // Hesap Firebase Authentication ile açılır, profil Firestore'a yazılır (.env yoksa demo modu).
 definePageMeta({ layout: 'auth', middleware: 'guest' })
 useHead({ title: 'Kaydol' })

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Web Çalar tanıtım sayfası (CSR) — ilk projedeki sayfanın aynısı. Tam ekran, kendi üst çubuğu vardır.
+// Web Çalar tanıtım sayfası (CSR) — spotify.com'daki gibi. Tam ekran, kendi üst çubuğu vardır.
 definePageMeta({ layout: false })
 usePageSeo({ title: 'Web Player', description: 'Spotify Web Player: popüler şarkılar, sanatçılar, albümler ve radyo.' })
 

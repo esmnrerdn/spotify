@@ -1,5 +1,4 @@
 <script setup lang="ts">
-// İlk projeden (components/landing/CancelAnytime.vue) birebir aktarıldı; yalnızca Nuxt bağlantıları ve TypeScript eklendi.
 // Varsayılan metin Duo sayfası için; Aile sayfası kendi metnini ve rozet rengini verir.
 defineProps({
   text: { type: String, default: 'Aylık üyeliği istediğin zaman çevrimiçi iptal et.' },

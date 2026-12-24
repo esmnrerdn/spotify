@@ -3,7 +3,7 @@
 useSiteFonts()
 const route = useRoute()
 const footerVariant = computed(() => (route.path.startsWith('/destek') ? 'support' : 'landing'))
-// İlk projedeki gibi: Bireysel sayfasında tam genişlik başlık + "Premium'u edin" butonu;
+// spotify.com'daki gibi: Bireysel sayfasında tam genişlik başlık + "Premium'u edin" butonu;
 // Güvenlik merkezi kendi sade başlığını kullanır (sayfa meta: siteHeader: false).
 const headerVariant = computed(() => (route.path === '/premium/bireysel' ? 'individual' : 'duo'))
 const showSiteHeader = computed(() => route.meta.siteHeader !== false)
@@ -30,7 +30,7 @@ const showSiteHeader = computed(() => route.meta.siteHeader !== false)
 .layout-default__main {
   flex: 1;
 }
-/* İlk projedeki destek sayfaları gibi: Figtree yazı tipi, koyu zemin */
+/* spotify.com destek sayfaları gibi: Figtree yazı tipi, koyu zemin */
 .layout-default.is-support {
   background: #121212;
   font-family: 'Figtree', 'Helvetica Neue', Arial, sans-serif;

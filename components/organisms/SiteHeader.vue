@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Organism: spotify.com üst bandı + menüsü — ilk projedeki SiteHeader'ın aynısı.
+// Organism: spotify.com üst bandı + menüsü — spotify.com'daki gibi.
 // variant: 'duo' (ortalanmış, dar) ya da 'individual' (tam genişlik + yeşil "Premium'u edin" butonu)
 withDefaults(defineProps<{ variant?: 'duo' | 'individual' }>(), { variant: 'duo' })
 
@@ -130,7 +130,7 @@ onBeforeUnmount(() => {
 }
 .site-header ul { margin: 0; padding: 0; }
 
-/* Logo (ilk projedeki SiteLogo) */
+/* Logo */
 .logo { display: inline-flex; align-items: center; gap: 0.3em; color: #fff; font-weight: 800; letter-spacing: -0.04em; }
 .dot { width: 1.2em; height: 1.2em; border-radius: 50%; display: inline-block; }
 

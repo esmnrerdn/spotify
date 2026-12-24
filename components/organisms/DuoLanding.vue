@@ -1,6 +1,5 @@
 <script setup lang="ts">
-// İlk projeden (views/LandingView.vue) birebir aktarıldı; yalnızca Nuxt bağlantıları ve TypeScript eklendi.
-// Fiyat API'den gelir (ilk projede sabit yazılıydı: ₺159).
+// Fiyat API'den gelir.
 const props = defineProps<{ price: string }>()
 const phonesImg = '/site/duo-phones.png'
 

@@ -1,5 +1,4 @@
 <script setup lang="ts">
-// İlk projeden (components/landing/WhyDuo.vue) birebir aktarıldı; yalnızca Nuxt bağlantıları ve TypeScript eklendi.
 // Varsayılanlar Duo sayfası için; Aile sayfası kendi başlık ve maddelerini verir.
 withDefaults(defineProps<{ title?: string; sub?: string; why?: string[]; keep?: string[] }>(), {
   title: "Neden Premium Duo'yu<br />edinmeliyim?",

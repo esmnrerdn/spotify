@@ -8,7 +8,7 @@ interface SupportData {
   categories: SupportCategory[]
   quickHelp: string[]
   index: SupportIndexEntry[]
-  // İlgili makalelerde adı geçen ama içeriği/kategorisi olmayan başlıklar (ilk projedeki gibi "yakında eklenecek" sayfası açılır)
+  // İlgili makalelerde adı geçen ama içeriği/kategorisi olmayan başlıklar ("yakında eklenecek" sayfası açılır)
   extra: SupportIndexEntry[]
   articles: Record<string, { title: string; blocks: SupportBlock[]; related?: string[] }>
 }

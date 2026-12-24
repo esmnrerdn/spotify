@@ -17,7 +17,7 @@ if (error.value || !data.value) {
 }
 usePageSeo({ title: () => data.value?.plan.name ?? 'Premium', description: () => `${data.value?.plan.name}: ${data.value?.plan.tagline}${data.value?.plan.trial ? ` ${data.value.plan.trial}.` : ''}` })
 
-// Plan sayfalarındaki görseller (ilk projeden alındı).
+// Plan sayfalarındaki görseller.
 const heroImages: Record<string, { src: string; alt: string }> = {
   bireysel: { src: '/site/falling-figure.png', alt: 'Müzikle dans eden üç boyutlu figür' },
   duo: { src: '/site/duo-phones.png', alt: 'İki telefonda çalma listesi ekranları' },

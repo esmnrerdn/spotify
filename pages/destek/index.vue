@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Destek merkezi (SSR) — ilk projedeki yardım kategorileri ve makaleleri Express /api/support'tan gelir.
+// Destek merkezi (SSR) — yardım kategorileri ve makaleleri Express /api/support'tan gelir.
 import type { SupportIndex } from '~/types'
 
 usePageSeo({ title: 'Destek', description: 'Ödemeler, hesap, Premium planları, uygulama özellikleri ve cihazlarla ilgili yardım makaleleri.' })

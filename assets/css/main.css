@@ -199,7 +199,7 @@ ol {
   text-decoration: underline;
 }
 
-/* İlk projeden (spotify-vue) birebir aktarılan sayfalar için o projenin temel stilleri.
+/* Spotify sayfaları için temel stiller.
    :where() ile özgüllük sıfır tutulur; bileşenlerin kendi kuralları her zaman kazanır. */
 :where(.legacy) {
   line-height: normal;

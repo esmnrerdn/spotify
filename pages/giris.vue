@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Giriş (CSR) — ilk projedeki LoginView'in aynısı: önce e-posta, sonra şifre adımı.
+// Giriş (CSR) — spotify.com'daki gibi önce e-posta, sonra şifre adımı.
 // Oturum Firebase Auth ile açılır (.env yoksa demo modu). Zaten girişliyse guest middleware yönlendirir.
 definePageMeta({ layout: 'auth', middleware: 'guest' })
 useHead({ title: 'Oturum aç' })

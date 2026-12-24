@@ -1,5 +1,4 @@
 <script setup lang="ts">
-// İlk projeden (views/DownloadView.vue) birebir aktarıldı; yalnızca Nuxt bağlantıları ve TypeScript eklendi.
 const heroImg = '/site/download-hero.jpg'
 const bandImg = '/site/download-band.jpg'
 const appStore = '/site/badge-appstore.png'

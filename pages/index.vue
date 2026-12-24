@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Ana sayfa (SSR): Premium Duo tanıtımı — ilk projedeki ana sayfanın aynısı. Fiyat API'den gelir.
+// Ana sayfa (SSR): Premium Duo tanıtımı — spotify.com'daki gibi. Fiyat API'den gelir.
 import type { Plan } from '~/types'
 
 usePageSeo({

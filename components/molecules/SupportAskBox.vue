@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Molecule: destek arama kutusu — ilk projedeki SupportSearch'ün aynısı.
+// Molecule: destek arama kutusu — spotify.com destek merkezindeki gibi.
 // Yazılan kelimelere göre makale başlıklarında basit arama yapar (makale listesi prop olarak gelir).
 import type { SupportIndexEntry } from '~/types'
 

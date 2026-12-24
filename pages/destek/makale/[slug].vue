@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Destek makalesi (SSR, dinamik rota): ilk projedeki yardım makaleleri, Express /api/support'tan gelir.
+// Destek makalesi (SSR, dinamik rota): yardım makaleleri Express /api/support'tan gelir.
 import type { SupportArticle, SupportIndex } from '~/types'
 
 const route = useRoute()

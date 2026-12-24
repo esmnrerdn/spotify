@@ -1,6 +1,5 @@
 <script setup lang="ts">
-// İlk projeden (views/StudentView.vue) birebir aktarıldı; yalnızca Nuxt bağlantıları ve TypeScript eklendi.
-// Fiyatlar API'den gelir (ilk projede sabit yazılıydı: ₺60 ve Bireysel ₺115).
+// Fiyatlar API'den gelir.
 const props = defineProps<{ price: string; individualPrice: string }>()
 const adsImg = '/site/student-ads.png'
 const offlineImg = '/site/student-offline.png'

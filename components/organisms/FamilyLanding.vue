@@ -1,6 +1,5 @@
 <script setup lang="ts">
-// İlk projeden (views/FamilyView.vue) birebir aktarıldı; yalnızca Nuxt bağlantıları ve TypeScript eklendi.
-// Fiyat API'den gelir (ilk projede sabit yazılıydı: ₺199).
+// Fiyat API'den gelir.
 const props = defineProps<{ price: string }>()
 const phonesImg = '/site/family-phones.png'
 const profilesImg = '/site/family-profiles.png'

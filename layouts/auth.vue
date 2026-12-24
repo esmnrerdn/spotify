@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Template (layout): giriş / kayıt / şifre sıfırlama — ilk projedeki gibi üst menü ve alt bilgi olmadan,
+// Template (layout): giriş / kayıt / şifre sıfırlama — spotify.com'daki gibi üst menü ve alt bilgi olmadan,
 // tam sayfa koyu zemin. Sayfalar kendi ortalanmış kutusunu çizer. Veri içermez.
 useSiteFonts()
 </script>

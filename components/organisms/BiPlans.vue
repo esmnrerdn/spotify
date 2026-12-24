@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Organism: Bireysel sayfasının sonundaki koyu plan kartları — ilk projedeki PlansSection'ın aynısı.
+// Organism: Bireysel sayfasının sonundaki koyu plan kartları — spotify.com'daki gibi.
 // Fiyat ve deneme metni API'den gelir; "Premium'u edin" planı sepete ekler (mağaza akışı).
 import type { Plan } from '~/types'
 

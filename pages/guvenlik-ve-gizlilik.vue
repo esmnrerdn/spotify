@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Güvenlik ve Gizlilik Merkezi (SSG) — ilk projedeki sayfanın aynısı (kendi sade başlığıyla).
+// Güvenlik ve Gizlilik Merkezi (SSG) — spotify.com'daki sayfa (kendi sade başlığıyla).
 definePageMeta({ siteHeader: false })
 usePageSeo({ title: 'Güvenlik ve Gizlilik Merkezi', description: 'Spotify güvenlik ve gizlilik merkezi: platform kuralları, gizlilik denetimleri ve şeffaflık raporları.' })
 

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Şifre sıfırlama (CSR) — Firebase sendPasswordResetEmail. Görünüm, giriş sayfasıyla (ilk projedeki LoginView) aynı.
+// Şifre sıfırlama (CSR) — Firebase sendPasswordResetEmail. Görünüm, giriş sayfasıyla aynı.
 definePageMeta({ layout: 'auth', middleware: 'guest' })
 useHead({ title: 'Şifreni sıfırla' })
 

@@ -1,4 +1,4 @@
-// İlk projedeki yazı tipleri (destek sayfaları Figtree, Bireysel başlıkları Archivo).
+// Spotify sayfalarının yazı tipleri (destek sayfaları Figtree, Bireysel başlıkları Archivo).
 // Yalnızca Spotify sayfalarının düzenlerinde çağrılır; Mağaza ve Web Player bu dış dosyayı beklemez (Lighthouse).
 export function useSiteFonts() {
   useHead({

@@ -1,5 +1,4 @@
 <script setup lang="ts">
-// İlk projeden (views/FreeView.vue) birebir aktarıldı; yalnızca Nuxt bağlantıları ve TypeScript eklendi.
 const heroImg = '/site/free-hero.jpg'
 const illuImg = '/site/free-illu.jpg'
 const stripImg = '/site/free-strip.jpg'

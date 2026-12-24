@@ -1,7 +1,7 @@
 <script setup lang="ts">
-// Organism: site alt bilgisi — ilk projedeki iki altbilginin aynısı.
+// Organism: site alt bilgisi — spotify.com'daki iki altbilgi.
 // 'landing': spotify.com sayfaları (SiteFooter), 'support': destek sayfaları (SupportFooter).
-// Dış bağlantılar ilk projedeki gibi spotify.com sayfalarına gider.
+// Dış bağlantılar spotify.com sayfalarına gider.
 withDefaults(defineProps<{ variant?: 'landing' | 'support' }>(), { variant: 'landing' })
 </script>
 
@@ -117,7 +117,7 @@ withDefaults(defineProps<{ variant?: 'landing' | 'support' }>(), { variant: 'lan
 </template>
 
 <style scoped>
-/* ortak: ilk projedeki global sıfırlama ve logo */
+/* ortak: sıfırlama ve logo */
 .footer, .sfoot { line-height: normal; }
 .footer ul, .sfoot ul, .footer h3, .sfoot h3 { margin: 0; padding: 0; }
 .footer svg, .sfoot svg { display: inline; }

@@ -12,7 +12,7 @@ export function isEmail(value: string): boolean {
   return EMAIL_RE.test(value.trim())
 }
 
-/** Kayıt şifre kuralları — ilk projedeki gibi: 1 harf, 1 rakam veya özel karakter, 10 karakter */
+/** Kayıt şifre kuralları — spotify.com'daki gibi: 1 harf, 1 rakam veya özel karakter, 10 karakter */
 export function passwordChecks(p: string): { t: string; ok: boolean }[] {
   return [
     { t: '1 harf', ok: /[a-zA-ZçğıöşüÇĞİÖŞÜ]/.test(p) },

@@ -1,5 +1,4 @@
 <script setup lang="ts">
-// İlk projeden (components/landing/WhatIsDuo.vue) birebir aktarıldı; yalnızca Nuxt bağlantıları ve TypeScript eklendi.
 const cards = '/site/duo-cards.jpg'
 </script>
 

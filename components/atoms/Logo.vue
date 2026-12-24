@@ -1,5 +1,5 @@
 <script setup lang="ts">
-// Atom: Spotify simgesi. Görsel, ilk projeden (spotify-vue) alındı; hoca 21 Aralık'ta site görsellerinin kullanılabileceğini yazdı.
+// Atom: Spotify simgesi.
 withDefaults(defineProps<{ size?: number; withText?: boolean; tone?: 'light' | 'dark' }>(), { size: 32, withText: false, tone: 'light' })
 </script>
 

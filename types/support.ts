@@ -1,4 +1,4 @@
-// Destek merkezi (ilk projedeki yardım makaleleri) — Express /api/support uçlarının tipleri.
+// Destek merkezi (yardım makaleleri) — Express /api/support uçlarının tipleri.
 export type SupportListItem = string | [string, string[]] | [string, string[], 'ol' | 'ul']
 
 export interface SupportFaqBlock {

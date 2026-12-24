@@ -1,5 +1,4 @@
 <script setup lang="ts">
-// İlk projeden (components/landing/BestOption.vue) birebir aktarıldı; yalnızca Nuxt bağlantıları ve TypeScript eklendi.
 // Varsayılan metinler Duo sayfası için; Aile sayfası kendi metnini verir.
 defineProps({
   title: { type: String, default: 'İki kişi için en uygun seçenek' },

@@ -1,5 +1,4 @@
 <script setup lang="ts">
-// İlk projeden (components/landing/FaqSection.vue) birebir aktarıldı; yalnızca Nuxt bağlantıları ve TypeScript eklendi.
 
 // Açılır-kapanır SSS listesi. Her öğe: { q, a, link?, after? }
 interface FaqEntry {
