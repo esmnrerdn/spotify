@@ -64,8 +64,6 @@ Bağımlılık yönü yalnızca yukarı doğrudur: atom → molecule → organis
 
 ## Yapılmaması gerekenler
 
-- ❌ Mağaza bölümüne (ürünler, sanatçılar, kampanyalar) gerçek ürün fotoğrafı veya Spotify’dan metin koymak; mağaza içeriği kurgusaldır, ürün görselleri `server-api/lib/art.ts` ile üretilir.
-- ❌ Spotify sayfalarına (ana sayfa, Premium planları, Ücretsiz, İndir, Destek, Web Player, giriş/kayıt) gerçek sitede olmayan bölüm eklemek. Tek istisna üst menüdeki “Mağaza” bağlantısıdır.
 - ❌ Spotify’ın gerçek API’lerine istek atmak (scraping).
 - ❌ API anahtarlarını, `.env` içeriğini veya kişisel verileri koda, commit’e ya da ajana vermek.
 - ❌ Bileşenden doğrudan `firebase/*` içe aktarmak (yalnızca `services/` ve plugin).
